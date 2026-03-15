@@ -1,0 +1,208 @@
+
+{% load i18n unfold %}
+
+{% url 'admin:poruleset_metric_card_refresh' ruleset.pk as refresh_url %}
+{% with target_id="#metric-card-"|add:form.prefix %}
+
+<style>
+  /* Smooth slide body animation */
+  details.metric-card .mc-content{max-height:0;overflow:hidden;transition:max-height .28s ease}
+  details.metric-card[open] .mc-content{max-height:2400px}
+
+  /* Optional fade on content */
+  details.metric-card .mc-inner{opacity:0;transition:opacity .24s ease}
+  details.metric-card[open] .mc-inner{opacity:1}
+
+  /* Chevron rotation */
+  details.metric-card .mc-chevron{transform:rotate(-90deg);transition:transform .2s ease}
+  details.metric-card[open] .mc-chevron{transform:rotate(0)}
+
+  /* Expand/Collapse text toggle */
+  details.metric-card .collapse-label{display:none}
+  details.metric-card[open] .collapse-label{display:inline}
+  details.metric-card[open] .expand-label{display:none}
+
+  /* Deleted state (keeps inputs in DOM so they still submit) */
+  details.metric-card[data-deleted="1"]{opacity:.6}
+  details.metric-card[data-deleted="1"] *[contenteditable],
+  details.metric-card[data-deleted="1"] input,
+  details.metric-card[data-deleted="1"] select,
+  details.metric-card[data-deleted="1"] textarea{pointer-events:none}
+
+</style>
+
+<details
+  id="metric-card-{{ form.prefix }}"
+  class="metric-card card relative p-0 overflow-hidden ring-1 ring-base-300"
+  data-inline-object="metric"
+  data-deleted="{% if form.DELETE.value %}1{% else %}0{% endif %}"
+  close
+>
+  
+  <div class="hidden">
+    {{ form.id }}
+    {{ form.DELETE }}
+  </div>
+
+  
+  <summary class="flex items-center justify-between px-4 py-3 bg-base-100/60 border-b border-base-300 cursor-pointer select-none pr-24">
+    <div class="flex items-center gap-3">
+      <span class="inline-flex h-6 w-6 items-center justify-center rounded-full bg-primary-600 text-white text-xs font-semibold">
+        {{ index }}
+      </span>
+
+      <div class="flex items-center gap-2 text-[11px] text-base-500" id="metric-badges-{{ form.prefix }}">
+        <span>{{ form.code.value|default:"…" }}</span>
+        <span aria-hidden>•</span>
+
+        <span>
+          {% if form.aggregation.value %}
+            {{ form.aggregation.value }}
+          {% else %}
+            —
+          {% endif %}
+        </span>
+
+        <span aria-hidden>•</span>
+
+        <span>
+          {% if form.value_field.value %}
+            {{ form.value_field.value }}
+          {% else %}
+            —
+          {% endif %}
+        </span>
+
+        <span aria-hidden>•</span>
+
+        <span>
+          {% if form.distinct.value %}
+            distinct
+          {% else %}
+            —
+          {% endif %}
+        </span>
+      </div>
+    </div>
+
+    <div class="flex items-center gap-3">
+      <div class="flex items-center gap-1 text-xs text-base-500 select-none">
+        <svg xmlns="http://www.w3.org/2000/svg"
+             class="mc-chevron h-4 w-4 text-base-500 transition-transform duration-200"
+             fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M6 9l6 6 6-6" />
+        </svg>
+        <span class="collapse-text flex items-center gap-1">
+          <span class="expand-label">{% trans "Expand" %}</span>
+          <span class="collapse-label">{% trans "Collapse" %}</span>
+        </span>
+      </div>
+    </div>
+  </summary>
+
+ <div aria-hidden="true" class="h-5"></div>
+  <div class="absolute top-2.5 right-3 z-10 flex items-center gap-2 text-xs">
+    <label for="ui-delete-{{ form.prefix }}" class="inline-flex items-center gap-2 cursor-pointer select-none">
+      <span class="text-base-500">{% trans "Delete" %}</span>
+      <input
+        id="ui-delete-{{ form.prefix }}"
+        name="ui-delete-{{ form.prefix }}"
+        type="checkbox"
+        class="ui-delete-switch appearance-none bg-base-300 block cursor-pointer h-5 relative rounded-full
+              transition-colors w-8 min-w-8 focus:outline-none
+              after:absolute after:bg-white after:content-['']
+              after:h-3 after:rounded-full after:shadow-xs after:transition-all
+              after:left-1 after:top-1 after:w-3"
+        data-inline-delete-toggle="1"
+        data-hidden-delete-id="id_{{ form.prefix }}-DELETE"
+        {% if form.DELETE.value %}checked{% endif %}
+      >
+    </label>
+  </div>
+
+  <div aria-hidden="true" class="h-3"></div>
+
+  <div class="mc-content">
+    <div class="mc-inner">
+      <div class="p-5 space-y-5">
+        <input type="hidden" name="prefix" value="{{ form.prefix }}" />
+
+        <!-- Code / Title -->
+        <div class="grid grid-cols-12 gap-4">
+          <div class="col-span-12 md:col-span-5">
+            {% include "unfold/helpers/field.html" with field=form.code label=_("Code") %}
+          </div>
+          <div class="col-span-12 md:col-span-7">
+            {% include "unfold/helpers/field.html" with field=form.title label=_("Title") %}
+          </div>
+        </div>
+
+        <!-- Core controls -->
+        <div class="grid grid-cols-12 gap-4">
+          <div class="col-span-12 md:col-span-4">
+            {% include "unfold/helpers/field.html" with field=form.metric_type %}
+          </div>
+          <div class="col-span-12 md:col-span-4">
+            {% include "unfold/helpers/field.html" with field=form.aggregation %}
+          </div>
+          <div class="col-span-12 md:col-span-4">
+            {% include "unfold/helpers/field.html" with field=form.value_field %}
+          </div>
+          
+          <div class="col-span-12 md:col-span-5">
+            {% include "unfold/helpers/field.html" with field=form.bucket %}
+          </div>
+          <div class="col-span-12 md:col-span-3">
+            {% include "unfold/helpers/field.html" with field=form.distinct %}
+          </div>
+          <div class="col-span-12 md:col-span-3">
+            {% include "unfold/helpers/field.html" with field=form.round_to %}
+          </div>
+        </div>
+        
+
+        <!-- Conditional selector panel -->
+        {% with mt=form.metric_type.value %}
+        <div class="space-y-4" id="metric-extra-{{ form.prefix }}">
+          {# --- Custom Selector block (replaces textarea) --- #}
+          <div id="selector-card-{{ form.prefix }}"
+              class="{% if mt != 'selector' %}hidden{% endif %}"
+              data-extra-panel="selector">
+            <details class="rounded-default border p-3 open:shadow-sm"
+                    {% if mt == 'selector' %}open{% endif %}>
+              <summary class="cursor-pointer font-medium">{% trans "Custom Selector" %}</summary>
+
+              <div class="mt-3 space-y-3"
+                  data-selector-fs
+                  data-prefix="{{ form.prefix }}"
+                  data-initial='{{ form.selector_initial_json|default:"[]"|escapejs }}'>
+                <div class="hidden" data-selector-mgmt></div>
+
+                <div class="space-y-2" data-rows></div>
+
+                <button type="button" class="button px-3 py-1 rounded-default" data-row-add>
+                  + {% trans "Add row" %}
+                </button>
+              </div>
+            </details>
+          </div>
+
+          {# --- Bucket LP Sum block (unchanged) --- #}
+          {% comment %} <div id="bucket-card-{{ form.prefix }}" class="{% if mt != 'bucket_lp_sum' %}hidden{% endif %}" data-extra-panel="bucket_lp_sum">
+            <details class="rounded-default border p-3 open:shadow-sm"{% if mt == 'bucket_lp_sum' %}open{% endif %}>
+              <summary class="cursor-pointer font-medium">{% trans "Bucket LP Sum" %}</summary>
+              
+            </details>
+          </div> {% endcomment %}
+        </div>
+      {% endwith %}
+
+        <div>
+          {% include "unfold/helpers/field.html" with field=form.description %}
+        </div>
+      </div>
+    </div>
+  </div>
+</details>
+
+{% endwith %}

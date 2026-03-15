@@ -1,0 +1,39 @@
+{% extends "admin/base_site.html" %}
+{% load i18n unfold %}
+
+{% block content %}
+    <form action="" method="post" novalidate>
+        <div class="aligned border border-base-200 mb-8 rounded-default pt-3 px-3 shadow-sm dark:border-base-800">
+            {% csrf_token %}
+            <input type="hidden" name="action" value="bulk_change_semester" />
+            <input type="hidden" name="apply" value="1" />
+            {% if select_across %}
+              <input type="hidden" name="select_across" value="{{ select_across }}">
+            {% endif %}
+            {% for obj in selected_ids %}
+              <input type="hidden" name="{{ action_checkbox_name }}" value="{{ obj }}">
+            {% endfor %}
+            
+            <p class="mb-4">{% trans "You are about to change the semester for the following items:" %}</p>
+            
+            <ul class="mb-4">
+                {% for obj in objects %}
+                    <li>{{ obj }}</li>
+                {% endfor %}
+            </ul>
+
+            {% for field in form %}
+                {% include "unfold/helpers/field.html" with field=field %}
+            {% endfor %}
+        </div>
+
+        <div class="flex justify-end gap-2">
+          <a href="{% url 'admin:catalog_modulebucket_changelist' %}" class="button">
+            {% trans "Cancel" %}
+          </a>
+            {% component "unfold/components/button.html" with submit=1 %}
+                {% trans "Update semester" %}
+            {% endcomponent %}
+        </div>
+    </form>
+{% endblock %}

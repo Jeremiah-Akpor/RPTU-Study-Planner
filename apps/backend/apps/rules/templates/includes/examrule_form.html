@@ -1,0 +1,335 @@
+{% load i18n unfold %}
+
+{% with target_id="#examrule-card-"|add:form.prefix %}
+
+<style>
+  details.examrule-card .cc-content { max-height: 0; overflow: hidden; transition: max-height .28s ease; }
+  details.examrule-card[open] .cc-content { max-height: 2400px; }
+
+  details.examrule-card .cc-inner { opacity: 0; transition: opacity .24s ease; }
+  details.examrule-card[open] .cc-inner { opacity: 1; }
+
+  details.examrule-card .cc-chevron { transform: rotate(-90deg); transition: transform .2s ease; }
+  details.examrule-card[open] .cc-chevron { transform: rotate(0); }
+
+  details.examrule-card .collapse-label { display: none; }
+  details.examrule-card[open] .collapse-label { display: inline; }
+  details.examrule-card[open] .expand-label { display: none; }
+
+  details.examrule-card[data-deleted="1"] { opacity: .6; }
+  details.examrule-card[data-deleted="1"] *[contenteditable],
+  details.examrule-card[data-deleted="1"] input,
+  details.examrule-card[data-deleted="1"] select,
+  details.examrule-card[data-deleted="1"] textarea { pointer-events: none; }
+  details.examrule-card[data-deleted="1"] [data-inline-delete-toggle] {
+    pointer-events: auto;
+  }
+
+    /* Delete switch: turn red when card is marked deleted */
+    details.examrule-card[data-deleted="1"] .ui-delete-switch {
+        background: #ef4444 !important; /* red-500 */
+    }
+    details.examrule-card[data-deleted="1"] .ui-delete-switch::after {
+        left: 16px !important; /* move knob right */
+    }
+
+    /* Normal (not deleted) */
+    details.examrule-card[data-deleted="0"] .ui-delete-switch {
+        background: #4b5563 !important; /* gray-600-ish */
+    }
+    details.examrule-card[data-deleted="0"] .ui-delete-switch::after {
+        left: 4px !important; /* knob left */
+    }
+
+
+</style>
+
+<details
+  id="examrule-card-{{ form.prefix }}"
+  class="examrule-card card relative p-0 overflow-hidden ring-1 ring-base-300"
+  data-inline-object="examrule"
+  data-deleted="{% if form.DELETE.value %}1{% else %}0{% endif %}"
+  close
+>
+  <div class="hidden">
+    {{ form.id }}
+    {{ form.DELETE }}
+  </div>
+
+  <input type="hidden" name="prefix" value="{{ form.prefix }}">
+
+  <summary class="flex items-center justify-between px-4 py-3 bg-base-100/60 border-b border-base-300 cursor-pointer select-none pr-24">
+    <div class="flex items-center gap-3">
+      <span class="inline-flex h-6 w-6 items-center justify-center rounded-full bg-primary-600 text-white text-xs font-semibold">
+        {{ index }}
+      </span>
+
+      <div class="flex items-center gap-2 text-[11px] text-base-500" id="examrule-badges-{{ form.prefix }}">
+        <span data-badge="key">{{ form.key.value|default:"—" }}</span>
+        <span aria-hidden>•</span>
+        <span data-badge="kind">{{ form.kind.value|default:"—" }}</span>
+        <span aria-hidden>•</span>
+        <span data-badge="severity">{{ form.severity.value|default:"—" }}</span>
+      </div>
+    </div>
+
+    <div class="flex items-center gap-1 text-xs text-base-500 select-none">
+      <svg xmlns="http://www.w3.org/2000/svg"
+           class="cc-chevron h-4 w-4 text-base-500 transition-transform duration-200"
+           fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+        <path stroke-linecap="round" stroke-linejoin="round" d="M6 9l6 6 6-6" />
+      </svg>
+      <span class="expand-label">{% trans "Expand" %}</span>
+      <span class="collapse-label">{% trans "Collapse" %}</span>
+    </div>
+  </summary>
+    <div aria-hidden="true" class="h-5"></div>
+    <div class="absolute top-2.5 right-3 z-10 flex items-center gap-2 text-xs">
+        <label for="ui-delete-{{ form.prefix }}" class="inline-flex items-center gap-2 cursor-pointer select-none">
+            <span class="text-base-500">{% trans "Delete" %}</span>
+            <input
+            id="ui-delete-{{ form.prefix }}"
+            name="ui-delete-{{ form.prefix }}"
+            type="checkbox"
+            class="ui-delete-switch appearance-none bg-base-300 block cursor-pointer h-5 relative rounded-full transition-colors w-8 min-w-8 focus:outline-none
+             after:absolute after:bg-white after:content-[''] after:h-3 after:rounded-full after:shadow-xs after:transition-all
+             after:left-1 after:top-1 after:w-3"
+            data-inline-delete-toggle="1"
+            data-hidden-delete-id="id_{{ form.prefix }}-DELETE"
+            {% if form.DELETE.value %}checked{% endif %}
+            >
+        </label>
+    </div>
+
+  <div class="cc-content">
+    <div class="cc-inner">
+      <div class="p-5 space-y-5">
+
+        {% include "unfold/helpers/field.html" with field=form.is_active label=_("Active") %}
+
+        <div class="grid grid-cols-12 gap-4">
+          <div class="col-span-12 md:col-span-6">
+            {% include "unfold/helpers/field.html" with field=form.key label=_("Key") %}
+          </div>
+          <div class="col-span-12 md:col-span-6">
+            {% include "unfold/helpers/field.html" with field=form.kind label=_("Kind") %}
+          </div>
+        </div>
+
+        <div class="grid grid-cols-12 gap-4">
+          <div class="col-span-12 md:col-span-6">
+            {% include "unfold/helpers/field.html" with field=form.severity label=_("Severity") %}
+          </div>
+          <div class="col-span-12 md:col-span-6">
+            {% include "unfold/helpers/field.html" with field=form.title label=_("Title") %}
+          </div>
+        </div>
+
+        <div>
+          {% include "unfold/helpers/field.html" with field=form.sort_order label=_("Sort order") %}
+        </div>
+
+
+        
+
+       {# --- Friendly Params Editor --- #}
+        <details class="rounded-default border p-4 open:shadow-sm" open>
+          <summary class="cursor-pointer font-medium">
+            {% trans "Exam rule parameters" %}
+          </summary>
+
+          {% if form.non_field_errors %}
+            <div class="mt-3 rounded-default border border-red-500/40 bg-red-500/10 p-3 text-sm text-red-200">
+              <ul class="list-disc pl-5 space-y-1">
+                {% for err in form.non_field_errors %}
+                  <li>{{ err }}</li>
+                {% endfor %}
+              </ul>
+            </div>
+          {% endif %}
+
+          <div aria-hidden="true" class="h-5"></div>
+
+          {% comment %} {# ============================
+            Scope selectors (default)
+            ============================ #} {% endcomment %}
+          <div class="grid grid-cols-12 gap-4" data-scope-selectors="1">
+            <div class="col-span-12 md:col-span-6">
+              {% include "unfold/helpers/field.html" with field=form.bucket label=_("Bucket filter (optional)") %}
+            </div>
+
+            <div class="col-span-12 md:col-span-6">
+              {% include "unfold/helpers/field.html" with field=form.specialization label=_("Specialization filter (optional)") %}
+            </div>
+
+            <div class="col-span-12">
+              <div class="mt-2 text-xs text-base-500">
+                <span class="font-medium text-base-600 dark:text-base-300">{% trans "Scope:" %}</span>
+                <span data-scope-summary data-prefix="{{ form.prefix }}">
+                  {% trans "Global (no filters)" %}
+                </span>
+              </div>
+
+              <div class="mt-1 text-xs text-base-500">
+                {% trans "Filters are optional. If you select both, the rule applies only where both match." %}
+              </div>
+
+              <div class="mt-1 text-xs text-base-500">
+                {% trans "Selecting a parent bucket also applies to all child buckets." %}
+              </div>
+            </div>
+          </div>
+
+          {% comment %} {# ============================
+            Replacement-only mapping
+            (swaps with scope selectors)
+            ============================ #} {% endcomment %}
+          <div class="grid grid-cols-12 gap-4 mt-4" data-replacement-selectors="1" style="display:none;">
+            <div class="col-span-12 md:col-span-6">
+              {% include "unfold/helpers/field.html" with field=form.replacement_from_bucket label=_("Replace from bucket") %}
+            </div>
+
+            <div class="col-span-12 md:col-span-6">
+              {% include "unfold/helpers/field.html" with field=form.replacement_to_bucket label=_("Replace to bucket") %}
+            </div>
+
+            <div class="col-span-12">
+              <div class="mt-1 text-xs text-base-500">
+                {% trans "Required for Kind = Replacement. Defines where the module counts before and after the replacement." %}
+              </div>
+              <div class="mt-1 text-xs text-base-500">
+                {% trans "Selecting a parent bucket also applies to all child buckets." %}
+              </div>
+            </div>
+          </div>
+
+          {% translate "Max attempts" as tr_max_attempts %}
+          {% translate "Count written exams" as tr_count_written_exams %}
+          {% translate "Count oral exams" as tr_count_oral_exams %}
+          {% translate "Missed deadline counts as fail" as tr_missed_deadline_counts_as_fail %}
+          {% translate "Retake deadlines" as tr_retake_deadlines %}
+          {% translate "First retake within (periods)" as tr_first_retake_within_periods %}
+          {% translate "Second retake within (periods)" as tr_second_retake_within_periods %}
+          {% translate "Missed deadline" as tr_missed_deadline %}
+          {% translate "Enabled" as tr_enabled %}
+          {% translate "Applies to" as tr_applies_to %}
+          {% translate "All" as tr_all %}
+          {% translate "First retake" as tr_first_retake %}
+          {% translate "Second retake" as tr_second_retake %}
+          {% translate "Oral supplementary exam" as tr_oral_supplementary_exam %}
+          {% translate "Requires written exam fail" as tr_requires_written_fail %}
+          {% translate "Requires attempt number" as tr_requires_attempt_number %}
+          {% translate "From grade" as tr_from_grade %}
+          {% translate "To grade" as tr_to_grade %}
+          {% translate "Max grade after oral" as tr_max_grade_after_oral %}
+          {% translate "Replacement rules" as tr_replacement_rules %}
+          {% translate "Transfer exam attempts/state to the new module" as tr_transfer_exam_state %}
+          {% translate "Requires approval" as tr_requires_approval %}
+          {% translate "Irreversible" as tr_irreversible %}
+          {% translate "Exam rule parameters" as tr_exam_rule_parameters %}
+          {% translate "Parameters" as tr_parameters %}
+          {% translate "No parameters for this kind." as tr_no_params %}
+          {% translate "Replacement mapping" as tr_replacement_mapping %}
+          {% translate "Global (no filters)" as tr_scope_global %}
+          {% translate "Bucket only" as tr_scope_bucket %}
+          {% translate "Specialization only" as tr_scope_spec %}
+          {% translate "Bucket + specialization" as tr_scope_both %}
+
+          <script type="application/json" id="examrule-i18n-{{ form.prefix }}">
+            {
+              "schema": {
+                "MAX_ATTEMPTS": {
+                  "title": "{{ tr_max_attempts|escapejs }}",
+                  "fields": {
+                    "max_attempts": "{{ tr_max_attempts|escapejs }}",
+                    "count_written": "{{ tr_count_written_exams|escapejs }}",
+                    "count_oral": "{{ tr_count_oral_exams|escapejs }}",
+                    "missed_deadline_counts_as_fail": "{{ tr_missed_deadline_counts_as_fail|escapejs }}"
+                  }
+                },
+                "RETAKE_DEADLINE": {
+                  "title": "{{ tr_retake_deadlines|escapejs }}",
+                  "fields": {
+                    "within_periods_first_retake": "{{ tr_first_retake_within_periods|escapejs }}",
+                    "within_periods_second_retake": "{{ tr_second_retake_within_periods|escapejs }}",
+                    "missed_deadline_counts_as_fail": "{{ tr_missed_deadline_counts_as_fail|escapejs }}"
+                  }
+                },
+                "MISSED_DEADLINE": {
+                  "title": "{{ tr_missed_deadline|escapejs }}",
+                  "fields": {
+                    "enabled": "{{ tr_enabled|escapejs }}",
+                    "applies_to": "{{ tr_applies_to|escapejs }}"
+                  },
+                  "choices": {
+                    "applies_to": {
+                      "all": "{{ tr_all|escapejs }}",
+                      "first_retake": "{{ tr_first_retake|escapejs }}",
+                      "second_retake": "{{ tr_second_retake|escapejs }}"
+                    }
+                  }
+                },
+                "ORAL_SUPPLEMENTARY": {
+                  "title": "{{ tr_oral_supplementary_exam|escapejs }}",
+                  "fields": {
+                    "requires_written_fail": "{{ tr_requires_written_fail|escapejs }}",
+                    "requires_attempt_number": "{{ tr_requires_attempt_number|escapejs }}",
+                    "from_grade": "{{ tr_from_grade|escapejs }}",
+                    "to_grade": "{{ tr_to_grade|escapejs }}",
+                    "max_grade_after": "{{ tr_max_grade_after_oral|escapejs }}"
+                  }
+                },
+                "REPLACEMENT": {
+                  "title": "{{ tr_replacement_rules|escapejs }}",
+                  "fields": {
+                    "transfer_exam_state": "{{ tr_transfer_exam_state|escapejs }}",
+                    "requires_approval": "{{ tr_requires_approval|escapejs }}",
+                    "irreversible": "{{ tr_irreversible|escapejs }}"
+                  }
+                }
+              },
+              "ui": {
+                "parameters": "{{ tr_parameters|escapejs }}",
+                "exam_rule_parameters": "{{ tr_exam_rule_parameters|escapejs }}",
+                "no_params": "{{ tr_no_params|escapejs }}",
+                "replacement_mapping": "{{ tr_replacement_mapping|escapejs }}",
+                "scope_global": "{{ tr_scope_global|escapejs }}",
+                "scope_bucket": "{{ tr_scope_bucket|escapejs }}",
+                "scope_spec": "{{ tr_scope_spec|escapejs }}",
+                "scope_both": "{{ tr_scope_both|escapejs }}"
+              }
+            }
+          </script>
+
+          <div class="mt-3 space-y-3"
+              data-exam-params
+              data-prefix="{{ form.prefix }}"
+              data-initial='{{ form.params_initial_json|escapejs }}'
+              data-kind="{{ form.kind.value|default:'' }}">
+
+            <div class="space-y-2" data-exam-params-fields></div>
+
+            <div class="hidden">
+              {{ form.params_jsonb }}
+            </div>
+          </div>
+        </details>
+
+
+        <div class="h-6" aria-hidden="true"></div>
+
+        <div class="grid grid-cols-12 gap-4">
+          <div class="col-span-12 md:col-span-6">
+            {% include "unfold/helpers/field.html" with field=form.message_template_de label=_("Message template (DE)") %}
+          </div>
+          <div class="col-span-12 md:col-span-6">
+            {% include "unfold/helpers/field.html" with field=form.message_template_en label=_("Message template (EN)") %}
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </div>
+</details>
+
+{% endwith %}

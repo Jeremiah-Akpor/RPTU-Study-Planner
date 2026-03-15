@@ -1,0 +1,6 @@
+
+
+details.metric-card[data-deleted="1"] [data-inline-delete-toggle="1"],
+details.constraint-card[data-deleted="1"] [data-inline-delete-toggle="1"] {
+  pointer-events: auto;
+}

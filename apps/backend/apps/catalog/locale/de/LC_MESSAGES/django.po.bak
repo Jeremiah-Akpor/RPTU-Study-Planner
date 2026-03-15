@@ -1,0 +1,705 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: career-planner\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: de\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+
+# ----------------------------------------------------------------------------------------------------
+# Catalog Translations
+# ----------------------------------------------------------------------------------------------------
+
+msgid "Catalog"
+msgstr "Katalog"
+
+# ----------------------------------------------------------------------------------------------------
+# Catalog App — Program Model Translations
+# ----------------------------------------------------------------------------------------------------
+#: catalog/models.py:XX
+msgid "Program"
+msgstr "Studiengang"
+
+#: catalog/models.py:XX
+msgid "Programs"
+msgstr "Studiengänge"
+
+#: catalog/models.py:XX
+msgid "Code"
+msgstr "Code"
+
+#: catalog/models.py:XX
+msgid "A unique, URL-friendly code for the program (e.g., 'inf' for Informatics)."
+msgstr "Ein eindeutiger, URL-freundlicher Code für den Studiengang (z. B. „inf“ für Informatik)."
+
+#: catalog/models.py:XX
+msgid "Name"
+msgstr "Name"
+
+#: catalog/models.py:XX
+msgid "The full name of the degree program."
+msgstr "Der vollständige Name des Studiengangs."
+
+
+# ----------------------------------------------------------------------------------------------------
+# PO Version Translations
+# ----------------------------------------------------------------------------------------------------
+
+msgid "PO Version"
+msgstr "Prüfungsordnung Version"
+
+msgid "PO Versions"
+msgstr "Prüfungsordnung Versionen"
+
+# --- POVersion Field Translations (Program, Year, Dates, Status, Notes) ---
+
+
+msgid "Year"
+msgstr "Jahr"
+
+msgid "Year of the PO version, e.g., 2018"
+msgstr "Jahr der Prüfungsordnung, z. B. 2018"
+
+msgid "Effective from"
+msgstr "Gültig ab"
+
+msgid "Date from which this version is effective"
+msgstr "Datum, ab dem diese Version gültig ist"
+
+msgid "Effective to"
+msgstr "Gültig bis"
+
+msgid "Date until which this version is effective"
+msgstr "Datum, bis zu dem diese Version gültig ist"
+
+msgid "Status"
+msgstr "Status"
+
+# --- Status Choices ---
+
+msgid "active"
+msgstr "aktiv"
+
+msgid "deprecated"
+msgstr "veraltet"
+
+msgid "draft"
+msgstr "Entwurf"
+
+msgid "Notes"
+msgstr "Anmerkungen"
+
+# ----------------------------------------------------------------------------------------------------
+# Catalog App — Bucket Model Translations
+# ----------------------------------------------------------------------------------------------------
+
+
+#: catalog/models.py:XX
+msgid "The PO version this bucket belongs to."
+msgstr "Die Prüfungsordnungsversion, zu der dieser Bucket gehört."
+
+#: catalog/models.py:XX
+msgid "Key"
+msgstr "Schlüssel"
+
+#: catalog/models.py:XX
+msgid "Unique key for the bucket within the PO version."
+msgstr "Eindeutiger Schlüssel für den Bucket innerhalb der Prüfungsordnungsversion."
+
+#: catalog/models.py:XX
+msgid "Name (German)"
+msgstr "Name (Deutsch)"
+
+#: catalog/models.py:XX
+msgid "The name of the bucket in German."
+msgstr "Der Name des Buckets auf Deutsch."
+
+#: catalog/models.py:XX
+msgid "Name (English)"
+msgstr "Name (Englisch)"
+
+#: catalog/models.py:XX
+msgid "The name of the bucket in English."
+msgstr "Der Name des Buckets auf Englisch."
+
+#: catalog/models.py:XX
+msgid "Description (German)"
+msgstr "Beschreibung (Deutsch)"
+
+#: catalog/models.py:XX
+msgid "Description in German."
+msgstr "Beschreibung auf Deutsch."
+
+#: catalog/models.py:XX
+msgid "Description (English)"
+msgstr "Beschreibung (Englisch)"
+
+#: catalog/models.py:XX
+msgid "Description in English."
+msgstr "Beschreibung auf Englisch."
+
+#: catalog/models.py:XX
+msgid "Required credit points"
+msgstr "Erforderliche Leistungspunkte"
+
+#: catalog/models.py:XX
+msgid "Total required ECTS credits for this bucket."
+msgstr "Gesamtzahl der erforderlichen ECTS-Punkte für diesen Bucket."
+
+#: catalog/models.py:XX
+msgid "Parent bucket"
+msgstr "Übergeordneter Bucket"
+
+#: catalog/models.py:XX
+msgid "The parent bucket for hierarchical grouping (optional)."
+msgstr "Der übergeordnete Bucket für hierarchische Gruppierungen (optional)."
+
+#: catalog/models.py:XX
+msgid "Parent bucket must belong to the same PO version."
+msgstr "Der übergeordnete Bucket muss zur selben Prüfungsordnungsversion gehören."
+
+#: catalog/models.py:XX
+msgid "Bucket"
+msgstr "Bucket"
+
+#: catalog/models.py:XX
+msgid "Buckets"
+msgstr "Buckets"
+
+
+# ----------------------------------------------------------------------------------------------------
+# Catalog App — Specialization Model Translations
+# ----------------------------------------------------------------------------------------------------
+
+
+#: catalog/models.py:XX
+msgid "The PO version this specialization is part of."
+msgstr "Die Prüfungsordnungsversion, zu der diese Vertiefung gehört."
+
+
+#: catalog/models.py:XX
+msgid "Unique key for the specialization within the PO version."
+msgstr "Eindeutiger Schlüssel für die Vertiefung innerhalb der Prüfungsordnungsversion."
+
+
+#: catalog/models.py:XX
+msgid "The name of the specialization in German."
+msgstr "Der Name der Vertiefung auf Deutsch."
+
+
+
+#: catalog/models.py:XX
+msgid "The name of the specialization in English."
+msgstr "Der Name der Vertiefung auf Englisch."
+
+
+#: catalog/models.py:XX
+msgid "Specialization coordinator"
+msgstr "Vertiefungskoordinator"
+
+#: catalog/models.py:XX
+msgid "Name of the specialization coordinator."
+msgstr "Name des Vertiefungskoordinators."
+
+#: catalog/models.py:XX
+msgid "Career opportunities"
+msgstr "Karrieremöglichkeiten"
+
+#: catalog/models.py:XX
+msgid "Potential career paths related to this specialization."
+msgstr "Mögliche Karrierepfade im Zusammenhang mit dieser Vertiefung."
+
+#: catalog/models.py:XX
+msgid "Modules"
+msgstr "Module"
+
+#: catalog/models.py:XX
+msgid "Modules associated with this specialization."
+msgstr "Module, die dieser Vertiefung zugeordnet sind."
+
+#: catalog/models.py:XX
+msgid "Specialization"
+msgstr "Vertiefung"
+
+#: catalog/models.py:XX
+msgid "Specializations"
+msgstr "Vertiefungen"
+
+# ----------------------------------------------------------------------------------------------------
+# Catalog App — Choices (Module Enums)
+# ----------------------------------------------------------------------------------------------------
+
+# ModuleArea
+#: catalog/models.py:XX
+msgid "CORE"
+msgstr "Kernbereich"
+
+#: catalog/models.py:XX
+msgid "VERT"
+msgstr "Vertiefung"
+
+#: catalog/models.py:XX
+msgid "ERG"
+msgstr "Ergänzung"
+
+
+
+# ModuleType
+#: catalog/models.py:XX
+msgid "VORLESUNG"
+msgstr "Vorlesung"
+
+#: catalog/models.py:XX
+msgid "PROJEKT"
+msgstr "Projekt"
+
+#: catalog/models.py:XX
+msgid "SEMINAR"
+msgstr "Seminar"
+
+#: catalog/models.py:XX
+msgid "THESIS"
+msgstr "Abschlussarbeit"
+
+#: catalog/models.py:XX
+msgid "PRAKTIKUM"
+msgstr "Praktikum"
+
+#: catalog/models.py:XX
+msgid "SONSTIGES"
+msgstr "Sonstiges"
+
+
+#: catalog/models.py:XX
+msgid "hidden"
+msgstr "versteckt"
+
+# ExamMode
+#: catalog/models.py:XX
+msgid "WRITTEN"
+msgstr "Schriftlich"
+
+#: catalog/models.py:XX
+msgid "ORAL"
+msgstr "Mündlich"
+
+#: catalog/models.py:XX
+msgid "PRESENTATION"
+msgstr "Präsentation"
+
+#: catalog/models.py:XX
+msgid "REPORT"
+msgstr "Bericht/Hausarbeit"
+
+#: catalog/models.py:XX
+msgid "PRACTICAL"
+msgstr "Praktisch"
+
+#: catalog/models.py:XX
+msgid "OTHER"
+msgstr "Sonstiges"
+
+#: catalog/models.py:XX
+msgid "NONE"
+msgstr "Keine"
+
+#: catalog/models.py:XX
+msgid "WRITTEN/ORAL"
+msgstr "Schriftlich/Mündlich"
+
+#: catalog/models.py:XX
+msgid "PORTFOLIO"
+msgstr "Portfolio"
+
+# Workload
+#: catalog/models.py:XX
+msgid "2V+1U"
+msgstr "2V+1U"
+
+#: catalog/models.py:XX
+msgid "3V+2U"
+msgstr "3V+2U"
+
+#: catalog/models.py:XX
+msgid "4V+2U"
+msgstr "4V+2U"
+
+#: catalog/models.py:XX
+msgid "2L"
+msgstr "2L"
+
+#: catalog/models.py:XX
+msgid "4V+4U"
+msgstr "4V+4U"
+
+#: catalog/models.py:XX
+msgid "2V+2U"
+msgstr "2V+2U"
+
+#: catalog/models.py:XX
+msgid "2V"
+msgstr "2V"
+
+#: catalog/models.py:XX
+msgid "4L"
+msgstr "4L"
+
+#: catalog/models.py:XX
+msgid "3V+1U"
+msgstr "3V+1U"
+
+#: catalog/models.py:XX
+msgid "3V+3U"
+msgstr "3V+3U"
+
+
+# ----------------------------------------------------------------------------------------------------
+# Catalog App — Module Model Translations
+# ----------------------------------------------------------------------------------------------------
+#: catalog/models.py:XX
+msgid "Module"
+msgstr "Modul"
+
+#: catalog/models.py:XX
+msgid "Modules"
+msgstr "Module"
+
+#: catalog/models.py:XX
+
+#: catalog/models.py:XX
+msgid "Unique module code (e.g., 'INF-101')."
+msgstr "Eindeutiger Modulkürzel (z. B. „INF-101“)."
+
+
+
+#: catalog/models.py:XX
+msgid "The module name in German."
+msgstr "Der Modulname auf Deutsch."
+
+
+
+#: catalog/models.py:XX
+msgid "The module name in English."
+msgstr "Der Modulname auf Englisch."
+
+#: catalog/models.py:XX
+msgid "Credit points (ECTS)"
+msgstr "Leistungspunkte (ECTS)"
+
+#: catalog/models.py:XX
+msgid "ECTS credits awarded for completing the module."
+msgstr "ECTS-Punkte, die für den Abschluss des Moduls vergeben werden."
+
+#: catalog/models.py:XX
+msgid "Area"
+msgstr "Bereich"
+
+#: catalog/models.py:XX
+msgid "The academic area this module belongs to."
+msgstr "Der akademische Bereich, zu dem dieses Modul gehört."
+
+#: catalog/models.py:XX
+msgid "Type"
+msgstr "Typ"
+
+#: catalog/models.py:XX
+msgid "The type of academic activity (e.g., lecture, project)."
+msgstr "Art der akademischen Aktivität (z. B. Vorlesung, Projekt)."
+
+#: catalog/models.py:XX
+msgid "Status"
+msgstr "Status"
+
+#: catalog/models.py:XX
+msgid "The availability status of the module."
+msgstr "Der Verfügbarkeitsstatus des Moduls."
+
+#: catalog/models.py:XX
+msgid "Active from"
+msgstr "Aktiv ab"
+
+#: catalog/models.py:XX
+msgid "Date from which the module is offered."
+msgstr "Datum, ab dem das Modul angeboten wird."
+
+#: catalog/models.py:XX
+msgid "Active to"
+msgstr "Aktiv bis"
+
+#: catalog/models.py:XX
+msgid "Date until which the module is offered."
+msgstr "Datum, bis zu dem das Modul angeboten wird."
+
+#: catalog/models.py:XX
+msgid "Offered in"
+msgstr "Angeboten in"
+
+#: catalog/models.py:XX
+msgid "The semester(s) in which the module is offered."
+msgstr "Die Semester, in denen das Modul angeboten wird."
+
+#: catalog/models.py:XX
+msgid "Language"
+msgstr "Unterrichtssprache"
+
+#: catalog/models.py:XX
+msgid "Language of instruction."
+msgstr "Sprache der Lehrveranstaltung."
+
+#: catalog/models.py:XX
+msgid "URL"
+msgstr "URL"
+
+#: catalog/models.py:XX
+msgid "Link to the module description on the university website."
+msgstr "Link zur Modulbeschreibung auf der Universitätswebsite."
+
+#: catalog/models.py:XX
+msgid "Examination mode"
+msgstr "Prüfungsform"
+
+#: catalog/models.py:XX
+msgid "The primary examination mode for this module."
+msgstr "Die primäre Prüfungsform für dieses Modul."
+
+#: catalog/models.py:XX
+msgid "Workload"
+msgstr "Arbeitsaufwand"
+
+#: catalog/models.py:XX
+msgid "Workload in hours per week (e.g., '2V+1U')."
+msgstr "Arbeitsaufwand in Stunden pro Woche (z. B. „2V+1U“)."
+
+# ----- Offered-in choices -----
+#: catalog/models.py:XX
+msgid "Winter semester"
+msgstr "Wintersemester"
+
+#: catalog/models.py:XX
+msgid "Summer semester"
+msgstr "Sommersemester"
+
+#: catalog/models.py:XX
+msgid "Winter/Summer semester"
+msgstr "Winter-/Sommersemester"
+
+# ----- Language choices -----
+#: catalog/models.py:XX
+msgid "German"
+msgstr "Deutsch"
+
+#: catalog/models.py:XX
+msgid "English"
+msgstr "Englisch"
+
+#: catalog/models.py:XX
+msgid "German/English"
+msgstr "Deutsch/Englisch"
+
+
+# ----------------------------------------------------------------------------------------------------
+# Catalog App — ModuleBucket Model Translations
+# ----------------------------------------------------------------------------------------------------
+#: catalog/models.py:XX
+msgid "Module Bucket"
+msgstr "Modul-Bucket"
+
+#: catalog/models.py:XX
+msgid "Module Buckets"
+msgstr "Modul-Buckets"
+
+#: catalog/models.py:XX
+msgid "Module"
+msgstr "Modul"
+
+#: catalog/models.py:XX
+msgid "The module being placed in the bucket."
+msgstr "Das Modul, das in den Bucket eingeordnet wird."
+
+#: catalog/models.py:XX
+msgid "Bucket"
+msgstr "Bucket"
+
+#: catalog/models.py:XX
+msgid "The bucket where the module is placed."
+msgstr "Der Bucket, in den das Modul eingeordnet wird."
+
+#: catalog/models.py:XX
+msgid "%(module)s is deny-listed for %(po)s."
+msgstr "%(module)s steht für %(po)s auf der Sperrliste."
+
+# ----------------------------------------------------------------------------------------------------
+# Catalog App — SpecModule Model & Choices
+# ----------------------------------------------------------------------------------------------------
+
+# Model & fields
+#: catalog/models.py:XX
+msgid "Specialization Module"
+msgstr "Vertiefungsmodul"
+
+#: catalog/models.py:XX
+msgid "Specialization Modules"
+msgstr "Vertiefungsmodule"
+
+#: catalog/models.py:XX
+msgid "Module"
+msgstr "Modul"
+
+#: catalog/models.py:XX
+msgid "The module linked to the specialization."
+msgstr "Das Modul, das mit der Vertiefung verknüpft ist."
+
+#: catalog/models.py:XX
+msgid "Specialization"
+msgstr "Vertiefung"
+
+#: catalog/models.py:XX
+msgid "The specialization this module belongs to."
+msgstr "Die Vertiefung, zu der dieses Modul gehört."
+
+#: catalog/models.py:XX
+msgid "Allowed in"
+msgstr "Anrechenbar in"
+
+#: catalog/models.py:XX
+msgid "Counts as specialization (VERT), elective (ERG), or both."
+msgstr "Anrechenbar als Vertiefung (VERT), Ergänzung (ERG) oder beides."
+
+#: catalog/models.py:XX
+msgid "Kind"
+msgstr "Art"
+
+#: catalog/models.py:XX
+msgid "The type of activity within the specialization."
+msgstr "Die Art der Aktivität innerhalb der Vertiefung."
+
+#: catalog/models.py:XX
+msgid "Notes"
+msgstr "Anmerkungen"
+
+#: catalog/models.py:XX
+msgid "Additional notes about the module's role in the specialization."
+msgstr "Zusätzliche Hinweise zur Rolle des Moduls in der Vertiefung."
+
+# Choices — AllowedIn
+#: catalog/models.py:XX
+msgid "VERT"
+msgstr "Vertiefung"
+
+#: catalog/models.py:XX
+msgid "ERG"
+msgstr "Ergänzung"
+
+#: catalog/models.py:XX
+msgid "BOTH"
+msgstr "Beides"
+
+# Choices — SpecKind
+#: catalog/models.py:XX
+msgid "LECTURE"
+msgstr "Vorlesung"
+
+#: catalog/models.py:XX
+msgid "PROJECT"
+msgstr "Projekt"
+
+#: catalog/models.py:XX
+msgid "SEMINAR"
+msgstr "Seminar"
+
+#: catalog/models.py:XX
+msgid "OTHER"
+msgstr "Sonstiges"
+
+
+# ----------------------------------------------------------------------------------------------------
+# Catalog App — DenyList Model Translations
+# ----------------------------------------------------------------------------------------------------
+#: catalog/models.py:XX
+msgid "Denylist Entry"
+msgstr "Sperrlisten-Eintrag"
+
+#: catalog/models.py:XX
+msgid "Denylist Entries"
+msgstr "Sperrlisten-Einträge"
+
+#: catalog/models.py:XX
+msgid "Denied module"
+msgstr "Gesperrtes Modul"
+
+#: catalog/models.py:XX
+msgid "The module that is not allowed for the program or PO version."
+msgstr "Das Modul, das für den Studiengang oder die Prüfungsordnungsversion nicht zulässig ist."
+
+#: catalog/models.py:XX
+msgid "Program"
+msgstr "Studiengang"
+
+#: catalog/models.py:XX
+msgid "The study program for which the module is denied."
+msgstr "Der Studiengang, für den das Modul gesperrt ist."
+
+
+
+#: catalog/models.py:XX
+msgid "Optional: the specific PO version (must belong to the program)."
+msgstr "Optional: die spezifische Prüfungsordnungsversion (muss zum Studiengang gehören)."
+
+#: catalog/models.py:XX
+msgid "Reason"
+msgstr "Begründung"
+
+#: catalog/models.py:XX
+msgid "Optional explanation for why the module is denied."
+msgstr "Optionale Begründung, warum das Modul gesperrt ist."
+
+#: catalog/models.py:XX
+msgid "po_version must belong to the given program."
+msgstr "Die po_version muss zum angegebenen Studiengang gehören."
+
+
+# ----------------------------------------------------------------------------------------------------
+# Catalog App — Crosswalk Model Translations
+# ----------------------------------------------------------------------------------------------------
+#: catalog/models.py:XX
+msgid "Crosswalk Entry"
+msgstr "Überkreuzungseintrag"
+
+#: catalog/models.py:XX
+msgid "Crosswalk Entries"
+msgstr "Überkreuzungseinträge"
+
+#: catalog/models.py:XX
+msgid "From module"
+msgstr "Ausgangsmodul"
+
+#: catalog/models.py:XX
+msgid "The source module (can be substituted)."
+msgstr "Das Ausgangsmodul (kann ersetzt werden)."
+
+#: catalog/models.py:XX
+msgid "To module"
+msgstr "Zielmodul"
+
+#: catalog/models.py:XX
+msgid "The destination module (substitute)."
+msgstr "Das Zielmodul (Ersatz)."
+
+#: catalog/models.py:XX
+msgid "Reason"
+msgstr "Begründung"
+
+#: catalog/models.py:XX
+msgid "Explanation for the substitution or relationship."
+msgstr "Begründung für den Ersatz oder die Beziehung."
+
+#: catalog/models.py:XX
+msgid "Rule reference"
+msgstr "Regelreferenz"
+
+#: catalog/models.py:XX
+msgid "Optional reference to a rule/regulation defining this crosswalk."
+msgstr "Optionale Referenz auf eine Regel/Vorschrift, die diese Überkreuzung definiert."
+

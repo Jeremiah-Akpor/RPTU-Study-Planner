@@ -1,0 +1,61 @@
+po_version_code: BSC-INF-PO-2018
+constraints:
+- key: req.lp.pflicht.total
+  severity: error
+  expr_jsonb:
+    and:
+    - ==:
+      - var: metrics.sum.pflichtbereich.total
+      - 120
+  message_template: <div>Du benötigst insgesamt 120 LP im Pflichtbereich. </div>
+  notes: <div>Summe aller Pflichtmodule im Kernstudium gemäß Prüfungsordnung (120
+    LP).</div>
+- key: req.lp.se
+  severity: error
+  expr_jsonb:
+    and:
+    - ==:
+      - var: metrics.sum.lp.se
+      - 44
+  message_template: <div>Der Bereich Software-Entwicklung erfordert 44 LP.</div>
+  notes: <div>Aggregation der Leistungspunkte für die Säule "Software-Entwicklung"
+    (44 LP).</div>
+- key: req.lp.is
+  severity: error
+  expr_jsonb:
+    and:
+    - ==:
+      - var: metrics.sum.lp.is
+      - 36
+  message_template: <div>Der Bereich Informatik-Systeme erfordert 36 LP. </div>
+  notes: <div>Aggregation der Leistungspunkte für die Säule "Informatiksysteme" (36
+    LP).</div>
+- key: req.lp.ueq
+  severity: error
+  expr_jsonb:
+    and:
+    - ==:
+      - var: metrics.sum.lp.ueq
+      - 7
+  message_template: <div>Es werden 7 LP in überfachlichen Qualifikationen benötigt.
+    </div>
+  notes: <div>Leistungspunkte für fächerübergreifende Kompetenzen (7 LP).</div>
+- key: req.lp.th
+  severity: error
+  expr_jsonb:
+    and:
+    - ==:
+      - var: metrics.sum.lp.th
+      - 33
+  message_template: <div>Bereich Theoretische Grundlagen erfordert 33 LP. </div>
+  notes: <div>Aggregation der Leistungspunkte für die Säule "Theoretische Grundlagen"
+    (33 LP).</div>
+- key: no.deny.module
+  severity: error
+  expr_jsonb:
+    and:
+    - ==:
+      - var: metrics.no.denied.model
+      - 0
+  message_template: <div>One of the selected module not allowed in denylist</div>
+  notes: ''

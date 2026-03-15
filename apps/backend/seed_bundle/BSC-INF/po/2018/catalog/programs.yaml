@@ -1,0 +1,5 @@
+programs:
+- code: BSC-INF
+  name: Bachelor Informatik
+- code: SOC-INF
+  name: Soziale Informatik

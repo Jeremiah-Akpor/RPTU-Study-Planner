@@ -1,0 +1,130 @@
+po_version_code: BSC-INF-PO-2018
+metrics:
+- code: sum.pflichtbereich.total
+  title: Pflichtbereich (Gesamt-LP)
+  description: <div>Gesamtsumme aller Pflichtmodule im Kernstudium (120 LP).</div>
+  metric_type: bucket_lp_sum
+  bucket_key: bsc-inf-core
+  selector_params: {}
+  selector_jsonb:
+    domain: planned_modules
+    filters:
+    - op: '='
+      field: bucket_id
+      value: 1
+    distinct: true
+    round_to: null
+    aggregation: sum
+    value_field: credit_points
+  aggregation: sum
+  value_field: credit_points
+  distinct: true
+  round_to: null
+- code: sum.lp.se
+  title: Software-Entwicklung (Gesamt-LP)
+  description: <div>Aggregation der Leistungspunkte für die Säule "Software-Entwicklung"
+    (44 LP).</div>
+  metric_type: bucket_lp_sum
+  bucket_key: bsc-inf-core-software-development
+  selector_params: {}
+  selector_jsonb:
+    domain: planned_modules
+    filters:
+    - op: '='
+      field: bucket_id
+      value: 3
+    distinct: true
+    round_to: null
+    aggregation: sum
+    value_field: credit_points
+  aggregation: sum
+  value_field: credit_points
+  distinct: true
+  round_to: null
+- code: sum.lp.is
+  title: Informatik-Systeme (Gesamt-LP)
+  description: <div>Aggregation der Leistungspunkte für die Säule "Informatiksysteme"
+    (36 LP).</div>
+  metric_type: bucket_lp_sum
+  bucket_key: bsc-inf-core-computer-systems
+  selector_params: {}
+  selector_jsonb:
+    domain: planned_modules
+    filters:
+    - op: '='
+      field: bucket_id
+      value: 2
+    distinct: true
+    round_to: null
+    aggregation: sum
+    value_field: credit_points
+  aggregation: sum
+  value_field: credit_points
+  distinct: true
+  round_to: null
+- code: sum.lp.th
+  title: Theoretische Grundlagen (Gesamt-LP)
+  description: <div>Aggregation der Leistungspunkte für die Säule "Theoretische Grundlagen"
+    (33 LP).</div>
+  metric_type: bucket_lp_sum
+  bucket_key: bsc-inf-core-theory
+  selector_params: {}
+  selector_jsonb:
+    domain: planned_modules
+    filters:
+    - op: '='
+      field: bucket_id
+      value: 4
+    distinct: true
+    round_to: null
+    aggregation: sum
+    value_field: credit_points
+  aggregation: sum
+  value_field: credit_points
+  distinct: true
+  round_to: null
+- code: sum.lp.ueq
+  title: Überfachliche Qualifikation
+  description: <div>Leistungspunkte für fächerübergreifende Kompetenzen (7 LP).</div>
+  metric_type: bucket_lp_sum
+  bucket_key: bsc-inf-core-ueberfachlich
+  selector_params: {}
+  selector_jsonb:
+    domain: planned_modules
+    filters:
+    - op: '='
+      field: bucket_id
+      value: 5
+    distinct: true
+    round_to: null
+    aggregation: sum
+    value_field: credit_points
+  aggregation: sum
+  value_field: credit_points
+  distinct: true
+  round_to: null
+- code: no.denied.model
+  title: DenyList
+  description: <div>Module Must not be part of the deny list</div>
+  metric_type: selector
+  bucket_key: null
+  selector_params:
+    domain: planned_modules
+    filters:
+    - op: is
+      field: denylist
+      value: true
+  selector_jsonb:
+    domain: planned_modules
+    filters:
+    - op: is
+      field: denylist
+      value: true
+    distinct: true
+    round_to: null
+    aggregation: count
+    value_field: credit_points
+  aggregation: count
+  value_field: credit_points
+  distinct: true
+  round_to: null

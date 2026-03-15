@@ -1,0 +1,42 @@
+{# includes/metric_formset.html #}
+{% load i18n unfold %}
+
+{% if formset %}
+  {{ formset.management_form }}
+
+  {% component "unfold/components/card.html" with title=_("Step 2: Metrics") class="mb-6" %}
+    <div class="flex items-center justify-between mb-3">
+      <div class="text-sm text-base-500">
+        {% blocktrans with n=formset.total_form_count %}{{ n }} metric{{ n|pluralize }}{% endblocktrans %}
+      </div>
+
+    </div>
+
+    <div id="metrics-inline" class="space-y-5">
+      {% for form in formset.forms %}
+        {% include "includes/metric_form.html" with form=form index=forloop.counter formset_prefix=formset.prefix %}
+      {% empty %}
+        <div id="metrics-empty-state" class="rounded-default border border-dashed p-6 text-sm text-base-500">
+          {% trans "No metrics yet — add your first one." %}
+        </div>
+      {% endfor %}
+    </div>
+
+    <div class="mt-4">
+      <button
+        type="button"
+        class="button"
+        hx-get="{% url 'admin:poruleset_metric_empty_row' %}?prefix={{ formset.prefix }}&po_id={{ po_version.id }}"
+        hx-include="[name='{{ formset.prefix }}-TOTAL_FORMS']"
+        hx-target="#metrics-inline"
+        hx-swap="beforeend">
+        + {% trans "Add metric" %}
+      </button>
+    </div>
+  {% endcomponent %}
+
+{% else %}
+  <div class="rounded-default border border-dashed p-6 text-sm text-base-500">
+    {% trans "Select a PO version to configure metrics." %}
+  </div>
+{% endif %}

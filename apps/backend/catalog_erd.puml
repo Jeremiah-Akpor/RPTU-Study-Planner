@@ -1,0 +1,116 @@
+@startuml
+
+entity Program {
+  *id: bigint
+  created_at: timestamp with time zone
+  updated_at: timestamp with time zone
+  code: varchar
+  name: varchar
+}
+entity POVersion {
+  *id: bigint
+  created_at: timestamp with time zone
+  updated_at: timestamp with time zone
+  program_id: bigint
+  code: varchar
+  year: integer
+  effective_from: date
+  effective_to: date
+  status: varchar
+  notes: text
+}
+entity Bucket {
+  *id: bigint
+  created_at: timestamp with time zone
+  updated_at: timestamp with time zone
+  po_version_id: bigint
+  key: varchar
+  name_de: varchar
+  name_en: varchar
+  description_de: text
+  description_en: text
+  required_credit_points: integer
+  parent_bucket_id: bigint
+}
+entity Specialization {
+  *id: bigint
+  created_at: timestamp with time zone
+  updated_at: timestamp with time zone
+  po_version_id: bigint
+  key: varchar
+  name_de: varchar
+  name_en: varchar
+  description_de: text
+  description_en: text
+  specialization_coordinator: varchar
+  career_opportunites: text
+}
+entity Module {
+  *id: bigint
+  created_at: timestamp with time zone
+  updated_at: timestamp with time zone
+  code: varchar
+  name_de: varchar
+  name_en: varchar
+  credit_points: smallint
+  area: varchar
+  type: varchar
+  status: varchar
+  active_from: date
+  active_to: date
+  offered_in: varchar
+  language: varchar
+  url: varchar
+  exams_mode: varchar
+  workload: varchar
+}
+entity ModuleBucket {
+  *id: bigint
+  created_at: timestamp with time zone
+  updated_at: timestamp with time zone
+  module_id: bigint
+  bucket_id: bigint
+}
+entity SpecModule {
+  *id: bigint
+  created_at: timestamp with time zone
+  updated_at: timestamp with time zone
+  module_id: bigint
+  specialization_id: bigint
+  allowed_in: varchar
+  kind: varchar
+  notes: text
+}
+entity DenyList {
+  *id: bigint
+  created_at: timestamp with time zone
+  updated_at: timestamp with time zone
+  denied_module_id: bigint
+  program_id: bigint
+  po_version_id: bigint
+  reason: text
+}
+entity Crosswalk {
+  *id: bigint
+  created_at: timestamp with time zone
+  updated_at: timestamp with time zone
+  from_module_id: bigint
+  to_module_id: bigint
+  reason: text
+  rule_ref: varchar
+}
+Module }|--|{ Specialization
+POVersion }|--|| Program
+Bucket }|--|| POVersion
+Bucket }|--|| Bucket
+Crosswalk }|--|| Module
+ModuleBucket }|--|| Module
+ModuleBucket }|--|| Bucket
+SpecModule }|--|| Module
+SpecModule }|--|| Specialization
+Specialization }|--|| POVersion
+DenyList }|--|| Module
+DenyList }|--|| Program
+DenyList }|--|| POVersion
+
+@enduml

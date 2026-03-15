@@ -1,0 +1,158 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: career-planner\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-01-23 20:53+0100\n"
+"Language: de\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: apps/core/admin.py:42
+msgid "Save"
+msgstr ""
+
+#: apps/core/admin.py:55
+msgid "Only versions that have both EN and DE content are selectable."
+msgstr ""
+
+#: apps/core/admin.py:59
+msgid "CSV template used for exam plan export."
+msgstr ""
+
+#: apps/core/admin.py:64
+msgid "HTML template used for exam plan export."
+msgstr ""
+
+#: apps/core/admin.py:69
+msgid "PNG logo used in the exam plan export."
+msgstr ""
+
+# ----------------------------------------------------------------------------------------------------
+# Core App Translations
+# ----------------------------------------------------------------------------------------------------
+#: apps/core/models.py:13
+msgid "Created at"
+msgstr "Erstellt am"
+
+#: apps/core/models.py:14
+msgid "The date and time when this object was created."
+msgstr "Das Datum und die Uhrzeit, zu der dieses Objekt erstellt wurde."
+
+#: apps/core/models.py:18
+msgid "Updated at"
+msgstr "Aktualisiert am"
+
+#: apps/core/models.py:19
+msgid "The date and time when this object was last updated."
+msgstr ""
+"Das Datum und die Uhrzeit, zu der dieses Objekt zuletzt aktualisiert wurde."
+
+#: apps/core/models.py:24
+msgid "Timestamped Model"
+msgstr "Modell mit Zeitstempel"
+
+#: apps/core/models.py:25
+msgid "Timestamped Models"
+msgstr "Modelle mit Zeitstempel"
+
+#: apps/core/models.py:30
+msgid "Local"
+msgstr ""
+
+#: apps/core/models.py:31
+msgid "OIDC"
+msgstr ""
+
+#: apps/core/models.py:37
+msgid "Authentication mode"
+msgstr ""
+
+#: apps/core/models.py:38
+msgid "Select the authentication mode for the platform."
+msgstr ""
+
+#: apps/core/models.py:42
+msgid "Student IDP only"
+msgstr ""
+
+#: apps/core/models.py:43
+msgid "Disable password login for students when OIDC is enabled."
+msgstr ""
+
+#: apps/core/models.py:47 apps/core/models.py:48
+msgid "Auth Settings"
+msgstr ""
+
+#: apps/core/models.py:51
+msgid "Authentication settings"
+msgstr ""
+
+#: apps/core/models.py:57
+msgid "Version"
+msgstr ""
+
+#: apps/core/models.py:58
+msgid "Version string, e.g. 2026-01-01."
+msgstr ""
+
+#: apps/core/models.py:61
+msgid "Content (EN)"
+msgstr ""
+
+#: apps/core/models.py:62
+msgid "Terms and conditions content in English (Markdown)."
+msgstr ""
+
+#: apps/core/models.py:66
+msgid "Content (DE)"
+msgstr ""
+
+#: apps/core/models.py:67
+msgid "Terms and conditions content in German (Markdown)."
+msgstr ""
+
+#: apps/core/models.py:72
+msgid "Active"
+msgstr ""
+
+#: apps/core/models.py:73
+msgid "Marks the currently active terms version."
+msgstr ""
+
+#: apps/core/models.py:77 apps/core/models.py:78
+msgid "Terms and Conditions"
+msgstr ""
+
+#: apps/core/models.py:95
+msgid "Key"
+msgstr ""
+
+#: apps/core/models.py:96
+msgid "Singleton key for the exam plan template."
+msgstr ""
+
+#: apps/core/models.py:99
+msgid "CSV Template"
+msgstr ""
+
+#: apps/core/models.py:100
+msgid "CSV template content used for exam plan export."
+msgstr ""
+
+#: apps/core/models.py:103
+msgid "HTML Template"
+msgstr ""
+
+#: apps/core/models.py:104
+msgid "HTML template content used for exam plan export."
+msgstr ""
+
+#: apps/core/models.py:108
+msgid "Exam Plan Template"
+msgstr ""
+
+#: apps/core/models.py:109
+msgid "Exam Plan Templates"
+msgstr ""

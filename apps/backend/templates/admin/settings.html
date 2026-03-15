@@ -1,0 +1,98 @@
+{% extends "unfold/layouts/base.html" %}
+{% load static i18n unfold %}
+
+{% block extrahead %}
+  {{ block.super }}
+  <script src="{% url 'admin:jsi18n' %}"></script>
+  {{ form.media }}
+{% endblock %}
+
+{% block content %}
+  <h1 class="text-2xl font-semibold mb-6">{{ title }}</h1>
+
+  {% component "unfold/components/container.html" %}
+    <form method="post" class="space-y-8" enctype="multipart/form-data" novalidate>
+      {% csrf_token %}
+
+      {% component "unfold/components/card.html" with title=_("Authentication") class="mb-6" %}
+        {% include "unfold/helpers/field.html" with field=form.auth_mode %}
+      {% endcomponent %}
+
+      {% component "unfold/components/card.html" with title=_("Terms & Conditions") %}
+        {% include "unfold/helpers/field.html" with field=form.active_terms_version %}
+      {% endcomponent %}
+
+      {% component "unfold/components/card.html" with title=_("Exam Plan Templates") %}
+        <div class="rounded-default border border-base-200 dark:border-base-800 p-4 mb-5">
+          
+          {% include "unfold/helpers/field.html" with field=form.exam_plan_csv %}
+        </div>
+        <div class="mt-2 mb-6">
+          <div class="flex items-center gap-3">
+            {% component "unfold/components/button.html" with href=preview_csv_url target="_blank" rel="noopener" %}
+              {% trans "Preview CSV" %}
+            {% endcomponent %}
+            <span class="text-xs text-subtle dark:text-base-400">
+              {% trans "Opens the generated CSV from the export endpoint." %}
+            </span>
+          </div>
+        </div>
+        <div class="rounded-default border border-base-200 dark:border-base-800 p-4 mb-5">
+          
+          {% include "unfold/helpers/field.html" with field=form.exam_plan_html %}
+        </div>
+        <div class="mt-2">
+          <div class="flex items-center gap-3">
+            {% component "unfold/components/button.html" with href=preview_html_url target="_blank" rel="noopener" %}
+              {% trans "Preview HTML" %}
+            {% endcomponent %}
+            
+          </div>
+          <span class="text-xs text-subtle dark:text-base-400">
+              {% trans "Opens the generated HTML from the export endpoint." %}
+            </span>
+        </div>
+        <div class="pt-4"></div>
+        <div class="mt-2">
+          <div class="flex items-center gap-3">
+            {% component "unfold/components/button.html" with href=preview_pdf_url target="_blank" rel="noopener" %}
+              {% trans "Preview PDF" %}
+            {% endcomponent %}
+            
+          </div>
+          <span class="text-xs text-subtle dark:text-base-400">
+              {% trans "Opens the generated PDF from the export endpoint." %}
+            </span>
+        </div>
+        <div class="rounded-default border border-base-200 dark:border-base-800 p-4 mt-5">
+          {% include "unfold/helpers/field.html" with field=form.exam_plan_logo %}
+          {% if exam_plan_logo_preview %}
+            <div class="mt-3">
+              <img src="{{ exam_plan_logo_preview }}" alt="{% trans 'Exam plan logo preview' %}" class="max-h-24 rounded-default border border-base-200 dark:border-base-800 bg-white p-2">
+            </div>
+          {% endif %}
+        </div>
+      {% endcomponent %}
+
+      <div class=" pt-6"></div>
+      <div class="flex justify-end">
+        {% component "unfold/components/button.html" with submit=1 %}{% trans "Save" %}{% endcomponent %}
+      </div>
+    </form>
+    {{ form.media }}
+    <script>
+      (function () {
+        function refreshEditors() {
+          document.querySelectorAll(".CodeMirror").forEach(function (el) {
+            if (el && el.CodeMirror) {
+              el.CodeMirror.refresh();
+            }
+          });
+        }
+        window.addEventListener("load", function () {
+          setTimeout(refreshEditors, 0);
+        });
+      })();
+    </script>
+  {% endcomponent %}
+{% endblock %}

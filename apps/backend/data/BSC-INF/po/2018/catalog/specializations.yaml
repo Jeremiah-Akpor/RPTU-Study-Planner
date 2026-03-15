@@ -1,0 +1,228 @@
+program_code: BSC-INF
+specializations:
+- program_code: BSC-INF
+  key: inf-algorithms-and-deduction
+  name_de: Algorithmik und Deduktion
+  name_en: Algorithms and Deduction
+  description_de: <div>In der Algorithmik steht der Erwerb von Kenntnissen und Fähigkeiten
+    für den Umgang mit und die Entwicklung und Analyse von Algorithmen und Systemen
+    im Vordergrund. Hierbei werden Komplexitätsfragen für wichtige Problemstellungen
+    aus diesen Bereichen untersucht und für schwer lösbare Probleme alternative Lösungsansätze
+    entwickelt und untersucht. In der Deduktion steht der Erwerb von Kenntnissen und
+    Fähigkeiten für die Anwendung formaler Spezifikationsmethoden, insbesondere für
+    die Verifikation von Eigenschaften von Systemen im Vordergrund. Hierbei werden
+    unterschiedliche Spezifikationsformalismen vorgestellt und Logiken und deren Kalküle
+    untersucht, die zur Beschreibung von Eigenschaften von Systemen geeignet sind,
+    die mit diesen Formalismen beschrieben werden.</div>
+  description_en: <div>In algorithmics, the acquisition of knowledge and skills for
+    dealing with and the development and analysis of algorithms and systems in the
+    foreground. Complexity issues for important problems in these areas are examined
+    and developed and investigated alternative solutions for problems that are difficult
+    to solve. In deduction, the acquisition of knowledge and skills for the application
+    of formal specification methods, in particular for the verification of properties
+    of systems in the Foreground. Different specification formalisms are presented
+    and logics and their calculus, which are suitable for describing the properties
+    of systems, described by these formalisms.</div>
+  specialization_coordinator: Prof. Anthony Lin (AG Automatic Reasoning)
+  career_opportunities: ''
+- program_code: BSC-INF
+  key: inf-distributed-and-network-system
+  name_de: Verteilte und vernetzte Systeme
+  name_en: Distributed and Networked Systems
+  description_de: '<div>Lernziel ist die Vermittlung sowohl der theoretischen Grundlagen
+    als auch der technologischen Ausprägungen von verteilten und vernetzten Systemen
+    in ihren unterschiedlichsten Facetten: drahtgebundene vs. drahtlose Systeme, fixe
+    vs. mobile Systeme, geplante vs. selbst-organisierende Systeme, etc. Vermittelt
+    werden soll dabei eine ganzheitliche Systemsicht von der Entwicklung über den
+    Betrieb bis hin zur Bewertung und der damit verbundenen evolutionären Weiterentwicklung
+    verteilter und vernetzter Systeme. Die Entwicklung verteilter und vernetzter Systeme
+    findet dabei auf unterschiedlichen Abstraktionsebenen und mit unterschiedlichen
+    methodischen Ansätzen und Schwerpunkten statt. Der Betrieb von verteilten und
+    vernetzten Systemen muss insbesondere hinsichtlich der Performanz und Sicherheit
+    überwacht und reguliert werden. Ähnlich muss die Bewertung verteilter und vernetzter
+    Systeme mit geeigneten mathematischen und insbesondere statistischen Methoden
+    stattfinden. Der Wahlbereich vermittelt Kompetenzen sowohl hinsichtlich funktionaler
+    als auch nichtfunktionaler Eigenschaften von verteilten und vernetzten Systemen.
+    Insbesondere werden die ingenieurmäßige Entwicklung von verteilten und vernetzten
+    Systemen erlernt und Kenntnisse über moderne Kommunikationsplattformen vermittelt.
+    Hinsichtlich nichtfunktionaler Eigenschaften von verteilten und vernetzten Systemen
+    wird insbesondere auf Performanz und Sicherheit eingegangen.</div>'
+  description_en: '<div>The aim of the learning is to convey both the theoretical
+    foundations and the technological characteristics of distributed and networked
+    systems in their most diverse facets: wired vs. wireless systems, fixed vs. mobile
+    systems, planned vs. self-organizing systems, etc. The aim is to convey a holistic
+    system view from development and operation to evaluation and the associated evolutionary
+    development of distributed and networked systems. Systems. The development of
+    distributed and networked systems takes place at different levels of abstraction
+    and with different methodological approaches and focal points. The operation of
+    distributed and networked systems must be monitored and regulated, especially
+    with regard to performance and security. Similarly, the evaluation of distributed
+    and networked systems must be carried out using appropriate mathematical and,
+    in particular, statistical methods. The elective area teaches skills with regard
+    to both functional and non-functional properties of distributed and networked
+    systems. In particular, the engineering development of distributed and networked
+    systems is learned and knowledge of modern communication platforms is imparted.
+    With regard to non-functional properties of distributed and networked systems,
+    performance and security are dealt with in particular.</div>'
+  specialization_coordinator: Prof. Jens Schmitt (AG Verteilte Systeme)
+  career_opportunities: ''
+- program_code: BSC-INF
+  key: inf-embedded-system-and-robotics
+  name_de: Eingebettete Systeme und Robotik
+  name_en: Embedded Systems and Robotics
+  description_de: <div>Unter eingebetteten Systemen versteht man informationsverarbeitende
+    Hardware- und Softwaresysteme, die integraler Bestandteil komplexer technischer
+    Systeme sind und dort alle zentralen Steuerungsfunktionen übernehmen und/oder
+    kontinuierliche Datenströme in Echtzeit verarbeiten. Sie werden in fast allen
+    industriellen Produkten eingesetzt und bestimmen zunehmend deren Eigenschaften.
+    Reaktive Systeme müssen auf Ereignisse aus der Umgebung spontan und zeitgerecht
+    reagieren. Demgegenüber müssen digitale Signalverarbeitungssysteme kontinuierliche
+    Datenströme, z. B. Audio- und Videodaten, in Echtzeit filtern und bearbeiten.
+    Die Studierenden erhalten grundlegende Kenntnisse im Bereich der eingebetteten
+    Systeme am Beispiel der Robotik. Hierzu gehören ein Überblick über eingebettete
+    Systeme, eine Einführung in Basistechnologien für die Realisierung eingebetteter
+    Systeme, formale Beschreibung von Robotersysteme und Echtzeitprogrammierung.</div>
+  description_en: <div>Embedded systems are information-processing hardware and software
+    systems, which are an integral part of complex technical systems and have all
+    the central Take over control functions and/or process continuous data streams
+    in real time. They are used in almost all industrial products and increasingly
+    determine their Properties. Reactive systems must react to events from the environment
+    spontaneously and in a timely manner. react. In contrast, digital signal processing
+    systems must provide continuous data streams, e.g. audio and video data, filter
+    and edit in real time. Students gain basic knowledge in the field of embedded
+    systems using the example of robotics. This includes an overview of embedded systems,
+    an introduction to basic technologies for the realization of of embedded systems,
+    formal description of robotic systems and real-time programming.</div>
+  specialization_coordinator: Prof. Klaus Schneider (AG Eingebettete Systeme)
+  career_opportunities: ''
+- program_code: BSC-INF
+  key: inf-information-system
+  name_de: Informationssysteme
+  name_en: Information Systems
+  description_de: <div>Informationssysteme sind stark datenbankbasierte Anwendungen,
+    oft mit sehr vielen Benutzern (Tausende und mehr). Es sind transaktionsverarbeitende
+    Systeme, d. h., sie erbringen ihre Leistung in vielen, kleinen Schritten für die
+    gleichzeitig zugreifenden Benutzer. Dabei müssen sie die Integrität der Daten
+    gewährleisten sowie hohen Durchsatz und kurze Antwortzeiten schaffen. Das Modul
+    "Datenbanksysteme" vermittelt, aufbauend auf das Pflichtmodul "Informationssysteme",
+    Grundlagen- und Methodenwissen zur Anwendung von DB-Systemen. Die Studierenden
+    erwerben Fähigkeiten und Fertigkeiten für DB-Administratoren und DB-Anwendungsentwickler
+    bei Entwurf, Aufbau und Wartung von Datenbanken sowie Programmierung und Übersetzung
+    von DB-Programmen, insbesondere auf der Basis des Relationenmodells und SQL, objektorientierten
+    und objekt-relationalen Datenmodellen mit Bezug auf die Standards ODMG und SQL:1999.
+    Basierend auf den durch Pflicht- und Kernmodul im LG Informationssysteme gelegten
+    Grundlagen vermitteln die Veranstaltungen des Schwerpunktmoduls umfassendes Wissen
+    sowohl im Bereich der Funktionalität und Realisierung von Datenbanksystemen, als
+    auch im Gebiet der Entwicklung von Anwendungssystemen bzw. Systemklassen, in denen
+    Datenbanken zum Einsatz kommen.</div>
+  description_en: <div>Information systems are highly database-based applications,
+    often with a large number of users (thousands and counting). They are transaction-processing
+    systems, i.e., they provide their services in many, small steps for the simultaneously
+    accessing User. In doing so, they must ensure the integrity of the data as well
+    as create high throughput and short response times. Building on the compulsory
+    module "Information Systems", the module "Database Systems" imparts basic and
+    methodological knowledge for the application of DB systems. Students acquire skills
+    and abilities for DB administrators and DB application developers in the design,
+    construction and maintenance of databases as well as programming and translation
+    of DB programs, in particular on the basis of the relation models and SQL, object-oriented
+    and object-relational data models with Reference to the ODMG and SQL:1999 standards.
+    laid down in the LG Information Systems, the events of the Comprehensive knowledge
+    in the field of functionality and implementation database systems, as well as
+    in the field of the development of application systems or System classes in which
+    databases are used.</div>
+  specialization_coordinator: Prof. Stefan Deßloch (AG Heterogene Informationssysteme)
+  career_opportunities: ''
+- program_code: BSC-INF
+  key: inf-intelligent-system
+  name_de: Intelligente Systeme
+  name_en: Intelligent Systems
+  description_de: '<div>Der Wahlbereich Intelligente Systeme (IS) adressiert das Gebiet
+    der Künstlichen Intelligenz, das sich mit der Automatisierung von ''intelligentem''
+    Verhalten befasst: Computer, die Bilder, Sprache und Texte verstehen; Software,
+    die eigene Schlüsse zieht, die begründet, plant und autonome Entscheidungen trifft;
+    Systeme, die Sensordaten und Nutzerverhalten interpretieren und kommunizieren
+    und kooperativ mit den Nutzern zusammenwirken. IS beschäftigt sich mit Basistechnologien
+    für viele der am schnellsten wachsenden Anwendungsbereiche, wie Internet-Suche,
+    Smart Data-Mining und Analytics, Computer Vision, Social Computing, E-Commerce,
+    Smart Cities, Smart Farming, digitale Bibliotheken, Wearable Computing und intelligente
+    Benutzerschnittstellen. Die Vorlesungen behandeln symbolische und nicht-symbolische
+    Grundlagenmodelle und -verfahren, die in den Vertiefungen in aktuellen Themen
+    erweitert werden.</div>'
+  description_en: '<div>The elective area Intelligent Systems (IS) addresses the field
+    of artificial intelligence, which deals with the automation of ''intelligent''
+    behaviour: Computers that understand images, speech and text; Software that draws
+    its own conclusions, justifies, plans and makes autonomous decisions; Systems
+    that interpret and communicate sensor data and user behavior and work cooperatively
+    with users. IS deals with enabling technologies for many of the fastest-growing
+    applications, such as Internet search, smart data mining and analytics, computer
+    vision, Social Computing, E-Commerce, Smart Cities, Smart Farming, Digital Libraries,
+    Wearable computing and intelligent user interfaces. The lectures deal with symbolic
+    and non-symbolic basic models and procedures, which are expanded in the in-depth
+    sections on current topics.</div>'
+  specialization_coordinator: Prof. Marius Kloft (AG Maschinelles Lernen)
+  career_opportunities: ''
+- program_code: BSC-INF
+  key: inf-software-engineering
+  name_de: Software Engineering
+  name_en: Software Engineering
+  description_de: <div>Software Engineering befasst sich mit dem systematischen Entwerfen,
+    Herstellen und Implementieren von Software sowie mit Methoden und Verfahren zur
+    Lösung der damit verbundenen Problemstellungen. Software wird heute bereits vielfach
+    in Anwendungsbereichen genutzt, die hohe Anforderungen an bestimmte Eigenschaften
+    der Software stellen. Software ist in vielen Fällen Bestandteil eines Systems.
+    Oft sind Softwarelösungen verteilt aufgebaut. Darüber hinaus nimmt der Umfang
+    von Softwareprodukten ständig zu. Moderne Entwicklungsmethoden - z.B. die Objektorientierung
+    - ergänzen etablierte Methoden und verdrängen diese zum Teil. Dabei steigen die
+    Komplexität und der Umfang der Software-Systeme weit über das Maß hinaus, das
+    von einem Einzelnen beherrscht werden kann. Der Übergang vom „Programmieren im
+    Kleinen“ zum „Programmieren im Großen“ erfordert eine weitgehende Änderung der
+    Arbeitsmethodik. Im Wahlbereich Software Engineering werden Grundlagen zu Techniken
+    und Methoden vermittelt, die diesen Übergang vom Programmieren im Kleinen zum
+    Programmieren im Großen ermöglichen. Dies beinhaltet Prozesse, Methoden, Techniken,
+    Sprachen und Werkzeuge zur Entwicklung von Softwaresystemen. Insbesondere werden
+    Entwicklungsprozesse, die die arbeitsteilige Entwicklung regeln, Methoden und
+    Techniken, die in den Entwicklungsphasen eingesetzt werden, und begleitende Qualitätsmanagementtechniken
+    vermittelt. Die Studierenden lernen die aktuellen Ansätze für die Entwicklung
+    großer Softwaresysteme kennen und sind in der Lage, moderne Methoden und Techniken
+    in diesem Bereich einzusetzen. Im Mittelpunkt der Lerninhalte stehen Softwareprodukte
+    und Kompetenzen, die zur Mitarbeit in Projektteams erforderlich sind.</div>
+  description_en: <div>Software Engineering deals with the systematic design, manufacture
+    and implementation of software as well as methods and procedures to solve the
+    associated Problems. Software is already widely used today in application areas
+    that require high requirements. to certain properties of the software. In many
+    cases, software is part of the of a system. Software solutions are often set up
+    in a distributed manner. In addition, the scope of the of software products. Modern
+    development methods - e.g. object orientation - complement established methods
+    and partially displace them. In the process, the complexity and scope of software
+    systems are increasing far beyond the extent that that can be controlled by an
+    individual. The transition from "programming on a small scale" for "programming
+    on a large scale" requires a far-reaching change in the working methodology. In
+    the elective area of Software Engineering, the basics of techniques and methods
+    are taught, that enable this transition from programming on a small scale to programming
+    on a large scale. This includes processes, methods, techniques, languages and
+    tools for the development of software systems. In particular, development processes
+    that promote the division of labour methods and techniques used in the development
+    phases, and accompanying quality management techniques. Students learn the current
+    approaches to the development of large software systems and are able to use modern
+    methods and techniques in this area. The focus of the learning content is on software
+    products and competencies that can be used to work in project teams.</div>
+  specialization_coordinator: 'Prof. Peter Liggesmeyer (AG Software Engineering: Dependability)'
+  career_opportunities: ''
+- program_code: BSC-INF
+  key: inf-visualization-and-sceintific-computing
+  name_de: Visualisierung und Scientific Computing
+  name_en: Visualization and Scientific Computing
+  description_de: <div>Der Wahlbereich “<strong>Computergrafik</strong>” erlaubt Studierenden,
+    sich mit einer Auswahl von Problemen und Techniken der Computergrafik vertraut
+    zu machen. Es werden grundlegende Techniken der Computergrafik und ihrer Anwendungen,
+    virtuelle Umgebungen (Szenen-Modellierung etc.), geometrische Probleme und Visualisierung
+    abstrakter Datenmengen vermittelt. Des Weiteren sollen Studierende mit Bibliotheken
+    und Standardschnittstellen zur Grafikprogrammierung vertraut gemacht werden.</div>
+  description_en: <div>The elective area "<strong>Computer Graphics</strong>" allows
+    students to familiarize themselves with a selection of problems and techniques
+    of computer graphics. Basic techniques of computer graphics and their applications,
+    virtual environments (scene modelling, etc.), geometric problems and visualization
+    of abstract data sets. Furthermore, students should be familiar with libraries
+    and standard interfaces for graphics programming familiar.</div>
+  specialization_coordinator: Prof. Christoph Garth (AG Computational Topology)
+  career_opportunities: ''

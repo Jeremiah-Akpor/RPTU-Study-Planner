@@ -1,0 +1,382 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: career-planner\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-01-23 20:53+0100\n"
+"Language: de\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: apps/student/admin.py:95
+msgid "Identity"
+msgstr "Identität"
+
+#: apps/student/admin.py:97
+msgid "Study Setup"
+msgstr "Studienaufbau"
+
+#: apps/student/admin.py:112
+msgid "Onboarding"
+msgstr "Onboarding"
+
+#: apps/student/admin.py:113
+msgid "Terms of Service"
+msgstr "Nutzungsbedingungen"
+
+#: apps/student/admin.py:114
+msgid "Timestamps"
+msgstr "Zeitstempel"
+
+#: apps/student/admin.py:158 apps/student/admin.py:236
+msgid "Module"
+msgstr "Modul"
+
+#: apps/student/models/access.py:9
+msgid "Advisor"
+msgstr "Berater"
+
+#: apps/student/models/access.py:10
+msgid "Admin"
+msgstr "Admin"
+
+#: apps/student/models/access.py:13
+msgid "Pending"
+msgstr "Ausstehend"
+
+#: apps/student/models/access.py:14
+msgid "Approved"
+msgstr "Genehmigt"
+
+#: apps/student/models/access.py:15
+msgid "Rejected"
+msgstr "Abgelehnt"
+
+#: apps/student/models/custom_module.py:25
+msgid "Optional custom code (e.g., 'LANG-DE-B2')."
+msgstr "Optionaler benutzerdefinierter Code (z. B. 'LANG-DE-B2')."
+
+#: apps/student/models/custom_module.py:30
+msgid "Custom module title."
+msgstr "Titel des benutzerdefinierten Moduls."
+
+#: apps/student/models/custom_module.py:34
+msgid "Credit points (LP)."
+msgstr "Leistungspunkte (LP)."
+
+#: apps/student/models/custom_module.py:41
+msgid "Module type (e.g., lecture, project)."
+msgstr "Modultyp (z. B. Vorlesung, Projekt)."
+
+#: apps/student/models/custom_module.py:45
+msgid "Winter semester"
+msgstr "Wintersemester"
+
+#: apps/student/models/custom_module.py:45
+msgid "Summer semester"
+msgstr "Sommersemester"
+
+#: apps/student/models/custom_module.py:45
+msgid "Winter/Summer semester"
+msgstr "Winter-/Sommersemester"
+
+#: apps/student/models/custom_module.py:47
+msgid "Offered in"
+msgstr "Angeboten im"
+
+#: apps/student/models/custom_module.py:48
+msgid "The semester(s) in which the module is offered."
+msgstr "Das/die Semester, in dem/denen das Modul angeboten wird."
+
+#: apps/student/models/custom_module.py:56
+msgid "Optional bucket hint (e.g., 'UEQ' or a bucket key)."
+msgstr "Optionaler Bucket-Hinweis (z. B. 'UEQ' oder ein Bucket-Schlüssel)."
+
+#: apps/student/models/custom_module.py:77
+msgid "Custom module title is required."
+msgstr "Titel des benutzerdefinierten Moduls ist erforderlich."
+
+#: apps/student/models/custom_module.py:80
+msgid "Credit points must be > 0."
+msgstr "Leistungspunkte müssen > 0 sein."
+
+#: apps/student/models/custom_module.py:83
+msgid "Invalid module type."
+msgstr "Ungültiger Modultyp."
+
+#: apps/student/models/custom_module.py:85
+msgid "Invalid offered-in semester."
+msgstr "Ungültiges Angebotssemester."
+
+#: apps/student/models/exams_attempt.py:14
+msgid "Written"
+msgstr "Schriftlich"
+
+#: apps/student/models/exams_attempt.py:15
+msgid "Oral"
+msgstr "Mündlich"
+
+#: apps/student/models/exams_attempt.py:16
+msgid "Other"
+msgstr "Sonstiges"
+
+#: apps/student/models/exams_attempt.py:19
+#: apps/student/models/planned_module.py:15
+msgid "Passed"
+msgstr "Bestanden"
+
+#: apps/student/models/exams_attempt.py:20
+#: apps/student/models/planned_module.py:16
+msgid "Failed"
+msgstr "Nicht bestanden"
+
+#: apps/student/models/exams_attempt.py:49
+msgid "Exam period code like '2022W', '2023S'."
+msgstr "Prüfungszeitraum-Code wie '2022W', '2023S'."
+
+#: apps/student/models/exams_attempt.py:54
+msgid "Attempt number (1..n)."
+msgstr "Versuchsnr. (1..n)."
+
+#: apps/student/models/exams_attempt.py:72
+#: apps/student/models/planned_module.py:81
+msgid "Choose either a catalog module OR a custom module, not both."
+msgstr ""
+"Wählen Sie entweder ein Katalogmodul ODER ein benutzerdefiniertes Modul, "
+"nicht beides."
+
+#: apps/student/models/exams_attempt.py:77
+#: apps/student/models/planned_module.py:84
+msgid "You must select a catalog module or a custom module."
+msgstr ""
+"Sie müssen ein Katalogmodul oder ein benutzerdefiniertes Modul auswählen."
+
+#: apps/student/models/exams_attempt.py:81
+msgid "Exam period is required."
+msgstr "Prüfungszeitraum ist erforderlich."
+
+#: apps/student/models/exams_attempt.py:84
+#: apps/student/models/planned_module.py:88
+msgid "Custom module does not belong to this student."
+msgstr "Benutzerdefiniertes Modul gehört nicht zu diesem Studierenden."
+
+#: apps/student/models/planned_module.py:14
+msgid "Planned"
+msgstr "Geplant"
+
+#: apps/student/models/planned_module.py:48
+#: apps/student/models/planned_module.py:155
+msgid "Target semester number (1..N) in the student's plan."
+msgstr "Ziel-Semesternummer (1..N) im Studienplan des Studierenden."
+
+#: apps/student/models/planned_module.py:75
+msgid "Semester must be >= 1."
+msgstr "Semester muss >= 1 sein."
+
+#: apps/student/models/profile.py:10
+msgid "Not Started"
+msgstr "Nicht begonnen"
+
+#: apps/student/models/profile.py:11
+msgid "In Progress"
+msgstr "In Bearbeitung"
+
+#: apps/student/models/profile.py:12
+msgid "Completed"
+msgstr "Abgeschlossen"
+
+#: apps/student/models/profile.py:16
+msgid "Choosing Program"
+msgstr "Studiengang wählen"
+
+#: apps/student/models/profile.py:17
+msgid "Choosing Specialization"
+msgstr "Vertiefung wählen"
+
+#: apps/student/models/profile.py:18
+msgid "Accept Terms"
+msgstr "Bedingungen akzeptieren"
+
+#: apps/student/models/profile.py:19
+msgid "Choosing Specialization Modules"
+msgstr "Vertiefungsmodule wählen"
+
+#: apps/student/models/profile.py:20
+msgid "Choosing Supplementary Modules"
+msgstr "Ergänzungsmodule wählen"
+
+#: apps/student/models/profile.py:21
+msgid "Done"
+msgstr "Fertig"
+
+#: apps/student/models/profile.py:66
+msgid "University matriculation number (Matrikelnummer)."
+msgstr "Universitätsmatrikelnummer (Matrikelnummer)."
+
+#: apps/student/models/profile.py:89
+msgid "Start semester, e.g. '2025W' or '01.10.2025'."
+msgstr "Startsemester, z. B. '2025W' oder '01.10.2025'."
+
+#: apps/student/models/profile.py:94
+msgid "Current semester number for the student."
+msgstr "Aktuelle Semesternummer des Studierenden."
+
+#: apps/student/models/profile.py:101
+msgid "Target number of semesters to complete the program."
+msgstr "Zielanzahl der Semester für den Abschluss des Studiengangs."
+
+#: apps/student/models/profile.py:106
+msgid "Preferred average credit points per semester."
+msgstr "Bevorzugte durchschnittliche Leistungspunkte pro Semester."
+
+#: apps/student/models/profile.py:112
+msgid "Total earned credit points for the student."
+msgstr "Insgesamt erworbene Leistungspunkte des Studierenden."
+
+#: apps/student/models/profile.py:126
+msgid ""
+"Specialization must belong to the same program as the selected PO version."
+msgstr ""
+"Vertiefung muss zum selben Studiengang wie die gewählte PO-Version gehören."
+
+#: apps/student/models/profile.py:129
+msgid "Average credit points per semester must be > 0."
+msgstr "Durchschnittliche Leistungspunkte pro Semester müssen > 0 sein."
+
+#: apps/student/models/replacement.py:64
+msgid "Whether exam attempts/state should be transferred to the new module."
+msgstr ""
+"Ob Prüfungsversuche/-status auf das neue Modul übertragen werden sollen."
+
+#: apps/student/models/replacement.py:68
+msgid "If true, this replacement should not be reversed."
+msgstr "Wenn wahr, sollte diese Ersetzung nicht rückgängig gemacht werden."
+
+#: apps/student/models/replacement.py:72
+msgid "Marks the currently active replacement for the student."
+msgstr "Markiert die aktuell aktive Ersetzung für den Studierenden."
+
+#: planner/settings.py:249
+msgid "German"
+msgstr "Deutsch"
+
+#: planner/settings.py:250
+msgid "English"
+msgstr "Englisch"
+
+#: planner/settings.py:383
+msgid "Navigation"
+msgstr "Navigation"
+
+#: planner/settings.py:387
+msgid "Dashboard"
+msgstr "Dashboard"
+
+#: planner/settings.py:392
+msgid "User Management"
+msgstr "Benutzerverwaltung"
+
+#: planner/settings.py:397
+msgid "Catalog"
+msgstr ""
+
+#: planner/settings.py:401
+msgid "Program"
+msgstr "Studiengang"
+
+#: planner/settings.py:406
+msgid "PO Versions"
+msgstr "PO-Versionen"
+
+#: planner/settings.py:411
+msgid "Modules"
+msgstr "Module"
+
+#: planner/settings.py:416
+msgid "Buckets"
+msgstr "Buckets"
+
+#: planner/settings.py:421
+msgid "PO Buckets"
+msgstr "PO-Buckets"
+
+#: planner/settings.py:426
+msgid "Module Buckets"
+msgstr "Modul-Buckets"
+
+#: planner/settings.py:431
+msgid "Specializations"
+msgstr "Vertiefungen"
+
+#: planner/settings.py:436
+msgid "PO Specializations Options"
+msgstr "PO-Vertiefungsoptionen"
+
+#: planner/settings.py:443
+msgid "Specialization Modules"
+msgstr "Vertiefungsmodule"
+
+#: planner/settings.py:448
+msgid "Denylist Entry"
+msgstr "Sperrlisteneintrag"
+
+#: planner/settings.py:460
+msgid "PoRuleSet"
+msgstr "PO-Regelwerk"
+
+#: planner/settings.py:465
+msgid "Student Profiles"
+msgstr "Studierendenprofile"
+
+#: planner/settings.py:470
+msgid "Settings"
+msgstr ""
+
+#: planner/settings.py:475 templates/admin/settings.html:21
+msgid "Terms & Conditions"
+msgstr ""
+
+#: templates/admin/settings.html:17
+msgid "Authentication"
+msgstr ""
+
+#: templates/admin/settings.html:25
+msgid "Exam Plan Templates"
+msgstr ""
+
+#: templates/admin/settings.html:32
+msgid "Preview CSV"
+msgstr ""
+
+#: templates/admin/settings.html:34
+msgid "Opens the generated CSV from the export endpoint."
+msgstr ""
+
+#: templates/admin/settings.html:44
+msgid "Preview HTML"
+msgstr ""
+
+#: templates/admin/settings.html:48
+msgid "Opens the generated HTML from the export endpoint."
+msgstr ""
+
+#: templates/admin/settings.html:54
+msgid "Preview PDF"
+msgstr ""
+
+#: templates/admin/settings.html:58
+msgid "Opens the generated PDF from the export endpoint."
+msgstr ""
+
+#: templates/admin/settings.html:71
+msgid "Save"
+msgstr ""
+
+#: templates/unfold/helpers/app_list.html:96
+msgid "All applications"
+msgstr ""
+
+#: templates/unfold/helpers/app_list.html:127
+msgid "You don’t have permission to view or edit anything."
+msgstr ""

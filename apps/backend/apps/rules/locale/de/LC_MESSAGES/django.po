@@ -1,0 +1,967 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: career-planner\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-01-23 11:17+0100\n"
+"PO-Revision-Date: 2026-01-23 11:17+0100\n"
+"Last-Translator:   <Jerryakpor@rptu.de>\n"
+"Language: de\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Translated-Using: django-rosetta 0.10.3\n"
+
+#: apps/rules/admin.py:100
+msgid "Actions"
+msgstr "Aktionen"
+
+#: apps/rules/admin.py:124
+msgid "Activate selected ruleset(s)"
+msgstr "Ausgewählte Regelwerke aktivieren"
+
+#: apps/rules/admin.py:156
+#, python-format
+msgid "Activated %(count)d ruleset(s)."
+msgstr "%(count)d Regelwerk(e) aktiviert."
+
+#: apps/rules/admin.py:159
+msgid "Set selected to draft"
+msgstr "Ausgewählte auf Entwurf setzen"
+
+#: apps/rules/admin.py:170
+#, python-format
+msgid "Set %(count)d ruleset(s) to draft."
+msgstr "%(count)d Regelwerk(e) auf Entwurf gesetzt."
+
+#: apps/rules/admin.py:412
+msgid ""
+"An unexpected error occurred while saving metrics or constraints or exam "
+"rules. Please check the server logs."
+msgstr ""
+"Beim Speichern von Metriken, Constraints oder Prüfungsregeln ist ein "
+"unerwarteter Fehler aufgetreten. Bitte prüfen Sie die Server-Logs."
+
+#: apps/rules/admin.py:559
+#, python-format
+msgid "Activated ruleset for %(po)s."
+msgstr "Regelwerk für %(po)s aktiviert."
+
+#: apps/rules/admin.py:576
+#, python-format
+msgid "Set ruleset to draft for %(po)s."
+msgstr "Regelwerk für %(po)s auf Entwurf gesetzt."
+
+#: apps/rules/admin.py:579
+msgid "Already draft."
+msgstr "Bereits Entwurf."
+
+#: apps/rules/admin_forms/constraint.py:98
+#: apps/rules/admin_forms/constraint.py:103
+msgid "Invalid constraint rules."
+msgstr "Ungültige Constraint-Regeln."
+
+#: apps/rules/admin_forms/constraint.py:115
+msgid "Provide at least one rule."
+msgstr "Geben Sie mindestens eine Regel an."
+
+#: apps/rules/admin_forms/constraint_expr.py:37
+msgid "Left side must be a metric."
+msgstr "Die linke Seite muss eine Metrik sein."
+
+#: apps/rules/admin_forms/constraint_expr.py:41
+msgid "Right side metric is required."
+msgstr "Rechte Seite: Metrik erforderlich."
+
+#: apps/rules/admin_forms/constraint_expr.py:44
+msgid "Right side constant is required."
+msgstr "Rechte Seite: Konstante erforderlich."
+
+#: apps/rules/admin_forms/exam_params.py:188
+msgid "Must be at least 1."
+msgstr "Muss mindestens 1 sein."
+
+#: apps/rules/admin_forms/exam_params.py:194
+#: apps/rules/admin_forms/exam_params.py:200
+msgid "Select at least one exam type (written/oral)."
+msgstr "Wählen Sie mindestens einen Prüfungstyp (schriftlich/mündlich)."
+
+#: apps/rules/admin_forms/exam_params.py:209
+msgid "Must be at least 1 exam period."
+msgstr "Mindestens ein Prüfungszeitraum erforderlich."
+
+#: apps/rules/admin_forms/exam_params.py:216
+msgid "Must be >= first retake deadline."
+msgstr "Muss >= der Frist für den ersten Wiederholungsversuch sein."
+
+#: apps/rules/admin_forms/exam_params.py:252 apps/rules/models/exam_rule.py:11
+#: apps/rules/templates/includes/examrule_form.html:208
+msgid "Max attempts"
+msgstr "Max. Versuche"
+
+#: apps/rules/admin_forms/exam_params.py:253
+#: apps/rules/templates/includes/examrule_form.html:209
+msgid "Count written exams"
+msgstr "Schriftliche Prüfungen zählen"
+
+#: apps/rules/admin_forms/exam_params.py:254
+#: apps/rules/templates/includes/examrule_form.html:210
+msgid "Count oral exams"
+msgstr "Mündliche Prüfungen zählen"
+
+#: apps/rules/admin_forms/exam_params.py:258
+#: apps/rules/admin_forms/exam_params.py:282
+#: apps/rules/templates/includes/examrule_form.html:211
+msgid "Missed deadline counts as fail"
+msgstr "Fristversäumnis zählt als nicht bestanden"
+
+#: apps/rules/admin_forms/exam_params.py:270
+#: apps/rules/templates/includes/examrule_form.html:213
+msgid "First retake within (periods)"
+msgstr "Erster Wiederholungsversuch innerhalb (Zeiträume)"
+
+#: apps/rules/admin_forms/exam_params.py:276
+#: apps/rules/templates/includes/examrule_form.html:214
+msgid "Second retake within (periods)"
+msgstr "Zweiter Wiederholungsversuch innerhalb (Zeiträume)"
+
+#: apps/rules/admin_forms/exam_params.py:319 apps/rules/models/exam_rule.py:15
+#: apps/rules/templates/includes/examrule_form.html:227
+msgid "Replacement rules"
+msgstr "Ersatzregeln"
+
+#: apps/rules/admin_forms/exam_params.py:324
+#: apps/rules/templates/includes/examrule_form.html:228
+msgid "Transfer exam attempts/state to the new module"
+msgstr "Prüfungsversuche/-status auf das neue Modul übertragen"
+
+#: apps/rules/admin_forms/exam_params.py:326
+#: apps/rules/templates/includes/examrule_form.html:229
+msgid "Requires approval"
+msgstr "Genehmigung erforderlich"
+
+#: apps/rules/admin_forms/exam_params.py:327
+#: apps/rules/templates/includes/examrule_form.html:230
+msgid "Irreversible"
+msgstr "Nicht umkehrbar"
+
+#: apps/rules/admin_forms/exam_params.py:332
+#: apps/rules/templates/includes/examrule_form.html:138
+#: apps/rules/templates/includes/examrule_form.html:231
+msgid "Exam rule parameters"
+msgstr "Prüfungsregel-Parameter"
+
+#: apps/rules/admin_forms/exam_rule.py:94
+msgid "Optional filter. If set, applies to this bucket and all child buckets."
+msgstr ""
+"Optionaler Filter. Wenn gesetzt, gilt er für diesen Bucket und alle Unter-"
+"Buckets."
+
+#: apps/rules/admin_forms/exam_rule.py:97
+msgid "— No bucket filter (global) —"
+msgstr "— Kein Bucket-Filter (global) —"
+
+#: apps/rules/admin_forms/exam_rule.py:106
+msgid ""
+"Optional filter. If set, applies only to modules in this specialization."
+msgstr ""
+"Optionaler Filter. Wenn gesetzt, gilt er nur für Module dieser Vertiefung."
+
+#: apps/rules/admin_forms/exam_rule.py:109
+msgid "— No specialization filter —"
+msgstr "— Kein Vertiefungs-Filter —"
+
+#: apps/rules/admin_forms/exam_rule.py:120
+msgid "— Select source bucket —"
+msgstr "— Quell-Bucket auswählen —"
+
+#: apps/rules/admin_forms/exam_rule.py:129
+msgid "— Select target bucket —"
+msgstr "— Ziel-Bucket auswählen —"
+
+#: apps/rules/admin_forms/exam_rule.py:161
+msgid "Key must start with 'exam.'"
+msgstr "Schlüssel muss mit 'exam.' beginnen."
+
+#: apps/rules/admin_forms/exam_rule.py:170
+msgid "Exam rule parameters must be a JSON object."
+msgstr "Prüfungsregel-Parameter müssen ein JSON-Objekt sein."
+
+#: apps/rules/admin_forms/exam_rule.py:172
+#: apps/rules/admin_forms/exam_rule.py:185
+msgid "Invalid exam rule parameters."
+msgstr "Ungültige Prüfungsregel-Parameter."
+
+#: apps/rules/admin_forms/exam_rule.py:190
+#: apps/rules/admin_forms/exam_rule.py:197
+msgid "Required for Replacement rules."
+msgstr "Erforderlich für Ersatzregeln."
+
+#: apps/rules/admin_forms/exam_rule.py:194
+msgid "Source bucket must be of type VERT or ERG."
+msgstr "Quell-Bucket muss vom Typ VERT oder ERG sein."
+
+#: apps/rules/admin_forms/exam_rule.py:201
+msgid "Target bucket must be of type VERT or ERG."
+msgstr "Ziel-Bucket muss vom Typ VERT oder ERG sein."
+
+#: apps/rules/admin_forms/exam_rule.py:211
+msgid "Invalid exam rule."
+msgstr "Ungültige Prüfungsregel."
+
+#: apps/rules/admin_forms/metric.py:200 apps/rules/admin_forms/metric.py:205
+msgid "Invalid custom selector rows."
+msgstr "Ungültige Zeilen des benutzerdefinierten Selektors."
+
+#: apps/rules/admin_forms/metric.py:219 apps/rules/models/metric.py:228
+msgid "Provide at least one filter for a Custom Selector."
+msgstr ""
+"Geben Sie mindestens einen Filter für einen benutzerdefinierten Selektor an."
+
+#: apps/rules/admin_forms/metric_selector.py:195
+msgid "Module area"
+msgstr "Modulbereich"
+
+#: apps/rules/admin_forms/metric_selector.py:196
+msgid "Module type"
+msgstr "Modultyp"
+
+#: apps/rules/admin_forms/metric_selector.py:197
+msgid "Module status"
+msgstr "Modulstatus"
+
+#: apps/rules/admin_forms/metric_selector.py:198
+msgid "Offered in"
+msgstr "Angeboten in"
+
+#: apps/rules/admin_forms/metric_selector.py:199
+msgid "Language"
+msgstr "Sprache"
+
+#: apps/rules/admin_forms/metric_selector.py:200
+msgid "Credit points"
+msgstr "Leistungspunkte"
+
+#: apps/rules/admin_forms/metric_selector.py:201
+msgid "Spec role"
+msgstr "Vertiefungsrolle"
+
+#: apps/rules/admin_forms/metric_selector.py:202
+msgid "Spec kind"
+msgstr "Vertiefungsart"
+
+#: apps/rules/admin_forms/metric_selector.py:203
+msgid "Denylist"
+msgstr "Sperrliste"
+
+#: apps/rules/admin_forms/metric_selector.py:232
+msgid "Invalid field."
+msgstr "Ungültiges Feld."
+
+#: apps/rules/admin_forms/metric_selector.py:240
+msgid "Select at least one value."
+msgstr "Wählen Sie mindestens einen Wert aus."
+
+#: apps/rules/admin_forms/metric_selector.py:245
+msgid "Select a value."
+msgstr "Wählen Sie einen Wert aus."
+
+#: apps/rules/admin_forms/metric_selector.py:248
+msgid "Invalid operator for enum field."
+msgstr "Ungültiger Operator für Enum-Feld."
+
+#: apps/rules/admin_forms/metric_selector.py:254
+msgid "Provide both min and max."
+msgstr "Geben Sie sowohl Minimum als auch Maximum an."
+
+#: apps/rules/admin_forms/metric_selector.py:256
+msgid "Min cannot be greater than max."
+msgstr "Minimum darf nicht größer als Maximum sein."
+
+#: apps/rules/admin_forms/metric_selector.py:261
+msgid "Provide a number."
+msgstr "Geben Sie eine Zahl an."
+
+#: apps/rules/admin_forms/metric_selector.py:265
+msgid "Invalid operator for boolean field."
+msgstr "Ungültiger Operator für Boolean-Feld."
+
+#: apps/rules/admin_forms/metric_selector.py:268
+msgid "Unsupported field type."
+msgstr "Nicht unterstützter Feldtyp."
+
+#: apps/rules/admin_forms/ruleset.py:36
+msgid "Another submit"
+msgstr "Erneut absenden"
+
+#: apps/rules/admin_forms/ruleset.py:37
+msgid "Submit"
+msgstr "Absenden"
+
+#: apps/rules/models/constraint.py:19 apps/rules/models/exam_rule.py:27
+msgid "Error"
+msgstr "Fehler"
+
+#: apps/rules/models/constraint.py:20 apps/rules/models/exam_rule.py:28
+msgid "Warning"
+msgstr "Warnung"
+
+#: apps/rules/models/constraint.py:21
+msgid "Info"
+msgstr "Info"
+
+#: apps/rules/models/constraint.py:42
+msgid "The PO rule set this constraint belongs to."
+msgstr "Die Prüfungsordnungsversion, zu der dieses Regelwerk gehört."
+
+# ----------------------------------------------------------------------------------------------------
+# Rules App — PoRuleSet Model & Enums
+# ----------------------------------------------------------------------------------------------------
+#: apps/rules/models/constraint.py:43 apps/rules/models/exam_rule.py:38
+#: apps/rules/models/metric.py:60
+msgid "Rule Set"
+msgstr "PO-Regelwerk"
+
+#: apps/rules/models/constraint.py:52 apps/rules/models/exam_rule.py:47
+#: apps/rules/models/metric.py:69
+msgid "Use lowercase letters, digits, dot, underscore, or dash."
+msgstr ""
+"Verwenden Sie Kleinbuchstaben, Ziffern, Punkt, Unterstrich oder Bindestrich."
+
+#: apps/rules/models/constraint.py:55
+msgid "Short key (e.g. 'min.core.lp'). Unique within a ruleset."
+msgstr ""
+"Kurzer Schlüssel (z. B. 'min.core.lp'). Einzigartig innerhalb eines "
+"Regelwerks."
+
+#: apps/rules/models/constraint.py:56
+#: apps/rules/templates/includes/constraint_form.html:104
+#: apps/rules/templates/includes/examrule_form.html:112
+msgid "Key"
+msgstr "Schlüssel"
+
+#: apps/rules/models/constraint.py:63
+msgid "How severe a violation of this constraint is."
+msgstr "Wie schwerwiegend ein Verstoß gegen diese Constraint ist."
+
+#: apps/rules/models/constraint.py:64 apps/rules/models/exam_rule.py:64
+#: apps/rules/templates/includes/constraint_form.html:107
+#: apps/rules/templates/includes/examrule_form.html:121
+msgid "Severity"
+msgstr "Schweregrad"
+
+#: apps/rules/models/constraint.py:71
+msgid ""
+"JSONLogic expression describing when this constraint is violated. Must be a "
+"valid JSON object."
+msgstr ""
+"JSONLogic-Ausdruck, der beschreibt, wann diese Constraint verletzt wird. "
+"Muss ein gültiges JSON-Objekt sein."
+
+#: apps/rules/models/constraint.py:74
+msgid "Expression"
+msgstr "Ausdruck"
+
+#: apps/rules/models/constraint.py:79 apps/rules/models/constraint.py:87
+msgid "User-facing message shown when the constraint is violated. "
+msgstr "Benutzerseitige Meldung bei Verletzung der Constraint. "
+
+#: apps/rules/models/constraint.py:81 apps/rules/models/exam_rule.py:120
+msgid "Message Template (German)"
+msgstr "Nachrichtenvorlage (DE)"
+
+#: apps/rules/models/constraint.py:89 apps/rules/models/exam_rule.py:126
+msgid "Message Template (English)"
+msgstr "Nachrichtenvorlage (EN)"
+
+#: apps/rules/models/constraint.py:95
+msgid "Internal notes or explanation for this constraint."
+msgstr "Interne Notizen oder Erläuterungen zu dieser Constraint."
+
+#: apps/rules/models/constraint.py:96 apps/rules/models/ruleset.py:60
+#: apps/rules/templates/includes/constraint_form.html:171
+msgid "Notes"
+msgstr "Anmerkungen"
+
+#: apps/rules/models/constraint.py:132
+msgid "Expression must be a JSON object (JSONLogic tree)."
+msgstr "Ausdruck muss ein JSON-Objekt sein (JSONLogic-Baum)."
+
+#: apps/rules/models/exam_rule.py:12
+msgid "Retake deadline"
+msgstr "Wiederholungsfrist"
+
+#: apps/rules/models/exam_rule.py:37
+msgid "The PO rule set this exam rule is attached to."
+msgstr "Das PO-Regelwerk, dem diese Prüfungsregel zugeordnet ist."
+
+#: apps/rules/models/exam_rule.py:50
+msgid "Short key (e.g. 'exam.max_attempts'). Unique within a ruleset."
+msgstr ""
+"Kurzer Schlüssel (z. B. 'exam.max_attempts'). Einzigartig innerhalb eines "
+"Regelwerks."
+
+#: apps/rules/models/exam_rule.py:56
+msgid "Optional human-friendly label shown in UIs."
+msgstr "Optionales, benutzerfreundliches Label für die Anzeige."
+
+#: apps/rules/models/exam_rule.py:57 apps/rules/models/metric.py:79
+#: apps/rules/templates/includes/examrule_form.html:124
+#: apps/rules/templates/includes/metric_form.html:136
+msgid "Title"
+msgstr "Titel"
+
+#: apps/rules/models/exam_rule.py:63
+msgid "How severe a violation of this exam rule is."
+msgstr "Wie schwerwiegend ein Verstoß gegen diese Prüfungsregel ist."
+
+#: apps/rules/models/exam_rule.py:70
+msgid "Category of exam rule that controls evaluation semantics."
+msgstr "Kategorie der Prüfungsregel, die die Auswertungslogik bestimmt."
+
+#: apps/rules/models/exam_rule.py:71
+#: apps/rules/templates/includes/examrule_form.html:115
+msgid "Kind"
+msgstr "Art"
+
+# ----- MetricType choices -----
+#: apps/rules/models/exam_rule.py:81 apps/rules/models/metric.py:107
+msgid "Bucket"
+msgstr "Bucket-LP-Summe"
+
+#: apps/rules/models/exam_rule.py:90
+msgid "Specialization"
+msgstr "Vertiefungs-Filter (optional)"
+
+#: apps/rules/models/exam_rule.py:99
+#: apps/rules/templates/includes/examrule_form.html:191
+msgid "Replace from bucket"
+msgstr "Ersetzen aus Bucket"
+
+#: apps/rules/models/exam_rule.py:108
+#: apps/rules/templates/includes/examrule_form.html:195
+msgid "Replace to bucket"
+msgstr "Ersetzen nach Bucket"
+
+#: apps/rules/models/exam_rule.py:114
+msgid "Parameters needed to evaluate this exam rule (JSON object)."
+msgstr "Parameter zur Auswertung dieser Prüfungsregel (JSON-Objekt)."
+
+#: apps/rules/models/exam_rule.py:119
+msgid "User-facing message template (German) when this rule is violated."
+msgstr "Benutzerseitige Nachrichtenvorlage (Deutsch) bei Regelverstoß."
+
+#: apps/rules/models/exam_rule.py:125
+msgid "User-facing message template (English) when this rule is violated."
+msgstr "Benutzerseitige Nachrichtenvorlage (Englisch) bei Regelverstoß."
+
+#: apps/rules/models/exam_rule.py:130
+msgid "Toggle to include or ignore this rule during evaluation."
+msgstr ""
+"Schalter, um diese Regel bei der Auswertung einzubeziehen oder zu ignorieren."
+
+#: apps/rules/models/exam_rule.py:131
+msgid "Is Active"
+msgstr "Aktiv"
+
+#: apps/rules/models/exam_rule.py:135
+msgid "Optional ordering hint for displaying rules."
+msgstr "Optionaler Sortierhinweis für die Anzeige der Regeln."
+
+#: apps/rules/models/exam_rule.py:136
+msgid "Sort Order"
+msgstr "Sortierreihenfolge"
+
+# ----- Aggregation choices -----
+#: apps/rules/models/metric.py:15
+msgid "sum"
+msgstr "Summe"
+
+#: apps/rules/models/metric.py:16
+msgid "count"
+msgstr "Anzahl"
+
+#: apps/rules/models/metric.py:17
+msgid "avg"
+msgstr "Durchschnitt"
+
+#: apps/rules/models/metric.py:18
+msgid "max"
+msgstr "Maximum"
+
+#: apps/rules/models/metric.py:19
+msgid "min"
+msgstr "Minimum"
+
+#: apps/rules/models/metric.py:20
+msgid "exists"
+msgstr "Vorhanden"
+
+# ----- MetricType choices -----
+#: apps/rules/models/metric.py:31
+msgid "Bucket LP Sum"
+msgstr "Bucket-LP-Summe"
+
+#: apps/rules/models/metric.py:32
+#: apps/rules/templates/includes/metric_form.html:173
+msgid "Custom Selector"
+msgstr "Benutzerdefinierter Selektor"
+
+#: apps/rules/models/metric.py:59
+msgid "The PO rule set this metric belongs to."
+msgstr "Die Prüfungsordnungsversion, zu der dieses Regelwerk gehört."
+
+#: apps/rules/models/metric.py:72
+msgid "Short code (e.g. 'sum.core.total'). Unique within a ruleset."
+msgstr ""
+"Kurzer Code (z. B. 'sum.core.total'). Einzigartig innerhalb eines Regelwerks."
+
+#: apps/rules/models/metric.py:73
+#: apps/rules/templates/includes/metric_form.html:133
+msgid "Code"
+msgstr "Code"
+
+#: apps/rules/models/metric.py:78
+msgid "Human-readable label shown in UIs and reports."
+msgstr "Lesbares Label für UI und Berichte."
+
+#: apps/rules/models/metric.py:83
+msgid "Optional longer description or notes for this metric."
+msgstr "Optionale längere Beschreibung oder Notizen zu dieser Metrik."
+
+#: apps/rules/models/metric.py:84
+msgid "Description"
+msgstr "Beschreibung"
+
+#: apps/rules/models/metric.py:91
+msgid "How the metric’s filter domain is defined."
+msgstr "Wie der Filterbereich der Metrik definiert ist."
+
+#: apps/rules/models/metric.py:92
+msgid "Metric Type"
+msgstr "Metrik Typ"
+
+#: apps/rules/models/metric.py:102
+msgid ""
+"Bucket used by this metric. Required for 'Bucket LP Sum'. Optional for "
+"'Custom Selector' to scope the selector to a specific bucket. Must belong to "
+"the same PO version as the ruleset."
+msgstr ""
+"Bucket, der von dieser Metrik verwendet wird. Erforderlich für 'Bucket LP "
+"Sum'. Optional für 'Custom Selector', um den Selektor auf einen bestimmten "
+"Bucket zu begrenzen. Muss zur selben PO-Version wie das Regelwerk gehören."
+
+#: apps/rules/models/metric.py:115
+msgid ""
+"For metric_type = 'Custom Selector': JSON structure with {'domain': "
+"'planned_modules', 'filters': [...]}."
+msgstr ""
+"Für metric_type = 'Custom Selector': JSON-Struktur mit {'domain': "
+"'planned_modules', 'filters': [...]}."
+
+#: apps/rules/models/metric.py:118
+msgid "Selector Parameters"
+msgstr "Prüfungsregel-Parameter"
+
+#: apps/rules/models/metric.py:126
+msgid ""
+"Compiled, normalized selector used at evaluation time. Derived from "
+"metric_type, selector_params, aggregation, etc."
+msgstr ""
+"Kompilierter, normalisierter Selektor für die Auswertung. Abgeleitet aus "
+"metric_type, selector_params, aggregation usw."
+
+#: apps/rules/models/metric.py:129
+msgid "Selector JSONB"
+msgstr "Selector JSONB"
+
+#: apps/rules/models/metric.py:137
+msgid "Aggregation function over the filtered modules."
+msgstr "Aggregationsfunktion über die gefilterten Module."
+
+#: apps/rules/models/metric.py:138
+msgid "Aggregation"
+msgstr "Aggregation"
+
+#: apps/rules/models/metric.py:144
+msgid ""
+"Field to aggregate (e.g. 'credit_points', 'grade'). For EXISTS and COUNT "
+"this is usually forced to '1'."
+msgstr ""
+"Feld zur Aggregation (z. B. 'credit_points', 'grade'). Für EXISTS und COUNT "
+"wird dies meist auf '1' gesetzt."
+
+#: apps/rules/models/metric.py:147
+msgid "Value Field"
+msgstr "Wertfeld"
+
+#: apps/rules/models/metric.py:151
+msgid "Yes"
+msgstr "Ja"
+
+#: apps/rules/models/metric.py:151
+msgid "No"
+msgstr "Nein"
+
+#: apps/rules/models/metric.py:152
+msgid "Whether to aggregate over distinct values."
+msgstr "Ob über eindeutige Werte aggregiert wird."
+
+#: apps/rules/models/metric.py:153
+msgid "Distinct"
+msgstr "Unterscheidbar"
+
+#: apps/rules/models/metric.py:159
+msgid ""
+"Optional rounding precision (e.g. 0 = integer, 1 = one decimal). If null, no "
+"explicit rounding is applied."
+msgstr ""
+"Optionale Rundungsgenauigkeit (z. B. 0 = ganzzahlig, 1 = eine "
+"Dezimalstelle). Wenn null, wird keine explizite Rundung angewendet."
+
+#: apps/rules/models/metric.py:163
+msgid "Round To"
+msgstr "Aufrunden"
+
+#: apps/rules/models/metric.py:204
+msgid "Bucket is required for 'Bucket LP Sum'."
+msgstr "Bucket ist für 'Bucket LP Sum' erforderlich."
+
+#: apps/rules/models/metric.py:209 apps/rules/models/metric.py:221
+msgid "Bucket must belong to the same PO version as this ruleset."
+msgstr "Bucket muss zur selben PO-Version wie dieses Regelwerk gehören."
+
+#: apps/rules/models/ruleset.py:15
+msgid "active"
+msgstr "aktiv"
+
+#: apps/rules/models/ruleset.py:16
+msgid "deprecated"
+msgstr "veraltet"
+
+#: apps/rules/models/ruleset.py:17
+msgid "draft"
+msgstr "Entwurf"
+
+#: apps/rules/models/ruleset.py:36
+msgid "PO Version"
+msgstr "Prüfungsordnung Version"
+
+#: apps/rules/models/ruleset.py:37
+msgid "The PO version this rule set belongs to."
+msgstr "Die Prüfungsordnungsversion, zu der dieses Regelwerk gehört."
+
+#: apps/rules/models/ruleset.py:43
+msgid "Status"
+msgstr "Status"
+
+#: apps/rules/models/ruleset.py:44
+msgid "Lifecycle status of this PO rule set."
+msgstr "Der Status dieses PO-Regelwerks."
+
+#: apps/rules/models/ruleset.py:49
+msgid "Effective from"
+msgstr "Gültig ab"
+
+#: apps/rules/models/ruleset.py:50
+msgid "Date from which this rule set applies (optional)."
+msgstr "Datum, ab dem dieses Regelwerk gilt."
+
+#: apps/rules/models/ruleset.py:55
+msgid "Effective to"
+msgstr "Gültig bis"
+
+#: apps/rules/models/ruleset.py:56
+msgid "Last date on which this rule set is valid (optional)."
+msgstr "Datum, bis zu dem dieses Regelwerk gilt."
+
+#: apps/rules/models/ruleset.py:61
+msgid "Additional notes for this rule set."
+msgstr "Zusätzliche Hinweise zu diesem Regelwerk."
+
+#: apps/rules/models/ruleset.py:65
+msgid "Required total credit points"
+msgstr "Erforderliche Gesamt-Leistungspunkte"
+
+#: apps/rules/models/ruleset.py:66
+msgid "Total credit points required to complete the program."
+msgstr ""
+"Gesamtzahl der Leistungspunkte, die für den Abschluss des Studiengangs "
+"erforderlich sind."
+
+# ----------------------------------------------------------------------------------------------------
+# Rules App — PoRuleSet Model & Enums
+# ----------------------------------------------------------------------------------------------------
+#: apps/rules/models/ruleset.py:87
+msgid "PO Rule Set"
+msgstr "PO-Regelwerk"
+
+#: apps/rules/models/ruleset.py:88
+msgid "PO Rule Sets"
+msgstr "PO-Regelwerke"
+
+#: apps/rules/templates/add_wizard.html:41
+msgid "Step 1: PO Configuration"
+msgstr "Schritt 1: PO-Konfiguration"
+
+#: apps/rules/templates/add_wizard.html:55
+#: apps/rules/templates/includes/metric_formset.html:40
+msgid "Select a PO version to configure metrics."
+msgstr "Wählen Sie eine PO-Version, um Metriken zu konfigurieren."
+
+#: apps/rules/templates/add_wizard.html:61
+msgid "Save"
+msgstr "Speichern"
+
+#: apps/rules/templates/includes/constraint_form.html:78
+#: apps/rules/templates/includes/examrule_form.html:89
+#: apps/rules/templates/includes/metric_form.html:106
+msgid "Delete"
+msgstr "Löschen"
+
+#: apps/rules/templates/includes/constraint_form.html:114
+#: apps/rules/templates/includes/examrule_form.html:325
+msgid "Message template (DE)"
+msgstr "Nachrichtenvorlage (DE)"
+
+#: apps/rules/templates/includes/constraint_form.html:118
+#: apps/rules/templates/includes/examrule_form.html:328
+msgid "Message template (EN)"
+msgstr "Nachrichtenvorlage (EN)"
+
+#: apps/rules/templates/includes/constraint_form.html:125
+msgid "Constraint expression"
+msgstr "Constraint-Ausdruck"
+
+#: apps/rules/templates/includes/constraint_form.html:135
+msgid "Define one or more rules. All rules are combined with AND for now."
+msgstr ""
+"Definieren Sie eine oder mehrere Regeln. Alle Regeln werden derzeit mit UND "
+"verknüpft."
+
+#: apps/rules/templates/includes/constraint_form.html:143
+msgid "Combine rules with"
+msgstr "Regeln verknüpfen mit"
+
+#: apps/rules/templates/includes/constraint_form.html:151
+msgid "AND (all must match)"
+msgstr "UND (alle müssen zutreffen)"
+
+#: apps/rules/templates/includes/constraint_form.html:152
+msgid "OR (any may match)"
+msgstr "ODER (mindestens eine muss zutreffen)"
+
+#: apps/rules/templates/includes/constraint_form.html:162
+msgid "Add rule"
+msgstr "Regel hinzufügen"
+
+#: apps/rules/templates/includes/constraint_formset.html:7
+msgid "Step 3: Constraints"
+msgstr "Schritt 3: Constraints"
+
+#: apps/rules/templates/includes/constraint_formset.html:10
+#, python-format
+msgid "%(n)s constraint%(n|pluralize)s"
+msgstr "%(n)s Constraint%(n|pluralize)s"
+
+#: apps/rules/templates/includes/constraint_formset.html:19
+msgid "No constraints yet — add your first one."
+msgstr "Noch keine Constraints — fügen Sie die erste hinzu."
+
+#: apps/rules/templates/includes/constraint_formset.html:32
+msgid "Add constraint"
+msgstr "Constraint hinzufügen"
+
+#: apps/rules/templates/includes/constraint_formset.html:39
+msgid "No constraints for this PO version."
+msgstr "Keine Constraints für diese PO-Version."
+
+#: apps/rules/templates/includes/examrule_form.html:82
+#: apps/rules/templates/includes/metric_form.html:96
+msgid "Expand"
+msgstr "Aufklappen"
+
+#: apps/rules/templates/includes/examrule_form.html:83
+#: apps/rules/templates/includes/metric_form.html:97
+msgid "Collapse"
+msgstr "Einklappen"
+
+#: apps/rules/templates/includes/examrule_form.html:108
+msgid "Active"
+msgstr "Aktiv"
+
+#: apps/rules/templates/includes/examrule_form.html:129
+msgid "Sort order"
+msgstr "Sortierreihenfolge"
+
+#: apps/rules/templates/includes/examrule_form.html:159
+msgid "Bucket filter (optional)"
+msgstr "Bucket-Filter (optional)"
+
+#: apps/rules/templates/includes/examrule_form.html:163
+msgid "Specialization filter (optional)"
+msgstr "Vertiefungs-Filter (optional)"
+
+#: apps/rules/templates/includes/examrule_form.html:168
+msgid "Scope:"
+msgstr "Geltungsbereich:"
+
+#: apps/rules/templates/includes/examrule_form.html:170
+#: apps/rules/templates/includes/examrule_form.html:235
+msgid "Global (no filters)"
+msgstr "Global (keine Filter)"
+
+#: apps/rules/templates/includes/examrule_form.html:175
+msgid ""
+"Filters are optional. If you select both, the rule applies only where both "
+"match."
+msgstr ""
+"Filter sind optional. Wenn beide gewählt sind, gilt die Regel nur, wenn "
+"beide zutreffen."
+
+#: apps/rules/templates/includes/examrule_form.html:179
+#: apps/rules/templates/includes/examrule_form.html:203
+msgid "Selecting a parent bucket also applies to all child buckets."
+msgstr ""
+"Die Auswahl eines übergeordneten Buckets gilt auch für alle Unter-Buckets."
+
+#: apps/rules/templates/includes/examrule_form.html:200
+msgid ""
+"Required for Kind = Replacement. Defines where the module counts before and "
+"after the replacement."
+msgstr ""
+"Erforderlich für Art = Ersatz. Definiert, wo das Modul vor und nach der "
+"Ersetzung zählt."
+
+#: apps/rules/templates/includes/examrule_form.html:212
+msgid "Retake deadlines"
+msgstr "Wiederholungsfrist"
+
+#: apps/rules/templates/includes/examrule_form.html:215
+msgid "Missed deadline"
+msgstr "Fristversäumnis zählt als nicht bestanden"
+
+#: apps/rules/templates/includes/examrule_form.html:216
+msgid "Enabled"
+msgstr "Ermöglicht"
+
+#: apps/rules/templates/includes/examrule_form.html:217
+msgid "Applies to"
+msgstr "Gilt für"
+
+#: apps/rules/templates/includes/examrule_form.html:218
+msgid "All"
+msgstr "Alle"
+
+#: apps/rules/templates/includes/examrule_form.html:219
+msgid "First retake"
+msgstr "Erster Wiederholungsversuch"
+
+#: apps/rules/templates/includes/examrule_form.html:220
+msgid "Second retake"
+msgstr "Zweiter Wiederholungsversuch innerhalb (Zeiträume)"
+
+#: apps/rules/templates/includes/examrule_form.html:221
+msgid "Oral supplementary exam"
+msgstr "Mündliche Zusatzprüfung"
+
+#: apps/rules/templates/includes/examrule_form.html:222
+msgid "Requires written exam fail"
+msgstr "Schriftliche Prüfungen zählen"
+
+#: apps/rules/templates/includes/examrule_form.html:223
+msgid "Requires attempt number"
+msgstr "Genehmigung erforderlich"
+
+#: apps/rules/templates/includes/examrule_form.html:224
+msgid "From grade"
+msgstr "Ab der Note"
+
+#: apps/rules/templates/includes/examrule_form.html:225
+msgid "To grade"
+msgstr "Zur Benotung"
+
+#: apps/rules/templates/includes/examrule_form.html:226
+msgid "Max grade after oral"
+msgstr "Höchstnote nach mündlicher Prüfung"
+
+#: apps/rules/templates/includes/examrule_form.html:232
+msgid "Parameters"
+msgstr "Prüfungsregel-Parameter"
+
+#: apps/rules/templates/includes/examrule_form.html:233
+msgid "No parameters for this kind."
+msgstr "Keine Prüfungsregeln für diese PO-Version."
+
+#: apps/rules/templates/includes/examrule_form.html:234
+msgid "Replacement mapping"
+msgstr "Ersatzregeln"
+
+# ----- MetricType choices -----
+#: apps/rules/templates/includes/examrule_form.html:236
+msgid "Bucket only"
+msgstr "Bucket-LP-Summe"
+
+#: apps/rules/templates/includes/examrule_form.html:237
+msgid "Specialization only"
+msgstr "Vertiefungs-Filter (optional)"
+
+#: apps/rules/templates/includes/examrule_form.html:238
+msgid "Bucket + specialization"
+msgstr "Vertiefungs-Filter (optional)"
+
+#: apps/rules/templates/includes/examrule_formset.html:6
+msgid "Step 4: Exams"
+msgstr "Schritt 4: Prüfungen"
+
+#: apps/rules/templates/includes/examrule_formset.html:9
+#, python-format
+msgid ""
+"\n"
+"          %(n)s exam rule%(n|pluralize)s\n"
+"        "
+msgstr ""
+"\n"
+"          %(n)s Prüfungsregel%(n|pluralize)s\n"
+"        "
+
+#: apps/rules/templates/includes/examrule_formset.html:20
+msgid "No exam rules yet — add your first one."
+msgstr "Noch keine Prüfungsregeln — fügen Sie die erste hinzu."
+
+#: apps/rules/templates/includes/examrule_formset.html:33
+msgid "Add exam rule"
+msgstr "Prüfungsregel hinzufügen"
+
+#: apps/rules/templates/includes/examrule_formset.html:40
+msgid "No exam rules for this PO version."
+msgstr "Keine Prüfungsregeln für diese PO-Version."
+
+#: apps/rules/templates/includes/metric_form.html:184
+msgid "Add row"
+msgstr "Zeile hinzufügen"
+
+#: apps/rules/templates/includes/metric_formset.html:7
+msgid "Step 2: Metrics"
+msgstr "Schritt 2: Metriken"
+
+#: apps/rules/templates/includes/metric_formset.html:10
+#, python-format
+msgid "%(n)s metric%(n|pluralize)s"
+msgstr "%(n)s Metrik%(n|pluralize)s"
+
+#: apps/rules/templates/includes/metric_formset.html:20
+msgid "No metrics yet — add your first one."
+msgstr "Noch keine Metriken — fügen Sie die erste hinzu."
+
+#: apps/rules/templates/includes/metric_formset.html:33
+msgid "Add metric"
+msgstr "Metrik hinzufügen"
+
+# ----------------------------------------------------------------------------------------------------
+# Rules App — PoRuleSet Model & Enums
+# ----------------------------------------------------------------------------------------------------
+#: apps/rules/views.py:80
+msgid "Create PO Rule Set"
+msgstr "PO-Regelwerk"

@@ -1,0 +1,66 @@
+{% extends "unfold/layouts/base.html" %}
+{% load static admin_urls crispy_forms_tags i18n unfold %}
+
+{% block extrahead %}
+  {{ block.super }}
+  <script src="{% url 'admin:jsi18n' %}"></script>
+  {{ form.media }}
+  <link rel="stylesheet" href="{% static 'customfiles/css/rule-studio.css' %}">
+  <script src="{% static 'customfiles/js/metric_inline.js' %}"></script>
+  <script src="{% static 'customfiles/js/constraint_inline.js' %}"></script>
+  <script src="{% static 'customfiles/js/inline_delete.js' %}"></script>
+  <script src="{% static 'customfiles/js/examrule_inline.js' %}"></script>
+  <style>
+    /* =========================
+    * Inline delete switch
+    * ========================= */
+
+    /* Deleted = red switch */
+    details[data-deleted="1"] .ui-delete-switch {
+      background: #ef4444 !important; /* red-500 */
+    }
+    details[data-deleted="1"] .ui-delete-switch::after {
+      left: 16px !important;
+    }
+
+    /* Not deleted = neutral */
+    details[data-deleted="0"] .ui-delete-switch {
+      background: #6b7280 !important; /* gray-500 */
+    }
+    details[data-deleted="0"] .ui-delete-switch::after {
+      left: 4px !important;
+    }
+
+  </style>
+{% endblock %}
+
+{% block content %}
+  <h1 class="text-2xl font-semibold mb-6">{{ title }}</h1>
+
+  {% component "unfold/components/container.html"  %}
+    {% component "unfold/components/card.html" with title=_("Step 1: PO Configuration") class="mb-8" %}
+      <form id="ruleset-form" method="post" class="space-y-4">
+        {% csrf_token %}
+
+        {# Render fields with native Unfold styling; HTMX attrs are already on the po_version widget #}
+        {% for field in form %}
+          {% include "unfold/helpers/field.html" with field=field %}
+        {% endfor %}
+
+        <div id="metrics-container" class="mt-6">
+          {% if metrics_html %}
+            {{ metrics_html|safe }}
+          {% else %}
+            <div class="rounded-default border border-dashed border-base-300 p-6 text-sm text-base-500 dark:border-base-700 dark:text-base-300">
+              {% trans "Select a PO version to configure metrics." %}
+            </div>
+          {% endif %}
+        </div>
+
+        <div class="flex justify-end mt-6">
+          {% component "unfold/components/button.html" with submit=1 %}{% trans "Save" %}{% endcomponent %}
+        </div>
+      </form>
+    {% endcomponent %}
+  {% endcomponent %}
+{% endblock %}

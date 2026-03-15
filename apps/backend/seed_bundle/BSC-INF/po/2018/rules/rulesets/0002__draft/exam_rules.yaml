@@ -1,0 +1,18 @@
+po_version_code: BSC-INF-PO-2018
+exam_rules:
+- key: exam.max_attempts
+  title: Maximum Attempts for all the exams
+  severity: error
+  kind: MAX_ATTEMPTS
+  is_active: true
+  sort_order: 0
+  message_template: ''
+  params_jsonb:
+    count_oral: true
+    max_attempts: 2
+    count_written: true
+    missed_deadline_counts_as_fail: true
+  bucket_key: null
+  specialization_key: null
+  replacement_from_bucket_key: null
+  replacement_to_bucket_key: null

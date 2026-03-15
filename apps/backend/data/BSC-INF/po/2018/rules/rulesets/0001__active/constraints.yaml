@@ -1,0 +1,126 @@
+po_version_code: BSC-INF-PO-2018
+constraints:
+- key: req.lp.pflicht.total
+  severity: error
+  expr_jsonb:
+    and:
+    - ==:
+      - var: metrics.sum.pflichtbereich.total
+      - 120
+  message_template_de: '<div><strong>Pflicht-ECTS</strong>: Gesamtumfang von <em>120
+    LP</em> wird nicht erreicht.</div>'
+  message_template_en: '<div><strong>Mandatory ECTS</strong>: Total of <em>120 CP</em>
+    is not satisfied.</div>'
+  notes: <div>Summe aller Pflichtmodule im Kernstudium gemäß Prüfungsordnung (120
+    LP).</div>
+- key: req.lp.se
+  severity: error
+  expr_jsonb:
+    and:
+    - ==:
+      - var: metrics.sum.lp.se
+      - 44
+  message_template_de: '<div><strong>Software-Entwicklung</strong>: Es müssen <em>44
+    LP</em> erreicht werden.</div>'
+  message_template_en: '<div><strong>Software Engineering</strong>: Must total <em>44
+    CP</em>.</div>'
+  notes: <div>Aggregation der Leistungspunkte für die Säule "Software-Entwicklung"
+    (44 LP).</div>
+- key: req.lp.is
+  severity: error
+  expr_jsonb:
+    and:
+    - ==:
+      - var: metrics.sum.lp.is
+      - 36
+  message_template_de: '<div><strong>Informatiksysteme</strong>: Es müssen <em>36
+    LP</em> erreicht werden.</div>'
+  message_template_en: '<div><strong>Information Systems</strong>: Must total <em>36
+    CP</em>.</div>'
+  notes: <div>Aggregation der Leistungspunkte für die Säule "Informatiksysteme" (36
+    LP).</div>
+- key: req.lp.ueq
+  severity: error
+  expr_jsonb:
+    and:
+    - ==:
+      - var: metrics.sum.lp.ueq
+      - 7
+  message_template_de: '<div><strong>Übergreifende Kompetenzen</strong>: Mindestens
+    <em>7 LP</em> erforderlich.</div>'
+  message_template_en: '<div><strong>Cross-disciplinary competencies</strong>: Require
+    at least <em>7 CP</em>.</div>'
+  notes: <div>Leistungspunkte für fächerübergreifende Kompetenzen (7 LP).</div>
+- key: req.lp.th
+  severity: error
+  expr_jsonb:
+    and:
+    - ==:
+      - var: metrics.sum.lp.th
+      - 33
+  message_template_de: '<div><strong>Theoretische Grundlagen</strong>: Es müssen <em>33
+    LP</em> erreicht werden.</div>'
+  message_template_en: '<div><strong>Theoretical Foundations</strong>: Must total
+    <em>33 CP</em>.</div>'
+  notes: <div>Aggregation der Leistungspunkte für die Säule "Theoretische Grundlagen"
+    (33 LP).</div>
+- key: no.deny.module
+  severity: error
+  expr_jsonb:
+    and:
+    - ==:
+      - var: metrics.no.denied.model
+      - 0
+  message_template_de: '<div><strong>Gesperrtes Modul</strong>: Der Plan enthält ein
+    oder mehrere gesperrte Module.</div>'
+  message_template_en: '<div><strong>Denied module</strong>: The plan contains one
+    or more denied modules.</div>'
+  notes: ''
+- key: min.spec.lp
+  severity: error
+  expr_jsonb:
+    and:
+    - '>=':
+      - var: metrics.sum.spec.modules
+      - 16
+  message_template_de: '<div><strong>Vertiefung</strong>: Mindestens <em>16 LP</em>
+    aus der gewählten Vertiefung erforderlich.</div>'
+  message_template_en: '<div><strong>Specialization</strong>: At least <em>16 CP</em>
+    from the chosen specialization are required.</div>'
+  notes: ''
+- key: min.spec.project.num
+  severity: error
+  expr_jsonb:
+    and:
+    - '>=':
+      - var: metrics.num.spec.project
+      - 1
+  message_template_de: <div>Mindestens <strong>ein Projektmodul</strong> muss in der
+    Vertiefung ausgewählt werden.</div>
+  message_template_en: <div>You must select at least <strong>one project module</strong>
+    from the specialization.</div>
+  notes: ''
+- key: max.sup.lp
+  severity: error
+  expr_jsonb:
+    and:
+    - <=:
+      - var: metrics.sum.sup.lp
+      - 32
+  message_template_de: '<div><strong>Ergänzung</strong>: Maximal <em>32 LP</em> aus
+    Ergänzungsmodulen zulässig.</div>'
+  message_template_en: '<div><strong>Supplementary</strong>: No more than <em>32 CP</em>
+    may come from supplementary modules.</div>'
+  notes: ''
+- key: min.sup.project.num
+  severity: error
+  expr_jsonb:
+    and:
+    - <=:
+      - var: metrics.num.sup.project
+      - 1
+  message_template_de: '<div><strong>Ergänzung</strong>: Nur ein <strong>Vertiefungsprojekt</strong>
+    kann eingebracht werden</div>'
+  message_template_en: '<div><strong>Supplementary</strong>: Only <strong>one Project</strong>
+    allowed in the Supplementary.<br> </div>'
+  notes: ''

@@ -1,0 +1,57 @@
+program_code: BSC-INF
+buckets:
+- program_code: BSC-INF
+  key: bsc-inf-core
+  name_de: Pflichtbereich
+  name_en: Core requirements
+  description_de: <div>Pflichtmodule des Bachelorstudiums.</div>
+  description_en: <div>Mandatory core modules of the bachelor program.</div>
+- program_code: BSC-INF
+  key: bsc-inf-core-computer-systems
+  name_de: Kernbereich Computer Systeme
+  name_en: Core Computer Systems
+  description_de: <div>Kernmodule zu Computersystemen und Architekturen.</div>
+  description_en: <div>Core courses in computer systems and architecture.</div>
+- program_code: BSC-INF
+  key: bsc-inf-core-software-development
+  name_de: Kernbereich Software Development
+  name_en: Core Software Development
+  description_de: <div>Kernmodule in Softwaretechnik und Programmierung.</div>
+  description_en: <div>Core courses in software engineering and programming.</div>
+- program_code: BSC-INF
+  key: bsc-inf-core-theory
+  name_de: Kernbereich Theoretische Grundlagen
+  name_en: Core Theoretical Foundations
+  description_de: <div>Kernmodule in theoretischen Grundlagen und Algorithmen.</div>
+  description_en: <div>Core courses in theoretical foundations and algorithms.</div>
+- program_code: BSC-INF
+  key: bsc-inf-core-ueberfachlich
+  name_de: Überfachliche Qualifikation
+  name_en: Interdisciplinary Skills
+  description_de: <div>Überfachliche Qualifikation wie Sprachkurse und Schlüsselkompetenzen.</div>
+  description_en: <div>Soft skills and interdisciplinary qualification (e.g. languages,
+    key skills).</div>
+- program_code: BSC-INF
+  key: bsc-inf-ergaenzung
+  name_de: Ergänzung
+  name_en: Supplementary
+  description_de: <div>Ergänzungsbereich; max. 32 LP, davon max. 16 LP nur Studienleistung,
+    max. 4 LP Schlüsselkompetenzen/Sprachen.</div>
+  description_en: <div>Supplementary modules; cap 32 LP, ≤16 LP study-only, max. 4
+    LP softskills/languages.</div>
+- program_code: BSC-INF
+  key: bsc-inf-thesis
+  name_de: Bachelorarbeit
+  name_en: Bachelor’s Thesis
+  description_de: <div>Bachelorarbeit mit 12 LP; Abschlussprojekt mit schriftlicher
+    Arbeit und Kolloquium.</div>
+  description_en: <div>Bachelor thesis with 12 LP; final project with written report
+    and colloquium.</div>
+- program_code: BSC-INF
+  key: bsc-inf-vertiefung
+  name_de: Vertiefung
+  name_en: Specialization
+  description_de: <div>Vertiefungsbereich; Regeln erzwingen ≥8 LP Vorlesung + 8 LP
+    Projekt.</div>
+  description_en: <div>Specialization area; rules engine enforces ≥8 LP lecture +
+    8 LP project.</div>

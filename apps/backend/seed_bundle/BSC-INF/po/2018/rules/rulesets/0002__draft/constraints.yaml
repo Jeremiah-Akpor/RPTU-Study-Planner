@@ -1,0 +1,11 @@
+po_version_code: BSC-INF-PO-2018
+constraints:
+- key: total.core.lp
+  severity: error
+  expr_jsonb:
+    and:
+    - ==:
+      - var: metrics.total.core.module
+      - 110
+  message_template: ''
+  notes: ''

@@ -1,0 +1,232 @@
+po_version_code: BSC-INF-PO-2018
+metrics:
+- code: sum.pflichtbereich.total
+  title: Pflichtbereich (Gesamt-LP)
+  description: <div><strong>DE:</strong> Gesamtsumme aller Pflichtmodule im Kernstudium
+    (120 LP).</div><div><strong>EN:</strong> Total mandatory modules in the core curriculum
+    (120 CP).</div>
+  metric_type: bucket_lp_sum
+  bucket_key: bsc-inf-core
+  selector_params: {}
+  selector_jsonb:
+    domain: planned_modules
+    filters:
+    - op: '='
+      field: bucket_id
+      value: 1
+    distinct: true
+    round_to: null
+    aggregation: sum
+    value_field: credit_points
+  aggregation: sum
+  value_field: credit_points
+  distinct: true
+  round_to: null
+- code: sum.lp.se
+  title: Software-Entwicklung (Gesamt-LP)
+  description: <div><strong>DE:</strong> Aggregation der Leistungspunkte für die Säule
+    "Software-Entwicklung" (44 LP).</div><div><strong>EN:</strong> Aggregation of
+    credits for the “Software Engineering” pillar (44 CP).</div>
+  metric_type: bucket_lp_sum
+  bucket_key: bsc-inf-core-software-development
+  selector_params: {}
+  selector_jsonb:
+    domain: planned_modules
+    filters:
+    - op: '='
+      field: bucket_id
+      value: 3
+    distinct: true
+    round_to: null
+    aggregation: sum
+    value_field: credit_points
+  aggregation: sum
+  value_field: credit_points
+  distinct: true
+  round_to: null
+- code: sum.lp.is
+  title: Informatik-Systeme (Gesamt-LP)
+  description: <div><strong>DE:</strong> Aggregation der Leistungspunkte für die Säule
+    "Informatiksysteme" (36 LP).</div><div><strong>EN:</strong> Aggregation of credits
+    for the “Information Systems” pillar (36 CP).</div>
+  metric_type: bucket_lp_sum
+  bucket_key: bsc-inf-core-computer-systems
+  selector_params: {}
+  selector_jsonb:
+    domain: planned_modules
+    filters:
+    - op: '='
+      field: bucket_id
+      value: 2
+    distinct: true
+    round_to: null
+    aggregation: sum
+    value_field: credit_points
+  aggregation: sum
+  value_field: credit_points
+  distinct: true
+  round_to: null
+- code: sum.lp.th
+  title: Theoretische Grundlagen (Gesamt-LP)
+  description: <div><strong>DE:</strong> Aggregation der Leistungspunkte für die Säule
+    "Theoretische Grundlagen" (33 LP).</div><div><strong>EN:</strong> Aggregation
+    of credits for the “Theoretical Foundations” pillar (33 CP).</div>
+  metric_type: bucket_lp_sum
+  bucket_key: bsc-inf-core-theory
+  selector_params: {}
+  selector_jsonb:
+    domain: planned_modules
+    filters:
+    - op: '='
+      field: bucket_id
+      value: 4
+    distinct: true
+    round_to: null
+    aggregation: sum
+    value_field: credit_points
+  aggregation: sum
+  value_field: credit_points
+  distinct: true
+  round_to: null
+- code: sum.lp.ueq
+  title: Überfachliche Qualifikation
+  description: <div><strong>DE:</strong> Leistungspunkte für fächerübergreifende Kompetenzen
+    (7 LP).</div><div><strong>EN:</strong> Credits for cross-disciplinary competencies
+    (7 CP).</div>
+  metric_type: bucket_lp_sum
+  bucket_key: bsc-inf-core-ueberfachlich
+  selector_params: {}
+  selector_jsonb:
+    domain: planned_modules
+    filters:
+    - op: '='
+      field: bucket_id
+      value: 5
+    distinct: true
+    round_to: null
+    aggregation: sum
+    value_field: credit_points
+  aggregation: sum
+  value_field: credit_points
+  distinct: true
+  round_to: null
+- code: no.denied.model
+  title: DenyList
+  description: <div><strong>DE:</strong> Module dürfen nicht auf der Sperrliste stehen.</div><div><strong>EN:</strong>
+    Modules must not be part of the deny list.</div>
+  metric_type: selector
+  bucket_key: null
+  selector_params:
+    domain: planned_modules
+    filters:
+    - op: is
+      field: denylist
+      value: true
+  selector_jsonb:
+    domain: planned_modules
+    filters:
+    - op: is
+      field: denylist
+      value: true
+    distinct: true
+    round_to: null
+    aggregation: count
+    value_field: credit_points
+  aggregation: count
+  value_field: credit_points
+  distinct: true
+  round_to: null
+- code: sum.spec.modules
+  title: Vertifung (Gesamt LP)
+  description: <div><strong>DE:</strong> Summe der Leistungspunkte in der Vertiefung.</div><div><strong>EN:</strong>
+    Total credits within the specialization.</div>
+  metric_type: bucket_lp_sum
+  bucket_key: bsc-inf-vertiefung
+  selector_params: {}
+  selector_jsonb:
+    domain: planned_modules
+    filters:
+    - op: '='
+      field: bucket_id
+      value: 8
+    distinct: true
+    round_to: null
+    aggregation: sum
+    value_field: credit_points
+  aggregation: sum
+  value_field: credit_points
+  distinct: true
+  round_to: null
+- code: sum.sup.lp
+  title: Ergänzung (Gesamt LP)
+  description: <div><strong>DE:</strong> Summe der Leistungspunkte in den Ergänzungsmodulen.</div><div><strong>EN:</strong>
+    Total credits in supplementary modules.</div>
+  metric_type: bucket_lp_sum
+  bucket_key: bsc-inf-ergaenzung
+  selector_params: {}
+  selector_jsonb:
+    domain: planned_modules
+    filters:
+    - op: '='
+      field: bucket_id
+      value: 6
+    distinct: true
+    round_to: null
+    aggregation: sum
+    value_field: credit_points
+  aggregation: sum
+  value_field: credit_points
+  distinct: true
+  round_to: null
+- code: num.spec.project
+  title: Vertifungs Project
+  description: <div><strong>DE:</strong> Anzahl der Projektmodule in der Vertiefung.</div><div><strong>EN:</strong>
+    Count of project modules in the specialization.</div>
+  metric_type: selector
+  bucket_key: bsc-inf-vertiefung
+  selector_params:
+    domain: planned_modules
+    filters:
+    - op: '='
+      field: module.type
+      value: PROJEKT
+  selector_jsonb:
+    domain: planned_modules
+    filters:
+    - op: '='
+      field: module.type
+      value: PROJEKT
+    distinct: true
+    round_to: null
+    aggregation: count
+    value_field: credit_points
+  aggregation: count
+  value_field: credit_points
+  distinct: true
+  round_to: null
+- code: num.sup.project
+  title: ''
+  description: <div><strong>DE:</strong> Anzahl der Projektmodule in der Ergänzung
+    Projekt.</div><div><strong>EN:</strong> Count of project modules in the specialization.</div>
+  metric_type: selector
+  bucket_key: bsc-inf-ergaenzung
+  selector_params:
+    domain: planned_modules
+    filters:
+    - op: '='
+      field: module.type
+      value: PROJEKT
+  selector_jsonb:
+    domain: planned_modules
+    filters:
+    - op: '='
+      field: module.type
+      value: PROJEKT
+    distinct: false
+    round_to: null
+    aggregation: count
+    value_field: credit_points
+  aggregation: count
+  value_field: credit_points
+  distinct: false
+  round_to: null

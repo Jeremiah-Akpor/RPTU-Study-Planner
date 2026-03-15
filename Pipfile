@@ -1,0 +1,44 @@
+[[source]]
+url = "https://pypi.org/simple"
+verify_ssl = true
+name = "pypi"
+
+[packages]
+django = "==5.2"
+django-filter = "==25.1"
+markdown = "==3.9"
+python-dotenv = "==1.1.1"
+psycopg = "*"
+psycopg2-binary = "*"
+gunicorn = "==22.0.0"
+pyyaml = "*"
+django-unfold = "*"
+django-ninja = "*"
+django-extensions = "*"
+redis = "*"
+django-erd-generator = "*"
+django-import-export = "*"
+django-crispy-forms = "*"
+django-jsonform = "*"
+django-rosetta = "*"
+crispy-tailwind = "*"
+django-htmx = "*"
+rav = "*"
+req = "*"
+json-logic = "*"
+datetime = "*"
+django-allauth = "*"
+pyjwt = "*"
+python3-openid = "*"
+requests-oauthlib = "*"
+requests = "*"
+cryptography = "*"
+weasyprint = "*"
+django-unfold-markdown = "*"
+djangocodemirror = "*"
+django-constance = {extras = ["redis"], version = "*"}
+
+[dev-packages]
+
+[requires]
+python_version = "3.13"

@@ -1,0 +1,54 @@
+name: career-planner-backend
+
+scripts:
+  # -------------------------
+  # Backend (short commands)
+  # -------------------------
+  b-create-app: python manage.py startapp
+  b-m: python manage.py migrate
+  b-check: python manage.py check
+  b-makem: python manage.py makemigrations
+  b-flush: python manage.py flush
+  b-run: |
+      set -e
+      chmod +x ./terminal_luncher.sh
+      chmod +x ./entrypoint.sh
+      ./terminal_luncher.sh
+  b-shell: python manage.py shell_plus
+  b-tests: python manage.py test
+  b-test-rules: python manage.py test apps.rules
+  b-collectstatic: python manage.py collectstatic --noinput
+
+  # =========================
+  # Catalog (DB dump based)
+  # =========================
+  catalog-export: python manage.py export_catalog
+  catalog-export-path: python manage.py export_catalog ./data/dump
+  catalog-seed: python manage.py seed_catalog
+  catalog-seed-path: python manage.py seed_catalog ./data/dump
+  catalog-seed-jobs: python manage.py seed_catalog ./data/dump --jobs 4
+
+  # =========================
+  # Ruleset (DB dump based)
+  # =========================
+  rules-export: python manage.py export_ruleset
+  rules-export-path: python manage.py export_ruleset ./data/dump
+  rules-seed: python manage.py seed_ruleset
+  rules-seed-path: python manage.py seed_ruleset ./data/dump
+  rules-seed-jobs: python manage.py seed_ruleset ./data/dump --jobs 4
+
+  # =========================
+  # Students (encrypted dump)
+  # =========================
+  student-export: python manage.py export_student ./data/dump
+  student-seed: python manage.py seed_student ./data/dump
+  student-seed-jobs: python manage.py seed_student ./data/dump --jobs 4
+
+  # =========================
+  # Full system export / seed
+  # =========================
+  export-all: python manage.py export_data
+  export-all-with-students: python manage.py export_data --include-students
+  seed-all: python manage.py seed_data
+  seed-all-with-students: python manage.py seed_data --include-students
+  seed-all-with-students-jobs: python manage.py seed_data --include-students --jobs 4

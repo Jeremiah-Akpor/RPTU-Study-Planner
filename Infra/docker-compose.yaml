@@ -1,0 +1,112 @@
+
+services:
+
+  db:
+    image: docker.io/library/postgres:16
+    container_name: planner_db
+    restart: unless-stopped
+    environment:
+      - POSTGRES_DB=${DATABASE_NAME:-planner}
+      - POSTGRES_USER=${DATABASE_USERNAME:-planner}
+      - POSTGRES_PASSWORD=${DATABASE_PASSWORD:-planner}
+    volumes:
+      - ./pgdata:/var/lib/postgresql/data
+    ports:
+      - "${DATABASE_PORT:-5432}:5432"
+    
+  redis:
+    image: docker.io/library/redis:7.2
+    container_name: planner_redis
+    restart: always
+    ports:
+      - "${REDIS_PORT:-6379}:6379"
+    volumes:
+      - redis_data:/data
+    command: ["redis-server", "--save", "60", "1", "--loglevel", "warning"]
+
+  backend:
+    build:
+      context: ../apps/backend
+      dockerfile: Dockerfile
+      args:
+        APP_UID: ${APP_UID:-1000}
+        APP_GID: ${APP_GID:-1000}
+    image: planner-backend:v1.0.2
+    container_name: planner_backend
+    restart: unless-stopped
+    depends_on:
+      - db
+      - redis
+    env_file:
+      - .env
+    volumes:
+      - ./staticfiles:/app/staticfiles
+      - ./secrets:/app/secrets
+      - ./data:/app/data
+
+    expose:
+      - "${BACKEND_PORT:-8000}"
+    
+  adminer:
+    restart: always
+    image: adminer:latest
+    container_name: planner_adminer
+    depends_on:
+      - db
+    ports:
+    - "${ADMINER_PORT:-8480}:8080"
+    - "${ADMINER_SSL_PORT:-8443}:443"
+  
+  nginx:
+    image: docker.io/library/nginx:alpine
+    ports:
+      - "${NGINX_PORT:-8001}:80" # make the port matches the DJANGO_CSRF_TRUSTED_ORIGINS port
+    volumes:
+      - ./nginx/templates:/etc/nginx/templates:ro
+      - ./nginx/snippets:/etc/nginx/snippets:ro
+
+      - ./staticfiles:/static:ro
+      - ./secrets:/secrets
+    container_name: planner_nginx
+    restart: unless-stopped
+    extra_hosts:
+      - "host.docker.internal:host-gateway"
+
+    environment:
+      BACKEND_HOST: ${BACKEND_HOST:-backend}
+      BACKEND_PORT: ${BACKEND_PORT:-8000}
+      DJANGO_ADMIN_URL_PATH: ${DJANGO_ADMIN_URL_PATH:-rptu-sp-admin}
+      NEXT_HOST: ${NEXT_HOST:-frontend}
+      NEXT_PORT: ${NEXT_PORT:-3000}
+      NGINX_ENVSUBST_VARS: "BACKEND_HOST,BACKEND_PORT,NEXT_HOST,NEXT_PORT,DJANGO_ADMIN_URL_PATH"
+      STATIC_EXPIRES: ${STATIC_EXPIRES:-7d}
+      STATIC_CACHE_CONTROL: ${STATIC_CACHE_CONTROL:-public, max-age=604800, immutable}
+      HTML_CACHE_CONTROL: ${HTML_CACHE_CONTROL:-no-store, max-age=0}
+
+    depends_on:
+      - backend
+
+  frontend:
+    build:
+      context: ../apps/frontend
+      dockerfile: Dockerfile
+      args:
+        FRONTEND_URL: ${FRONTEND_URL:-http://localhost:3000}
+        NEXT_PUBLIC_BACKEND_URL: ${NEXT_PUBLIC_BACKEND_URL:-}
+    
+    container_name: planner_frontend
+    image: planner-frontend:v1.0.0
+    restart: unless-stopped
+    depends_on:
+      - backend
+    environment:
+      BACKEND_URL: ${BACKEND_URL:-http://backend:8000}
+      NEXT_PUBLIC_BASE_URL: ${NEXT_PUBLIC_BASE_URL:-http://localhost:3000}
+      FRONTEND_URL: ${FRONTEND_URL:-http://localhost:3000}
+      NEXT_PUBLIC_BACKEND_URL: ${NEXT_PUBLIC_BACKEND_URL:-http://backend:8000}
+    
+    expose:
+      - "${NEXT_PORT:-3000}"
+
+volumes:
+  redis_data:

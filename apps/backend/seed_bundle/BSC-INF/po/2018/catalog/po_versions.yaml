@@ -1,0 +1,8 @@
+po_versions:
+- program_code: BSC-INF
+  code: BSC-INF-PO-2018
+  year: 2018
+  effective_from: '2018-01-01'
+  effective_to: null
+  status: active
+  notes: ''

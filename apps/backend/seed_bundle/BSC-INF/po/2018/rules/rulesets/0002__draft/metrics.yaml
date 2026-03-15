@@ -1,0 +1,22 @@
+po_version_code: BSC-INF-PO-2018
+metrics:
+- code: total.core.module
+  title: Pflichtbereich (Gesamt-LP)
+  description: ''
+  metric_type: bucket_lp_sum
+  bucket_key: bsc-inf-core
+  selector_params: {}
+  selector_jsonb:
+    domain: planned_modules
+    filters:
+    - op: '='
+      field: bucket_id
+      value: 1
+    distinct: false
+    round_to: null
+    aggregation: sum
+    value_field: credit_points
+  aggregation: sum
+  value_field: credit_points
+  distinct: false
+  round_to: null

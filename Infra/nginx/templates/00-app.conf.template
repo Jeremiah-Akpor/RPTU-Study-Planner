@@ -1,0 +1,156 @@
+# ------------------------------------------------------------
+# Connection upgrade (for WebSocket / Next.js Hot Reload)
+# ------------------------------------------------------------
+map $http_upgrade $connection_upgrade {
+    default upgrade;
+    ''      close;
+}
+
+# ------------------------------------------------------------
+# Upstreams (referencing env vars)
+# ------------------------------------------------------------
+upstream backend_app { server ${BACKEND_HOST}:${BACKEND_PORT}; }
+upstream next_app    { server ${NEXT_HOST}:${NEXT_PORT}; }
+
+# ------------------------------------------------------------
+# Main Server
+# ------------------------------------------------------------
+server {
+    listen      80 default_server;
+    server_name _;
+
+    add_header X-Served-By "career-nginx" always;
+
+    # --------------------------------------------------------
+    # Static & Media
+    # --------------------------------------------------------
+    location /static/ {
+        alias       /static/;
+        expires     ${STATIC_EXPIRES};
+        access_log  off;
+
+        add_header Cache-Control "${STATIC_CACHE_CONTROL}" always;
+        add_header Pragma "no-cache" always;
+        add_header Expires "0" always;
+        etag off;
+    }
+    
+
+
+    location /media/ {
+        alias       /media/;
+        expires     ${STATIC_EXPIRES};
+        access_log  off;
+
+        add_header Cache-Control "${STATIC_CACHE_CONTROL}" always;
+        add_header Pragma "no-cache" always;
+        add_header Expires "0" always;
+        etag off;
+    }
+
+    # --------------------------------------------------------
+    # API → Django backend
+    # --------------------------------------------------------
+    location /api/ {
+        proxy_pass http://backend_app;
+        include snippets/proxy-common.conf;
+    }
+
+    # --------------------------------------------------------
+    # Django i18n endpoints
+    # --------------------------------------------------------
+    location /i18n/ {
+        proxy_pass http://backend_app;
+        include snippets/proxy-common.conf;
+    }
+
+    # --------------------------------------------------------
+    # Auth (Django) + Allauth
+    # --------------------------------------------------------
+    location ^~ /auth/ {
+        proxy_pass http://backend_app;
+
+        # sessions/cookies + correct redirect urls
+        include snippets/proxy-common.conf;
+    }
+
+    location ^~ /accounts/ {
+        proxy_pass http://backend_app;
+
+        include snippets/proxy-common.conf;
+    }
+
+
+    # --------------------------------------------------------
+    # Django Admin (no prefix)
+    # --------------------------------------------------------
+    location ^~ /${DJANGO_ADMIN_URL_PATH} {
+        proxy_pass http://backend_app;
+        include snippets/proxy-common.conf;
+    }
+
+    # --------------------------------------------------------
+    # Django Admin (language-prefixed: /en/, /de/)
+    # --------------------------------------------------------
+    location ^~ /en/${DJANGO_ADMIN_URL_PATH} {
+        proxy_pass http://backend_app;
+        include snippets/proxy-common.conf;
+    }
+
+    location ^~ /de/${DJANGO_ADMIN_URL_PATH} {
+        proxy_pass http://backend_app;
+        include snippets/proxy-common.conf;
+    }
+
+    # --------------------------------------------------------
+    # Django Create Metrics (language-prefixed: /en/, /de/)
+    # --------------------------------------------------------
+    location ^~ /create-metrics {
+        proxy_pass http://backend_app;
+        include snippets/proxy-common.conf;
+    }
+    
+    location ^~ /en/create-metrics {
+        proxy_pass http://backend_app;
+        include snippets/proxy-common.conf;
+    }
+
+    location ^~ /de/create-metrics {
+        proxy_pass http://backend_app;
+        include snippets/proxy-common.conf;
+    }
+
+    # --------------------------------------------------------
+    # Django Rosetta (language-prefixed: /en/, /de/)
+    # --------------------------------------------------------
+    location ^~ /rosetta {
+        proxy_pass http://backend_app;
+        include snippets/proxy-common.conf;
+    }
+    
+    location ^~ /en/rosetta {
+        proxy_pass http://backend_app;
+        include snippets/proxy-common.conf;
+    }
+
+    location ^~ /de/rosetta {
+        proxy_pass http://backend_app;
+        include snippets/proxy-common.conf;
+    }
+
+
+    # --------------------------------------------------------
+    # Everything else → Next.js frontend
+    # --------------------------------------------------------
+    location / {
+        proxy_pass http://next_app;
+
+        proxy_set_header Upgrade    $http_upgrade;
+        proxy_set_header Connection $connection_upgrade;
+
+        # helps with “HTML stuck in cache” (Next pages)
+        add_header Cache-Control "${HTML_CACHE_CONTROL}" always;
+
+        include snippets/proxy-common.conf;
+    }
+}

@@ -1,0 +1,1192 @@
+modules:
+- code: EIT-EIS-314-M-2
+  name_de: Grundlagen der Informationsverarbeitung
+  name_en: Fundamentals of Information Processing
+  credit_points: 6
+  area: CORE
+  type: VORLESUNG
+  status: active
+  active_from: '2018-01-01'
+  active_to: null
+  offered_in: SS
+  language: DE
+  url: https://modhb.rptu.de/mhb/modules/EIT-EIS-314-M-2
+  exams_mode: WRITTEN
+  workload: 3V+1U
+- code: EIT-EMS-454-M-2
+  name_de: Grundlagen und Anwendungen der Wahrscheinlichkeitstheorie
+  name_en: Principles and Applications of Probability Theory
+  credit_points: 4
+  area: CORE
+  type: VORLESUNG
+  status: active
+  active_from: '2018-01-01'
+  active_to: null
+  offered_in: WS
+  language: DE
+  url: https://modhb.rptu.de/mhb/modules/EIT-EMS-454-M-2
+  exams_mode: WRITTEN
+  workload: 3V+1U
+- code: EIT-NAT-301-M-4
+  name_de: Einführung in Kommunikationsnetze
+  name_en: Introduction to Communication Networks
+  credit_points: 4
+  area: CORE
+  type: VORLESUNG
+  status: active
+  active_from: '2018-01-01'
+  active_to: null
+  offered_in: SS
+  language: DE
+  url: https://modhb.rptu.de/mhb/modules/EIT-NAT-301-M-4
+  exams_mode: ORAL
+  workload: 2V
+- code: EIT-RTS-706-M-4
+  name_de: Assemblerprogrammierung
+  name_en: Assembler Programming
+  credit_points: 4
+  area: CORE
+  type: VORLESUNG
+  status: active
+  active_from: '2018-01-01'
+  active_to: null
+  offered_in: SS
+  language: DE
+  url: https://modhb.rptu.de/mhb/modules/EIT-RTS-706-M-4
+  exams_mode: WRITTEN
+  workload: 2V+1U
+- code: INF-00-12-M-2
+  name_de: Informationssysteme
+  name_en: Information Systems
+  credit_points: 8
+  area: CORE
+  type: VORLESUNG
+  status: active
+  active_from: '2018-01-01'
+  active_to: null
+  offered_in: SS
+  language: DE
+  url: https://modhb.rptu.de/mhb/modules/INF-00-12-M-2
+  exams_mode: WRITTEN
+  workload: 4V+2U
+- code: INF-00-31-M-3
+  name_de: Web 2.0 Technologien 1 (Grundlagen und Techniken)
+  name_en: Web 2.0 Technologies 1 (Principles and Techniques)
+  credit_points: 4
+  area: ERG
+  type: VORLESUNG
+  status: active
+  active_from: '2018-01-01'
+  active_to: null
+  offered_in: WS
+  language: DE
+  url: https://modhb.rptu.de/mhb/modules/INF-00-31-M-3
+  exams_mode: WRITTEN
+  workload: 2V+1U
+- code: INF-00-32-M-3
+  name_de: Web 2.0 Technologien 2 (Dienste, Sicherheit und Datenschutz)
+  name_en: Web 2.0 Technologies 2 (Services, Security and Privacy)
+  credit_points: 4
+  area: ERG
+  type: VORLESUNG
+  status: active
+  active_from: '2018-01-01'
+  active_to: null
+  offered_in: SS
+  language: DE
+  url: https://modhb.rptu.de/mhb/modules/INF-00-32-M-3
+  exams_mode: WRITTEN
+  workload: 2V+1U
+- code: INF-01-11-M-4
+  name_de: Bachelor Seminar
+  name_en: Bachelor Seminar
+  credit_points: 4
+  area: CORE
+  type: SEMINAR
+  status: active
+  active_from: '2018-01-01'
+  active_to: null
+  offered_in: WS/SS
+  language: DE
+  url: https://modhb.rptu.de/mhb/modules/
+  exams_mode: REPORT
+  workload: 2V+1U
+- code: INF-02-01-M-2
+  name_de: Konzepte der Programmierung
+  name_en: Concepts of programming
+  credit_points: 10
+  area: CORE
+  type: VORLESUNG
+  status: active
+  active_from: '2018-01-01'
+  active_to: null
+  offered_in: WS
+  language: DE
+  url: https://modhb.rptu.de/mhb/modules/INF-02-01-M-2/
+  exams_mode: WRITTEN
+  workload: 4V+4U
+- code: INF-02-02-M-2
+  name_de: Modellierung von Software-Systemen
+  name_en: Modelling of software systems
+  credit_points: 4
+  area: CORE
+  type: VORLESUNG
+  status: active
+  active_from: '2018-01-01'
+  active_to: null
+  offered_in: SS
+  language: DE
+  url: https://modhb.rptu.de/mhb/modules/INF-02-02-M-2/
+  exams_mode: WRITTEN
+  workload: 2V+1U
+- code: INF-02-03-M-2
+  name_de: Verteilte und nebenläufige Systeme
+  name_en: Distributed and concurrent systems
+  credit_points: 4
+  area: CORE
+  type: VORLESUNG
+  status: active
+  active_from: '2018-01-01'
+  active_to: null
+  offered_in: WS/SS
+  language: DE
+  url: https://modhb.rptu.de/mhb/modules/INF-02-03-M-2/
+  exams_mode: WRITTEN
+  workload: 2V+1U
+- code: INF-02-04-M-2
+  name_de: Formale Sprachen und Berechenbarkeit
+  name_en: Formal languages and computability
+  credit_points: 6
+  area: CORE
+  type: VORLESUNG
+  status: active
+  active_from: '2018-01-01'
+  active_to: null
+  offered_in: SS
+  language: DE
+  url: https://modhb.rptu.de/mhb/modules/INF-02-04-M-2
+  exams_mode: WRITTEN
+  workload: 3V+2U
+- code: INF-02-05-M-2
+  name_de: Logik und Semantik von Programmiersprachen
+  name_en: Logic and Semantics of Programming Languages
+  credit_points: 6
+  area: CORE
+  type: VORLESUNG
+  status: active
+  active_from: '2018-01-01'
+  active_to: null
+  offered_in: WS
+  language: DE
+  url: https://modhb.rptu.de/mhb/modules/INF-02-05-M-2
+  exams_mode: WRITTEN
+  workload: 3V+2U
+- code: INF-02-06-M-2
+  name_de: Algorithmen und Datenstrukturen
+  name_en: Algorithms and Data Structures
+  credit_points: 8
+  area: CORE
+  type: VORLESUNG
+  status: active
+  active_from: '2018-01-01'
+  active_to: null
+  offered_in: SS
+  language: DE
+  url: https://modhb.rptu.de/mhb/modules/INF-02-06-M-2
+  exams_mode: WRITTEN
+  workload: 4V+2U
+- code: INF-02-07-M-2
+  name_de: Scientific Computing
+  name_en: Scientific Computing
+  credit_points: 4
+  area: CORE
+  type: VORLESUNG
+  status: active
+  active_from: '2018-01-01'
+  active_to: null
+  offered_in: WS/SS
+  language: DE
+  url: https://modhb.rptu.de/mhb/modules/INF-02-07-M-2
+  exams_mode: NONE
+  workload: 2V+1U
+- code: INF-02-09-M-2
+  name_de: Digitaltechnik und Rechnerarchitektur
+  name_en: Digital Technology and Computer Architecture
+  credit_points: 8
+  area: CORE
+  type: VORLESUNG
+  status: active
+  active_from: '2018-01-01'
+  active_to: null
+  offered_in: SS
+  language: DE
+  url: https://modhb.rptu.de/mhb/modules/INF-02-09-M-2
+  exams_mode: WRITTEN
+  workload: 4V+2U
+- code: INF-02-10-M-2
+  name_de: Rechnerorganisation und Systemsoftware
+  name_en: Computer organization and system software
+  credit_points: 8
+  area: CORE
+  type: VORLESUNG
+  status: active
+  active_from: '2018-01-01'
+  active_to: null
+  offered_in: WS/SS
+  language: DE
+  url: https://modhb.rptu.de/mhb/modules/INF-02-10-M-2
+  exams_mode: WRITTEN
+  workload: 4V+2U
+- code: INF-02-11-M-2
+  name_de: Künstliche Intelligenz
+  name_en: Artificial intelligence
+  credit_points: 4
+  area: CORE
+  type: VORLESUNG
+  status: active
+  active_from: '2018-01-01'
+  active_to: null
+  offered_in: WS/SS
+  language: DE
+  url: https://modhb.rptu.de/mhb/modules/INF-02-11-M-2
+  exams_mode: WRITTEN
+  workload: 2V+1U
+- code: INF-02-13-M-2
+  name_de: Kommunikationssysteme
+  name_en: Communications System
+  credit_points: 4
+  area: CORE
+  type: VORLESUNG
+  status: active
+  active_from: '2018-01-01'
+  active_to: null
+  offered_in: SS
+  language: DE
+  url: https://modhb.rptu.de/mhb/modules/INF-02-13-M-2
+  exams_mode: WRITTEN
+  workload: 2V+1U
+- code: INF-02-16-M-2
+  name_de: Projektmanagement
+  name_en: Project management
+  credit_points: 6
+  area: CORE
+  type: VORLESUNG
+  status: active
+  active_from: '2018-01-01'
+  active_to: null
+  offered_in: WS/SS
+  language: DE
+  url: https://modhb.rptu.de/mhb/modules/INF-02-16-M-2
+  exams_mode: NONE
+  workload: 3V+2U
+- code: INF-02-20-M-2
+  name_de: Software-Entwicklungsprojekt
+  name_en: Software Development Project
+  credit_points: 8
+  area: CORE
+  type: PRAKTIKUM
+  status: active
+  active_from: '2018-01-01'
+  active_to: null
+  offered_in: WS/SS
+  language: DE
+  url: https://modhb.rptu.de/mhb/modules/INF-02-20-M-2
+  exams_mode: PRACTICAL
+  workload: 2V+1U
+- code: INF-02-21-M-2
+  name_de: Programmierpraktikum
+  name_en: Programming Internship
+  credit_points: 4
+  area: CORE
+  type: PRAKTIKUM
+  status: active
+  active_from: '2018-01-01'
+  active_to: null
+  offered_in: SS
+  language: DE
+  url: https://modhb.rptu.de/mhb/modules/INF-02-21-M-2
+  exams_mode: NONE
+  workload: 2L
+- code: INF-02-22-M-2
+  name_de: Informatik und Gesellschaft
+  name_en: Computer Science and Society
+  credit_points: 3
+  area: CORE
+  type: VORLESUNG
+  status: active
+  active_from: '2018-01-01'
+  active_to: null
+  offered_in: WS
+  language: DE
+  url: https://modhb.rptu.de/mhb/modules/INF-02-22-M-2
+  exams_mode: WRITTEN
+  workload: 2V
+- code: INF-10-03-M-5
+  name_de: Computergrafik
+  name_en: Computer Graphics
+  credit_points: 8
+  area: VERT
+  type: VORLESUNG
+  status: active
+  active_from: '2018-01-01'
+  active_to: null
+  offered_in: SS
+  language: EN
+  url: https://modhb.rptu.de/mhb/modules/INF-10-03-M-5
+  exams_mode: WRITTEN/ORAL
+  workload: 4V+2U
+- code: INF-10-45-M-4
+  name_de: Visualization and Scientific Computing (Project)
+  name_en: Visualization and Scientific Computing (Project)
+  credit_points: 8
+  area: VERT
+  type: PROJEKT
+  status: active
+  active_from: '2018-01-01'
+  active_to: null
+  offered_in: WS/SS
+  language: DE/EN
+  url: https://modhb.rptu.de/mhb/modules/INF-10-45-M-4
+  exams_mode: NONE
+  workload: 4L
+- code: INF-11-52-M-5
+  name_de: Computational Geometry
+  name_en: Computational Geometry
+  credit_points: 4
+  area: VERT
+  type: VORLESUNG
+  status: active
+  active_from: '2018-01-01'
+  active_to: null
+  offered_in: WS
+  language: DE
+  url: https://modhb.rptu.de/mhb/modules/INF-11-52-M-5
+  exams_mode: ORAL
+  workload: 2V+1U
+- code: INF-16-52-M-5
+  name_de: Human Computer Interaction
+  name_en: Human Computer Interaction
+  credit_points: 4
+  area: VERT
+  type: VORLESUNG
+  status: active
+  active_from: '2018-01-01'
+  active_to: null
+  offered_in: WS
+  language: DE/EN
+  url: https://modhb.rptu.de/mhb/modules/INF-16-52-M-5
+  exams_mode: WRITTEN/ORAL
+  workload: 2V+1U
+- code: INF-19-31-M-5
+  name_de: Data Visualization
+  name_en: Data Visualization
+  credit_points: 4
+  area: VERT
+  type: VORLESUNG
+  status: active
+  active_from: '2018-01-01'
+  active_to: null
+  offered_in: WS
+  language: DE/EN
+  url: https://modhb.rptu.de/mhb/modules/INF-19-31-M-5
+  exams_mode: WRITTEN/ORAL
+  workload: 2V+1U
+- code: INF-20-01-M-5
+  name_de: Datenbanksysteme
+  name_en: Database Systems
+  credit_points: 8
+  area: VERT
+  type: VORLESUNG
+  status: active
+  active_from: '2018-01-01'
+  active_to: null
+  offered_in: WS/SS
+  language: EN
+  url: https://modhb.rptu.de/mhb/modules/INF-20-01-M-5
+  exams_mode: WRITTEN
+  workload: 4V+2U
+- code: INF-20-45-M-4
+  name_de: Informationssysteme (Projekt)
+  name_en: Information Systems (Project)
+  credit_points: 8
+  area: VERT
+  type: PROJEKT
+  status: active
+  active_from: '2018-01-01'
+  active_to: null
+  offered_in: WS/SS
+  language: DE/EN
+  url: https://modhb.rptu.de/mhb/modules/INF-20-45-M-4
+  exams_mode: NONE
+  workload: 4L
+- code: INF-30-02-M-5
+  name_de: Foundations of Software Engineering
+  name_en: Foundations of Software Engineering
+  credit_points: 4
+  area: VERT
+  type: VORLESUNG
+  status: active
+  active_from: '2018-01-01'
+  active_to: null
+  offered_in: SS
+  language: EN
+  url: https://modhb.rptu.de/mhb/modules/INF-30-02-M-5
+  exams_mode: WRITTEN
+  workload: 2V+1U
+- code: INF-30-12-K-3
+  name_de: Agile Methoden 1
+  name_en: programming training course
+  credit_points: 4
+  area: CORE
+  type: VORLESUNG
+  status: active
+  active_from: '2018-01-01'
+  active_to: null
+  offered_in: WS/SS
+  language: DE
+  url: https://modhb.rptu.de/mhb/modules/INF-30-12-K-3
+  exams_mode: PRESENTATION
+  workload: 2L
+- code: INF-30-45-M-4
+  name_de: Software-Engineering (Projekt)
+  name_en: Software Engineering (Project)
+  credit_points: 8
+  area: VERT
+  type: PROJEKT
+  status: active
+  active_from: '2018-01-01'
+  active_to: null
+  offered_in: WS/SS
+  language: DE
+  url: https://modhb.rptu.de/mhb/modules/INF-30-45-M-4
+  exams_mode: NONE
+  workload: 4L
+- code: INF-32-55-M-5
+  name_de: Übersetzer und sprachverarbeitende Werkzeuge
+  name_en: Compiler and Language Processing Tools
+  credit_points: 8
+  area: VERT
+  type: VORLESUNG
+  status: active
+  active_from: '2018-01-01'
+  active_to: null
+  offered_in: WS
+  language: EN
+  url: https://modhb.rptu.de/mhb/modules/INF-32-55-M-5
+  exams_mode: PORTFOLIO
+  workload: 3V+3U
+- code: INF-36-51-M-5
+  name_de: Funktionale Programmierung
+  name_en: Functional Programming
+  credit_points: 8
+  area: VERT
+  type: VORLESUNG
+  status: active
+  active_from: '2018-01-01'
+  active_to: null
+  offered_in: SS
+  language: DE
+  url: https://modhb.rptu.de/mhb/modules/INF-36-51-M-5
+  exams_mode: WRITTEN/ORAL
+  workload: 4V+2U
+- code: INF-37-51-M-5
+  name_de: Grundlagen des Digital Farming
+  name_en: Foundations of Digital Farming
+  credit_points: 4
+  area: VERT
+  type: VORLESUNG
+  status: active
+  active_from: '2018-01-01'
+  active_to: null
+  offered_in: SS
+  language: EN
+  url: https://modhb.rptu.de/mhb/modules/INF-37-51-M-5
+  exams_mode: WRITTEN/ORAL
+  workload: 2V+1U
+- code: INF-40-04-M-5
+  name_de: Quantitative Aspects of Distributed Systems
+  name_en: Quantitative Aspects of Distributed Systems
+  credit_points: 4
+  area: VERT
+  type: VORLESUNG
+  status: active
+  active_from: '2018-01-01'
+  active_to: null
+  offered_in: SS
+  language: EN
+  url: https://modhb.rptu.de/mhb/modules/INF-40-04-M-5
+  exams_mode: WRITTEN/ORAL
+  workload: 2V+1U
+- code: INF-40-45-M-4
+  name_de: Verteilte und vernetzte Systeme (Projekt)
+  name_en: Distributed and networked systems (Project)
+  credit_points: 8
+  area: VERT
+  type: PROJEKT
+  status: active
+  active_from: '2018-01-01'
+  active_to: null
+  offered_in: WS/SS
+  language: DE
+  url: https://modhb.rptu.de/mhb/modules/INF-40-45-M-4
+  exams_mode: NONE
+  workload: 4L
+- code: INF-41-22-M-5
+  name_de: Decentralized Systems
+  name_en: Decentralized Systems
+  credit_points: 4
+  area: VERT
+  type: VORLESUNG
+  status: active
+  active_from: '2018-01-01'
+  active_to: null
+  offered_in: WS
+  language: EN
+  url: https://modhb.rptu.de/mhb/modules/INF-41-22-M-5
+  exams_mode: ORAL
+  workload: 2V+1U
+- code: INF-42-52-M-5
+  name_de: Netzwerksicherheit
+  name_en: Network Security
+  credit_points: 4
+  area: VERT
+  type: VORLESUNG
+  status: active
+  active_from: '2018-01-01'
+  active_to: null
+  offered_in: WS
+  language: DE/EN
+  url: https://modhb.rptu.de/mhb/modules/INF-42-52-M-5
+  exams_mode: WRITTEN/ORAL
+  workload: 2V+1U
+- code: INF-42-55-M-5
+  name_de: Protokolle und Algorithmen zur Netzwerksicherheit
+  name_en: Protocols and Algorithms for Network Security
+  credit_points: 4
+  area: VERT
+  type: VORLESUNG
+  status: active
+  active_from: '2018-01-01'
+  active_to: null
+  offered_in: WS/SS
+  language: DE/EN
+  url: https://modhb.rptu.de/mhb/modules/INF-42-55-M-5
+  exams_mode: ORAL
+  workload: 2V+1U
+- code: INF-50-45-M-4
+  name_de: Algorithmen und Deduktion (Projekt)
+  name_en: Algorithms and Deduction (Project)
+  credit_points: 8
+  area: VERT
+  type: PROJEKT
+  status: active
+  active_from: '2018-01-01'
+  active_to: null
+  offered_in: WS/SS
+  language: DE
+  url: https://modhb.rptu.de/mhb/modules/INF-50-45-M-4
+  exams_mode: NONE
+  workload: 4L
+- code: INF-56-52-M-5
+  name_de: Advanced Automata Theory
+  name_en: Advanced Automata Theory
+  credit_points: 8
+  area: VERT
+  type: VORLESUNG
+  status: active
+  active_from: '2018-01-01'
+  active_to: null
+  offered_in: WS
+  language: EN
+  url: https://modhb.rptu.de/mhb/modules/
+  exams_mode: WRITTEN/ORAL
+  workload: 4V+2U
+- code: INF-56-53-M-5
+  name_de: Komplexitätstheorie
+  name_en: Complexity theory
+  credit_points: 8
+  area: VERT
+  type: VORLESUNG
+  status: active
+  active_from: '2018-01-01'
+  active_to: null
+  offered_in: SS
+  language: EN
+  url: https://modhb.rptu.de/mhb/modules/INF-56-53-M-5
+  exams_mode: WRITTEN
+  workload: 4V+2U
+- code: INF-59-51-M-5
+  name_de: Automated Reasoning
+  name_en: Automated Reasoning
+  credit_points: 8
+  area: VERT
+  type: VORLESUNG
+  status: active
+  active_from: '2018-01-01'
+  active_to: null
+  offered_in: SS
+  language: EN
+  url: https://modhb.rptu.de/mhb/modules/INF-59-51-M-5
+  exams_mode: ORAL
+  workload: 4V+2U
+- code: INF-60-02-M-5
+  name_de: Grundlagen der Robotik
+  name_en: Robotics Basics
+  credit_points: 6
+  area: CORE
+  type: VORLESUNG
+  status: active
+  active_from: '2018-01-01'
+  active_to: null
+  offered_in: WS
+  language: DE
+  url: https://modhb.rptu.de/mhb/modules/INF-60-02-M-5
+  exams_mode: WRITTEN/ORAL
+  workload: 3V+1U
+- code: INF-60-03-M-5
+  name_de: Grundlagen eingebetteter Systeme
+  name_en: Fundamentals of Embedded Systems
+  credit_points: 8
+  area: CORE
+  type: VORLESUNG
+  status: active
+  active_from: '2018-01-01'
+  active_to: null
+  offered_in: SS
+  language: DE/EN
+  url: https://modhb.rptu.de/mhb/modules/INF-60-03-M-5
+  exams_mode: ORAL
+  workload: 4V+2U
+- code: INF-60-45-M-4
+  name_de: Eingebettete Systeme (Projekt)
+  name_en: Embedded Systems (Project)
+  credit_points: 8
+  area: VERT
+  type: PROJEKT
+  status: active
+  active_from: '2018-01-01'
+  active_to: null
+  offered_in: WS/SS
+  language: DE/EN
+  url: https://modhb.rptu.de/mhb/modules/INF-60-45-M-4
+  exams_mode: NONE
+  workload: 4L
+- code: INF-62-37-M-5
+  name_de: Prozessorarchitektur
+  name_en: Processor Architecture
+  credit_points: 8
+  area: VERT
+  type: VORLESUNG
+  status: active
+  active_from: '2018-01-01'
+  active_to: null
+  offered_in: WS
+  language: EN
+  url: https://modhb.rptu.de/mhb/modules/INF-62-37-M-5
+  exams_mode: WRITTEN/ORAL
+  workload: 4V+2U
+- code: INF-62-38-M-5
+  name_de: Parallel Computing
+  name_en: Parallel Computing
+  credit_points: 8
+  area: VERT
+  type: VORLESUNG
+  status: active
+  active_from: '2018-01-01'
+  active_to: null
+  offered_in: SS
+  language: EN
+  url: https://modhb.rptu.de/mhb/modules/INF-62-38-M-5
+  exams_mode: WRITTEN/ORAL
+  workload: 4V+2U
+- code: INF-64-52-M-5
+  name_de: Automotive Software and Systems Engineering
+  name_en: Automotive Software and Systems Engineering
+  credit_points: 4
+  area: VERT
+  type: VORLESUNG
+  status: active
+  active_from: '2018-01-01'
+  active_to: null
+  offered_in: SS
+  language: EN
+  url: https://modhb.rptu.de/mhb/modules/INF-64-52-M-5
+  exams_mode: WRITTEN
+  workload: 2V+1U
+- code: INF-70-45-M-4
+  name_de: Intelligente Systeme (Projekt)
+  name_en: Intelligent Systems (Project)
+  credit_points: 8
+  area: VERT
+  type: PROJEKT
+  status: active
+  active_from: '2018-01-01'
+  active_to: null
+  offered_in: WS/SS
+  language: DE/EN
+  url: https://modhb.rptu.de/mhb/modules/INF-70-45-M-4
+  exams_mode: NONE
+  workload: 4L
+- code: INF-71-01-K-4
+  name_de: Agile Methoden 2
+  name_en: Project Agile Methods 2
+  credit_points: 5
+  area: VERT
+  type: PROJEKT
+  status: active
+  active_from: '2018-01-01'
+  active_to: null
+  offered_in: WS/SS
+  language: DE
+  url: https://modhb.rptu.de/mhb/modules/INF-71-01-K-4
+  exams_mode: PRESENTATION
+  workload: 2V+1U
+- code: INF-73-51-M-5
+  name_de: 3D Computer Vision
+  name_en: 3D Computer Vision
+  credit_points: 4
+  area: VERT
+  type: VORLESUNG
+  status: active
+  active_from: '2018-01-01'
+  active_to: null
+  offered_in: WS
+  language: EN
+  url: https://modhb.rptu.de/mhb/modules/INF-73-51-M-5
+  exams_mode: WRITTEN
+  workload: 2V+1U
+- code: INF-74-52-M-5
+  name_de: Quantencomputing und seine Anwendungen in der KI
+  name_en: Quantum Computing and its Applications in AI
+  credit_points: 5
+  area: VERT
+  type: VORLESUNG
+  status: active
+  active_from: '2018-01-01'
+  active_to: null
+  offered_in: SS
+  language: EN
+  url: https://modhb.rptu.de/mhb/modules/INF-74-52-M-5
+  exams_mode: WRITTEN
+  workload: 2V+2U
+- code: INF-75-50-M-5
+  name_de: Machine Learning I - Theoretical Foundations
+  name_en: Machine Learning I - Theoretical Foundations
+  credit_points: 8
+  area: VERT
+  type: VORLESUNG
+  status: active
+  active_from: '2018-01-01'
+  active_to: null
+  offered_in: SS
+  language: EN
+  url: https://modhb.rptu.de/mhb/modules/INF-75-50-M-5
+  exams_mode: WRITTEN
+  workload: 4V+2U
+- code: INF-77-53-M-5
+  name_de: Engineering with Generative AI
+  name_en: Engineering with Generative AI
+  credit_points: 4
+  area: VERT
+  type: VORLESUNG
+  status: active
+  active_from: '2018-01-01'
+  active_to: null
+  offered_in: WS
+  language: EN
+  url: https://modhb.rptu.de/mhb/modules/INF-77-53-M-5
+  exams_mode: PORTFOLIO
+  workload: 2V+1U
+- code: INF-80-09-K-5
+  name_de: CVT-Programmierprojekt
+  name_en: CVT Programming Project
+  credit_points: 4
+  area: CORE
+  type: PROJEKT
+  status: active
+  active_from: '2018-01-01'
+  active_to: null
+  offered_in: WS/SS
+  language: DE
+  url: https://modhb.rptu.de/mhb/modules/INF-80-09-K-5
+  exams_mode: NONE
+  workload: 2V+1U
+- code: INF-80-10-M-2
+  name_de: Webbasierte Einführung in die Programmierung
+  name_en: Web-based Introduction to Programming
+  credit_points: 5
+  area: CORE
+  type: VORLESUNG
+  status: active
+  active_from: '2018-01-01'
+  active_to: null
+  offered_in: WS
+  language: DE
+  url: https://modhb.rptu.de/mhb/modules/INF-80-10-M-2
+  exams_mode: WRITTEN
+  workload: 2V+1U
+- code: INF-80-11-M-2
+  name_de: Objektorientierte Programmierung
+  name_en: Object-oriented Programming
+  credit_points: 5
+  area: CORE
+  type: VORLESUNG
+  status: active
+  active_from: '2018-01-01'
+  active_to: null
+  offered_in: SS
+  language: DE
+  url: https://modhb.rptu.de/mhb/modules/INF-80-11-M-2
+  exams_mode: WRITTEN
+  workload: 2V+2U
+- code: INF-80-15-M-2
+  name_de: Programmieren in C
+  name_en: Programming in C
+  credit_points: 5
+  area: CORE
+  type: VORLESUNG
+  status: active
+  active_from: '2018-01-01'
+  active_to: null
+  offered_in: WS
+  language: DE
+  url: https://modhb.rptu.de/mhb/modules/INF-80-15-M-2
+  exams_mode: WRITTEN
+  workload: 2V+2U
+- code: INF-81-10-M-4
+  name_de: Bachelorarbeit
+  name_en: Bachelor Thesis
+  credit_points: 12
+  area: THESIS
+  type: THESIS
+  status: active
+  active_from: '2018-01-01'
+  active_to: null
+  offered_in: WS/SS
+  language: DE/EN
+  url: https://modhb.rptu.de/mhb/modules/INF-81-10-M-4
+  exams_mode: REPORT
+  workload: 2V+1U
+- code: MAT-00-01-M-1
+  name_de: Höhere Mathematik I
+  name_en: Higher Mathematics I
+  credit_points: 8
+  area: CORE
+  type: VORLESUNG
+  status: active
+  active_from: '2018-01-01'
+  active_to: null
+  offered_in: WS/SS
+  language: DE
+  url: https://modhb.rptu.de/mhb/modules/MAT-00-01-M-1
+  exams_mode: WRITTEN
+  workload: 4V+2U
+- code: MAT-00-02-M-1
+  name_de: Höhere Mathematik II
+  name_en: Higher Mathematics II
+  credit_points: 8
+  area: CORE
+  type: VORLESUNG
+  status: active
+  active_from: '2018-01-01'
+  active_to: null
+  offered_in: WS/SS
+  language: DE
+  url: https://modhb.rptu.de/mhb/modules/MAT-00-02-M-1
+  exams_mode: WRITTEN
+  workload: 4V+2U
+- code: MAT-00-033-M-1
+  name_de: 'Höhere Mathematik: Numerik (für Ingenieure)'
+  name_en: 'Higher Mathematics: Numerics (for Engineering Students)'
+  credit_points: 4
+  area: CORE
+  type: VORLESUNG
+  status: active
+  active_from: '2018-01-01'
+  active_to: null
+  offered_in: SS
+  language: DE
+  url: https://modhb.rptu.de/mhb/modules/MAT-00-033-M-1
+  exams_mode: WRITTEN
+  workload: 2V+1U
+- code: MAT-00-22-M-1
+  name_de: Statistik II
+  name_en: Statistics II
+  credit_points: 4
+  area: CORE
+  type: VORLESUNG
+  status: active
+  active_from: '2018-01-01'
+  active_to: null
+  offered_in: SS
+  language: DE
+  url: https://modhb.rptu.de/mhb/modules/MAT-00-22-M-1
+  exams_mode: WRITTEN
+  workload: 2V+1U
+- code: MAT-02-11-M-1
+  name_de: 'Mathematik für Informatiker: Algebraische Strukturen'
+  name_en: 'Mathematics for Computer Scientists: Algebraic Structures'
+  credit_points: 8
+  area: CORE
+  type: VORLESUNG
+  status: active
+  active_from: '2018-01-01'
+  active_to: null
+  offered_in: WS/SS
+  language: DE
+  url: https://modhb.rptu.de/mhb/modules/MAT-02-11-M-1
+  exams_mode: WRITTEN
+  workload: 4V+2U
+- code: MAT-02-12-M-1
+  name_de: 'Mathematik für Informatiker: Kombinatorik, Stochastik und Statistik'
+  name_en: 'Mathematics for Computer Scientists: Combinatorics, Stochastics and Statistics'
+  credit_points: 8
+  area: CORE
+  type: VORLESUNG
+  status: active
+  active_from: '2018-01-01'
+  active_to: null
+  offered_in: SS
+  language: DE
+  url: https://modhb.rptu.de/mhb/modules/MAT-02-12-M-1
+  exams_mode: WRITTEN
+  workload: 4V+2U
+- code: MAT-02-13-M-1
+  name_de: 'Mathematik für Informatiker: Analysis'
+  name_en: 'Mathematics for Computer Scientists: Analysis'
+  credit_points: 5
+  area: CORE
+  type: VORLESUNG
+  status: active
+  active_from: '2018-01-01'
+  active_to: null
+  offered_in: WS/SS
+  language: DE
+  url: https://modhb.rptu.de/mhb/modules/MAT-02-13-M-1
+  exams_mode: WRITTEN
+  workload: 2V+2U
+- code: MAT-12-11-K-2
+  name_de: Algebraische Strukturen
+  name_en: Algebraic Structures
+  credit_points: 5
+  area: CORE
+  type: VORLESUNG
+  status: active
+  active_from: '2018-01-01'
+  active_to: null
+  offered_in: WS/SS
+  language: DE
+  url: https://modhb.rptu.de/mhb/modules/MAT-12-11-K-2
+  exams_mode: WRITTEN
+  workload: 2V+2U
+- code: MAT-14-00-K-2
+  name_de: Einführung in wissenschaftliches Programmieren
+  name_en: Introduction to Scientific Programming
+  credit_points: 5
+  area: CORE
+  type: VORLESUNG
+  status: active
+  active_from: '2018-01-01'
+  active_to: null
+  offered_in: WS/SS
+  language: DE
+  url: https://modhb.rptu.de/mhb/modules/MAT-14-00-K-2
+  exams_mode: NONE
+  workload: 2V+1U
+- code: MAT-14-00L-K-2
+  name_de: Einführung in wissenschaftliches Programmieren für Studierende des Lehramts
+  name_en: Introduction to Scientific Programming (for Students of Teacher Training
+    Programmes)
+  credit_points: 3
+  area: CORE
+  type: VORLESUNG
+  status: active
+  active_from: '2018-01-01'
+  active_to: null
+  offered_in: WS/SS
+  language: DE
+  url: https://modhb.rptu.de/mhb/modules/MAT-14-00L-K-2
+  exams_mode: WRITTEN
+  workload: 2V+1U
+- code: MAT-14-00W-K-2
+  name_de: Einführung in wissenschaftliches Programmieren (MATLAB)
+  name_en: Introduction to Scientific Programming (MATLAB)
+  credit_points: 3
+  area: CORE
+  type: VORLESUNG
+  status: active
+  active_from: '2018-01-01'
+  active_to: null
+  offered_in: WS/SS
+  language: DE
+  url: https://modhb.rptu.de/mhb/modules/MAT-14-00W-K-2
+  exams_mode: NONE
+  workload: 2V+1U
+- code: MAT-14-00Wn-K-2
+  name_de: Einführung in wissenschaftliches Programmieren (für Wirtschaftsmathematik)
+  name_en: Introduction to Scientific Programming (for Business Mathematics)
+  credit_points: 3
+  area: CORE
+  type: VORLESUNG
+  status: active
+  active_from: '2018-01-01'
+  active_to: null
+  offered_in: WS/SS
+  language: DE
+  url: https://modhb.rptu.de/mhb/modules/MAT-14-00Wn-K-2
+  exams_mode: NONE
+  workload: 2V+1U
+- code: MAT-14-13-M-3
+  name_de: Lineare und Netzwerkoptimierung
+  name_en: Linear and Network Optimization
+  credit_points: 9
+  area: VERT
+  type: VORLESUNG
+  status: active
+  active_from: '2018-01-01'
+  active_to: null
+  offered_in: SS
+  language: DE
+  url: https://modhb.rptu.de/mhb/modules/MAT-14-13-M-3
+  exams_mode: ORAL
+  workload: 2V+1U
+- code: MAT-52-11-M-7
+  name_de: Graphen und Algorithmen
+  name_en: Graphs and Algorithms
+  credit_points: 9
+  area: VERT
+  type: VORLESUNG
+  status: active
+  active_from: '2018-01-01'
+  active_to: null
+  offered_in: WS/SS
+  language: EN
+  url: https://modhb.rptu.de/mhb/modules/MAT-52-11-M-7
+  exams_mode: ORAL
+  workload: 4V+2U
+- code: MV-INF-314-M-1
+  name_de: Data Processing - Einführung für Maschinenbau und Verfahrenstechnik
+  name_en: Data Processing - Einführung für Maschinenbau und Verfahrenstechnik
+  credit_points: 8
+  area: CORE
+  type: VORLESUNG
+  status: active
+  active_from: '2018-01-01'
+  active_to: null
+  offered_in: WS/SS
+  language: DE
+  url: https://modhb.rptu.de/mhb/modules/MV-INF-314-M-1
+  exams_mode: NONE
+  workload: 2V+1U
+- code: MV-VPE-17-M-4
+  name_de: Informationstechnologie für den Maschinenbau
+  name_en: Information technology for mechanical engineers
+  credit_points: 5
+  area: CORE
+  type: VORLESUNG
+  status: active
+  active_from: '2018-01-01'
+  active_to: null
+  offered_in: WS/SS
+  language: DE
+  url: https://modhb.rptu.de/mhb/modules/MV-VPE-17-M-4
+  exams_mode: WRITTEN
+  workload: 2V+2U
+- code: PHY-E3-M-3
+  name_de: Numerische Physik
+  name_en: Numerical physics
+  credit_points: 5
+  area: CORE
+  type: VORLESUNG
+  status: active
+  active_from: '2018-01-01'
+  active_to: null
+  offered_in: WS
+  language: DE
+  url: https://modhb.rptu.de/mhb/modules/PHY-E3-M-3
+  exams_mode: NONE
+  workload: 2V+1U
+- code: SO-12-26.2005-K-5
+  name_de: Introduction to Programming
+  name_en: Introduction to Programming
+  credit_points: 3
+  area: CORE
+  type: VORLESUNG
+  status: active
+  active_from: '2018-01-01'
+  active_to: null
+  offered_in: WS
+  language: DE
+  url: https://modhb.rptu.de/mhb/modules/SO-12-26.2005-K-5
+  exams_mode: WRITTEN
+  workload: 2V+1U
+- code: WIW-BWL-DS-M-1
+  name_de: Grundlagen Data Science
+  name_en: Basics of Data Science
+  credit_points: 6
+  area: CORE
+  type: VORLESUNG
+  status: active
+  active_from: '2018-01-01'
+  active_to: null
+  offered_in: SS
+  language: EN
+  url: https://modhb.rptu.de/mhb/modules/WIW-BWL-DS-M-1
+  exams_mode: WRITTEN
+  workload: 2V+1U
+- code: WIW-BWL-WIN1-M-1
+  name_de: Wirtschaftsinformatik I
+  name_en: Information Systems I
+  credit_points: 3
+  area: CORE
+  type: VORLESUNG
+  status: active
+  active_from: '2018-01-01'
+  active_to: null
+  offered_in: WS
+  language: DE
+  url: https://modhb.rptu.de/mhb/modules/WIW-BWL-WIN1-M-1
+  exams_mode: WRITTEN
+  workload: 2V+1U
+- code: WIW-BWL-WIN2-M-2
+  name_de: Wirtschaftsinformatik II
+  name_en: Information Systems II
+  credit_points: 3
+  area: CORE
+  type: VORLESUNG
+  status: active
+  active_from: '2018-01-01'
+  active_to: null
+  offered_in: WS
+  language: DE
+  url: https://modhb.rptu.de/mhb/modules/WIW-BWL-WIN2-M-2
+  exams_mode: WRITTEN
+  workload: 2V+1U
+- code: WIW-QMT-DST-M-1
+  name_de: Statistik I
+  name_en: Statistics I
+  credit_points: 4
+  area: CORE
+  type: VORLESUNG
+  status: active
+  active_from: '2018-01-01'
+  active_to: null
+  offered_in: WS
+  language: DE
+  url: https://modhb.rptu.de/mhb/modules/WIW-QMT-DST-M-1
+  exams_mode: WRITTEN
+  workload: 2V+1U
+- code: WIW-QMT-MAT-M-1
+  name_de: Mathematik für Wirtschaftswissenschaftler
+  name_en: Mathematics in Economics
+  credit_points: 9
+  area: CORE
+  type: VORLESUNG
+  status: active
+  active_from: '2018-01-01'
+  active_to: null
+  offered_in: WS
+  language: DE
+  url: https://modhb.rptu.de/mhb/modules/WIW-QMT-MAT-M-1
+  exams_mode: WRITTEN
+  workload: 4V+2U

@@ -1,0 +1,877 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: career-planner\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-01-23 10:48+0100\n"
+"PO-Revision-Date: 2026-01-23 10:59+0100\n"
+"Last-Translator:   <Jerryakpor@rptu.de>\n"
+"Language: de\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Translated-Using: django-rosetta 0.10.3\n"
+
+# ----- Offered-in choices -----
+#: apps/catalog/admin.py:253
+msgid "Winter start semester"
+msgstr "Wintersemester"
+
+#: apps/catalog/admin.py:257 apps/catalog/admin.py:264
+msgid "Leave blank to keep unchanged."
+msgstr "Leer lassen, um unverändert zu bleiben."
+
+#: apps/catalog/admin.py:260
+msgid "Summer start semester"
+msgstr "Sommersemester"
+
+#: apps/catalog/admin.py:283
+msgid "Change semester for selected items"
+msgstr "Semester für ausgewählte Einträge ändern"
+
+#: apps/catalog/admin.py:309
+msgid "{} module bucket(s) updated."
+msgstr "{} Modul-Buckets aktualisiert."
+
+#: apps/catalog/admin.py:312
+msgid "No changes applied (nothing set)."
+msgstr "Keine Änderungen angewendet (nichts gesetzt)."
+
+#: apps/catalog/admin.py:325
+msgid "Change semester for {} items"
+msgstr "Semester für {} Einträge ändern"
+
+# ----------------------------------------------------------------------------------------------------
+# PO Version Translations
+# ----------------------------------------------------------------------------------------------------
+#: apps/catalog/admin.py:370 apps/catalog/models/bucket.py:94
+#: apps/catalog/models/crosswalk.py:44 apps/catalog/models/denylist.py:30
+#: apps/catalog/models/specialization.py:168
+msgid "PO Version"
+msgstr "Prüfungsordnung Version"
+
+#: apps/catalog/admin.py:371
+msgid "Pick a PO Version to set on all selected entries. Leave empty to clear."
+msgstr ""
+"Wählen Sie eine PO-Version für alle ausgewählten Einträge. Leer lassen zum "
+"Löschen."
+
+# ----------------------------------------------------------------------------------------------------
+# Catalog App — Program Model Translations
+# ----------------------------------------------------------------------------------------------------
+#: apps/catalog/models/bucket.py:20 apps/catalog/models/denylist.py:20
+#: apps/catalog/models/po_version.py:17 apps/catalog/models/program.py:28
+#: apps/catalog/models/specialization.py:17
+#: apps/catalog/templates/denylist_bulk_set_po_version.html:122
+msgid "Program"
+msgstr "Studiengang"
+
+#: apps/catalog/models/bucket.py:21
+msgid "The study program this bucket belongs to."
+msgstr "Der akademische Bereich, zu dem dieses Modul gehört."
+
+#: apps/catalog/models/bucket.py:26 apps/catalog/models/specialization.py:24
+msgid "Key"
+msgstr "Schlüssel"
+
+#: apps/catalog/models/bucket.py:28
+msgid "Global unique key for the bucket."
+msgstr "Gesamtzahl der erforderlichen ECTS-Punkte für diesen Bucket."
+
+#: apps/catalog/models/bucket.py:32 apps/catalog/models/module.py:84
+#: apps/catalog/models/specialization.py:29
+msgid "Name (German)"
+msgstr "Name (Deutsch)"
+
+#: apps/catalog/models/bucket.py:33
+msgid "The name of the bucket in German."
+msgstr "Der Name des Buckets auf Deutsch."
+
+#: apps/catalog/models/bucket.py:37 apps/catalog/models/module.py:89
+#: apps/catalog/models/specialization.py:34
+msgid "Name (English)"
+msgstr "Name (Englisch)"
+
+#: apps/catalog/models/bucket.py:38
+msgid "The name of the bucket in English."
+msgstr "Der Name des Buckets auf Englisch."
+
+#: apps/catalog/models/bucket.py:42 apps/catalog/models/specialization.py:40
+msgid "Description (German)"
+msgstr "Beschreibung (Deutsch)"
+
+#: apps/catalog/models/bucket.py:43 apps/catalog/models/specialization.py:41
+msgid "Description in German."
+msgstr "Beschreibung auf Deutsch."
+
+#: apps/catalog/models/bucket.py:47 apps/catalog/models/specialization.py:46
+msgid "Description (English)"
+msgstr "Beschreibung (Englisch)"
+
+#: apps/catalog/models/bucket.py:48 apps/catalog/models/specialization.py:47
+msgid "Description in English."
+msgstr "Beschreibung auf Englisch."
+
+#: apps/catalog/models/bucket.py:56 apps/catalog/models/module.py:170
+#: apps/catalog/models/specialization.py:67
+msgid "Modules"
+msgstr "Module"
+
+#: apps/catalog/models/bucket.py:57
+msgid "Modules associated with this bucket."
+msgstr "Module, die dieser Vertiefung zugeordnet sind."
+
+#: apps/catalog/models/bucket.py:65 apps/catalog/models/bucket.py:101
+#: apps/catalog/models/bucket.py:174
+msgid "Bucket"
+msgstr "Bucket"
+
+#: apps/catalog/models/bucket.py:66
+msgid "Buckets"
+msgstr "Buckets"
+
+#: apps/catalog/models/bucket.py:71
+msgid "Pflicht / Mandatory / Core"
+msgstr "Pflicht / Kernbereich"
+
+#: apps/catalog/models/bucket.py:72
+msgid "Vertiefung / Specialization "
+msgstr "Vertiefung"
+
+#: apps/catalog/models/bucket.py:73
+msgid "Ergänzung / Supplementary / Elective"
+msgstr "Ergänzung / Wahlpflicht"
+
+#: apps/catalog/models/bucket.py:74
+msgid "Abschlussarbeit / Thesis"
+msgstr "Abschlussarbeit / Thesis"
+
+#: apps/catalog/models/bucket.py:78
+msgid "Curriculum"
+msgstr "Pflicht"
+
+# ----------------------------------------------------------------------------------------------------
+# Catalog App — SpecModule Model & Choices
+# ----------------------------------------------------------------------------------------------------
+# Model & fields
+#: apps/catalog/models/bucket.py:80
+msgid "Specialization Selection"
+msgstr "Vertiefungsmodul"
+
+#: apps/catalog/models/bucket.py:82
+msgid "Supplementary Selection"
+msgstr "Ergänzungswahl"
+
+# ----------------------------------------------------------------------------------------------------
+# Catalog App — Bucket Model Translations
+# ----------------------------------------------------------------------------------------------------
+#: apps/catalog/models/bucket.py:95
+msgid "The PO version this bucket placement belongs to."
+msgstr "Die Prüfungsordnungsversion, zu der dieser Bucket gehört."
+
+#: apps/catalog/models/bucket.py:102
+msgid "Global bucket being placed into a PO version."
+msgstr ""
+"Der übergeordnete Bucket muss zur selben Prüfungsordnungsversion gehören."
+
+#: apps/catalog/models/bucket.py:110
+msgid "Parent bucket"
+msgstr "Übergeordneter Bucket"
+
+#: apps/catalog/models/bucket.py:111
+msgid "PO-specific parent bucket for hierarchy."
+msgstr "Der übergeordnete Bucket für hierarchische Gruppierungen (optional)."
+
+#: apps/catalog/models/bucket.py:115
+msgid "Sort order"
+msgstr "Sortierreihenfolge"
+
+#: apps/catalog/models/bucket.py:116
+msgid "Optional ordering hint within the PO bucket tree."
+msgstr "Optionaler Sortierhinweis innerhalb des PO-Bucket-Baums."
+
+#: apps/catalog/models/bucket.py:122
+msgid "Bucket Type"
+msgstr "Bucket Typ"
+
+#: apps/catalog/models/bucket.py:123
+msgid "Type of the bucket within the program structure."
+msgstr "Art des Buckets innerhalb der Programmstruktur."
+
+#: apps/catalog/models/bucket.py:129
+msgid "Purpose"
+msgstr "Zweck"
+
+#: apps/catalog/models/bucket.py:130
+msgid "Purpose of this bucket within the PO version."
+msgstr "Art des Buckets innerhalb der Programmstruktur."
+
+#: apps/catalog/models/bucket.py:141
+msgid "Parent bucket must belong to the same PO version."
+msgstr ""
+"Der übergeordnete Bucket muss zur selben Prüfungsordnungsversion gehören."
+
+#: apps/catalog/models/bucket.py:147
+msgid "PO Bucket"
+msgstr "Bucket"
+
+#: apps/catalog/models/bucket.py:148
+msgid "PO Buckets"
+msgstr "Buckets"
+
+# ----------------------------------------------------------------------------------------------------
+# Catalog App — Module Model Translations
+# ----------------------------------------------------------------------------------------------------
+#: apps/catalog/models/bucket.py:167 apps/catalog/models/module.py:169
+#: apps/catalog/models/specialization.py:116
+msgid "Module"
+msgstr "Modul"
+
+#: apps/catalog/models/bucket.py:168
+msgid "The module being placed in the bucket."
+msgstr "Das Modul, das in den Bucket eingeordnet wird."
+
+#: apps/catalog/models/bucket.py:175
+msgid "The bucket where the module is placed."
+msgstr "Der Bucket, in den das Modul eingeordnet wird."
+
+# ----- Offered-in choices -----
+#: apps/catalog/models/bucket.py:181
+msgid "Winter Semester"
+msgstr "Wintersemester"
+
+#: apps/catalog/models/bucket.py:183
+msgid ""
+"The suggested semester in which the module is typically taken when the start "
+"semester of the student is Winter semester. This is based on the Students "
+"timetable and not on the Module's own semester offering."
+msgstr ""
+"Das Modul sollte üblicherweise im Wintersemester belegt werden, wenn das "
+"Studienbeginnsemester des Studierenden das Wintersemester ist.Dies basiert "
+"auf dem Stundenplan des Studierenden und nicht auf dem Modulangebot selbst."
+
+#: apps/catalog/models/bucket.py:189
+msgid "Summer Semester"
+msgstr "Sommersemester"
+
+#: apps/catalog/models/bucket.py:191
+msgid ""
+"The suggested semester in which the module is typically taken when the start "
+"semester of the student is Summer semester. This is based on the Students "
+"timetable and not on the Module's own semester offering."
+msgstr ""
+"Das Modul sollte üblicherweise im Sommersemester belegt werden, wenn das "
+"Studienbeginnsemester des Studierenden das Sommersemester ist.Dies basiert "
+"auf dem Stundenplan des Studierenden und nicht auf dem Modulangebot selbst."
+
+#: apps/catalog/models/bucket.py:202
+msgid "This module is denied for the program associated with the bucket."
+msgstr "Module, die dieser Vertiefung zugeordnet sind."
+
+# ----------------------------------------------------------------------------------------------------
+# Catalog App — ModuleBucket Model Translations
+# ----------------------------------------------------------------------------------------------------
+#: apps/catalog/models/bucket.py:211
+msgid "Module Bucket"
+msgstr "Modul-Bucket"
+
+#: apps/catalog/models/bucket.py:212
+msgid "Module Buckets"
+msgstr "Modul-Buckets"
+
+#: apps/catalog/models/crosswalk.py:17
+msgid "From module"
+msgstr "Ausgangsmodul"
+
+#: apps/catalog/models/crosswalk.py:18
+msgid "The source module (can be substituted)."
+msgstr "Das Ausgangsmodul (kann ersetzt werden)."
+
+#: apps/catalog/models/crosswalk.py:24
+msgid "To module"
+msgstr "Zielmodul"
+
+#: apps/catalog/models/crosswalk.py:25
+msgid "The destination module (substitute)."
+msgstr "Das Zielmodul (Ersatz)."
+
+#: apps/catalog/models/crosswalk.py:28 apps/catalog/models/denylist.py:36
+msgid "Reason"
+msgstr "Begründung"
+
+#: apps/catalog/models/crosswalk.py:29
+msgid "Explanation for the substitution or relationship."
+msgstr "Begründung für den Ersatz oder die Beziehung."
+
+#: apps/catalog/models/crosswalk.py:35
+msgid "Rule reference"
+msgstr "Regelreferenz"
+
+#: apps/catalog/models/crosswalk.py:36
+msgid "Optional reference to a rule/regulation defining this crosswalk."
+msgstr ""
+"Optionale Referenz auf eine Regel/Vorschrift, die diese Überkreuzung "
+"definiert."
+
+#: apps/catalog/models/crosswalk.py:45
+msgid "If set, this substitution rule applies only to this PO version."
+msgstr "Wenn gesetzt, gilt diese Ersatzregel nur für diese PO-Version."
+
+# ----------------------------------------------------------------------------------------------------
+# Catalog App — Crosswalk Model Translations
+# ----------------------------------------------------------------------------------------------------
+#: apps/catalog/models/crosswalk.py:51
+msgid "Crosswalk Entry"
+msgstr "Überkreuzungseintrag"
+
+#: apps/catalog/models/crosswalk.py:52
+msgid "Crosswalk Entries"
+msgstr "Überkreuzungseinträge"
+
+#: apps/catalog/models/denylist.py:12
+#: apps/catalog/templates/denylist_bulk_set_po_version.html:121
+msgid "Denied module"
+msgstr "Gesperrtes Modul"
+
+#: apps/catalog/models/denylist.py:13
+msgid "The module that is not allowed for the program or PO version."
+msgstr ""
+"Das Modul, das für den Studiengang oder die Prüfungsordnungsversion nicht "
+"zulässig ist."
+
+#: apps/catalog/models/denylist.py:21
+msgid "The study program for which the module is denied."
+msgstr "Der Studiengang, für den das Modul gesperrt ist."
+
+#: apps/catalog/models/denylist.py:31
+msgid "Optional: the specific PO version (must belong to the program)."
+msgstr ""
+"Optional: die spezifische Prüfungsordnungsversion (muss zum Studiengang "
+"gehören)."
+
+#: apps/catalog/models/denylist.py:37
+msgid "Optional explanation for why the module is denied."
+msgstr "Optionale Begründung, warum das Modul gesperrt ist."
+
+# ----------------------------------------------------------------------------------------------------
+# Catalog App — DenyList Model Translations
+# ----------------------------------------------------------------------------------------------------
+#: apps/catalog/models/denylist.py:59
+msgid "Denylist Entry"
+msgstr "Sperrlisten-Eintrag"
+
+#: apps/catalog/models/denylist.py:60
+msgid "Denylist Entries"
+msgstr "Sperrlisten-Einträge"
+
+#: apps/catalog/models/denylist.py:65
+msgid "po_version must belong to the given program."
+msgstr "Die po_version muss zum angegebenen Studiengang gehören."
+
+# ----------------------------------------------------------------------------------------------------
+# Catalog App — Choices (Module Enums)
+# ----------------------------------------------------------------------------------------------------
+# ModuleArea
+#: apps/catalog/models/module.py:11
+msgid "CORE"
+msgstr "Kernbereich"
+
+#: apps/catalog/models/module.py:12 apps/catalog/models/specialization.py:90
+msgid "VERT"
+msgstr "Vertiefung"
+
+#: apps/catalog/models/module.py:13 apps/catalog/models/specialization.py:91
+msgid "ERG"
+msgstr "Ergänzung"
+
+#: apps/catalog/models/module.py:14 apps/catalog/models/module.py:24
+msgid "THESIS"
+msgstr "Abschlussarbeit"
+
+# ModuleType
+#: apps/catalog/models/module.py:21
+msgid "VORLESUNG"
+msgstr "Vorlesung"
+
+#: apps/catalog/models/module.py:22
+msgid "PROJEKT"
+msgstr "Projekt"
+
+#: apps/catalog/models/module.py:23 apps/catalog/models/specialization.py:102
+msgid "SEMINAR"
+msgstr "Seminar"
+
+#: apps/catalog/models/module.py:25
+msgid "PRAKTIKUM"
+msgstr "Praktikum"
+
+#: apps/catalog/models/module.py:26
+msgid "SONSTIGES"
+msgstr "Sonstiges"
+
+# --- Status Choices ---
+#: apps/catalog/models/module.py:33 apps/catalog/models/po_version.py:46
+msgid "active"
+msgstr "aktiv"
+
+#: apps/catalog/models/module.py:34 apps/catalog/models/po_version.py:47
+msgid "deprecated"
+msgstr "veraltet"
+
+#: apps/catalog/models/module.py:35
+msgid "hidden"
+msgstr "versteckt"
+
+# ExamMode
+#: apps/catalog/models/module.py:42
+msgid "WRITTEN"
+msgstr "Schriftlich"
+
+#: apps/catalog/models/module.py:43
+msgid "ORAL"
+msgstr "Mündlich"
+
+#: apps/catalog/models/module.py:44
+msgid "PRESENTATION"
+msgstr "Präsentation"
+
+#: apps/catalog/models/module.py:45
+msgid "REPORT"
+msgstr "Bericht/Hausarbeit"
+
+#: apps/catalog/models/module.py:46
+msgid "PRACTICAL"
+msgstr "Praktisch"
+
+#: apps/catalog/models/module.py:47 apps/catalog/models/specialization.py:103
+msgid "OTHER"
+msgstr "Sonstiges"
+
+#: apps/catalog/models/module.py:48
+msgid "NONE"
+msgstr "Keine"
+
+#: apps/catalog/models/module.py:50
+msgid "PORTFOLIO"
+msgstr "Portfolio"
+
+# Workload
+#: apps/catalog/models/module.py:57
+msgid "2V+1U"
+msgstr "2V+1U"
+
+#: apps/catalog/models/module.py:58
+msgid "3V+2U"
+msgstr "3V+2U"
+
+#: apps/catalog/models/module.py:59
+msgid "4V+2U"
+msgstr "4V+2U"
+
+#: apps/catalog/models/module.py:60
+msgid "2L"
+msgstr "2L"
+
+#: apps/catalog/models/module.py:61
+msgid "4V+4U"
+msgstr "4V+4U"
+
+#: apps/catalog/models/module.py:62
+msgid "2V+2U"
+msgstr "2V+2U"
+
+#: apps/catalog/models/module.py:63
+msgid "2V"
+msgstr "2V"
+
+#: apps/catalog/models/module.py:64
+msgid "4L"
+msgstr "4L"
+
+#: apps/catalog/models/module.py:65
+msgid "3V+1U"
+msgstr "3V+1U"
+
+#: apps/catalog/models/module.py:66
+msgid "3V+3U"
+msgstr "3V+3U"
+
+#: apps/catalog/models/module.py:79 apps/catalog/models/po_version.py:24
+#: apps/catalog/models/program.py:14
+msgid "Code"
+msgstr "Code"
+
+#: apps/catalog/models/module.py:80
+msgid "Unique module code (e.g., 'INF-101')."
+msgstr "Eindeutiger Modulkürzel (z. B. „INF-101“)."
+
+#: apps/catalog/models/module.py:85
+msgid "The module name in German."
+msgstr "Der Modulname auf Deutsch."
+
+#: apps/catalog/models/module.py:90
+msgid "The module name in English."
+msgstr "Der Modulname auf Englisch."
+
+#: apps/catalog/models/module.py:94
+msgid "Credit points (ECTS)"
+msgstr "Leistungspunkte (ECTS)"
+
+#: apps/catalog/models/module.py:95
+msgid "ECTS credits awarded for completing the module."
+msgstr "ECTS-Punkte, die für den Abschluss des Moduls vergeben werden."
+
+#: apps/catalog/models/module.py:100
+msgid "Area"
+msgstr "Bereich"
+
+#: apps/catalog/models/module.py:101
+msgid "The academic area this module belongs to."
+msgstr "Der akademische Bereich, zu dem dieses Modul gehört."
+
+#: apps/catalog/models/module.py:106
+msgid "Type"
+msgstr "Typ"
+
+#: apps/catalog/models/module.py:107
+msgid "The type of academic activity (e.g., lecture, project)."
+msgstr "Art der akademischen Aktivität (z. B. Vorlesung, Projekt)."
+
+#: apps/catalog/models/module.py:113 apps/catalog/models/po_version.py:51
+msgid "Status"
+msgstr "Status"
+
+#: apps/catalog/models/module.py:114
+msgid "The availability status of the module."
+msgstr "Der Verfügbarkeitsstatus des Moduls."
+
+#: apps/catalog/models/module.py:120
+msgid "Active from"
+msgstr "Aktiv ab"
+
+#: apps/catalog/models/module.py:121
+msgid "Date from which the module is offered."
+msgstr "Datum, ab dem das Modul angeboten wird."
+
+#: apps/catalog/models/module.py:126
+msgid "Active to"
+msgstr "Aktiv bis"
+
+#: apps/catalog/models/module.py:127
+msgid "Date until which the module is offered."
+msgstr "Datum, bis zu dem das Modul angeboten wird."
+
+# ----- Offered-in choices -----
+#: apps/catalog/models/module.py:131
+msgid "Winter semester"
+msgstr "Wintersemester"
+
+#: apps/catalog/models/module.py:131
+msgid "Summer semester"
+msgstr "Sommersemester"
+
+#: apps/catalog/models/module.py:131
+msgid "Winter/Summer semester"
+msgstr "Winter-/Sommersemester"
+
+#: apps/catalog/models/module.py:133
+msgid "Offered in"
+msgstr "Angeboten in"
+
+#: apps/catalog/models/module.py:134
+msgid "The semester(s) in which the module is offered."
+msgstr "Die Semester, in denen das Modul angeboten wird."
+
+# ----- Language choices -----
+#: apps/catalog/models/module.py:138
+msgid "German"
+msgstr "Deutsch"
+
+#: apps/catalog/models/module.py:138
+msgid "English"
+msgstr "Englisch"
+
+#: apps/catalog/models/module.py:138
+msgid "German/English"
+msgstr "Deutsch/Englisch"
+
+#: apps/catalog/models/module.py:140
+msgid "Language"
+msgstr "Unterrichtssprache"
+
+#: apps/catalog/models/module.py:141
+msgid "Language of instruction."
+msgstr "Sprache der Lehrveranstaltung."
+
+#: apps/catalog/models/module.py:146
+msgid "URL"
+msgstr "URL"
+
+#: apps/catalog/models/module.py:147
+msgid "Link to the module description on the university website."
+msgstr "Link zur Modulbeschreibung auf der Universitätswebsite."
+
+#: apps/catalog/models/module.py:153
+msgid "Examination mode"
+msgstr "Prüfungsform"
+
+#: apps/catalog/models/module.py:154
+msgid "The primary examination mode for this module."
+msgstr "Die primäre Prüfungsform für dieses Modul."
+
+#: apps/catalog/models/module.py:160
+msgid "Workload"
+msgstr "Arbeitsaufwand"
+
+#: apps/catalog/models/module.py:161
+msgid "Workload in hours per week (e.g., '2V+1U')."
+msgstr "Arbeitsaufwand in Stunden pro Woche (z. B. „2V+1U“)."
+
+#: apps/catalog/models/po_version.py:18
+msgid "The academic program this PO version belongs to."
+msgstr "Der akademische Bereich, zu dem dieses Modul gehört."
+
+#: apps/catalog/models/po_version.py:25
+msgid ""
+"A unique, human-readable code for the version within the program (e.g., "
+"'po2018')."
+msgstr ""
+"Ein eindeutiger, URL-freundlicher Code für den Studiengang (z. B. „inf“ für "
+"Informatik)."
+
+# --- POVersion Field Translations (Program, Year, Dates, Status, Notes) ---
+#: apps/catalog/models/po_version.py:30
+msgid "Year"
+msgstr "Jahr"
+
+#: apps/catalog/models/po_version.py:31
+msgid "Year of the PO version, e.g., 2018."
+msgstr "Jahr der Prüfungsordnung, z. B. 2018"
+
+#: apps/catalog/models/po_version.py:34
+msgid "Effective from"
+msgstr "Gültig ab"
+
+#: apps/catalog/models/po_version.py:35
+msgid "Date from which this version is effective."
+msgstr "Datum, ab dem diese Version gültig ist"
+
+#: apps/catalog/models/po_version.py:40
+msgid "Effective to"
+msgstr "Gültig bis"
+
+#: apps/catalog/models/po_version.py:41
+msgid "Date until which this version is effective."
+msgstr "Datum, bis zu dem diese Version gültig ist"
+
+#: apps/catalog/models/po_version.py:48
+msgid "draft"
+msgstr "Entwurf"
+
+#: apps/catalog/models/po_version.py:52
+msgid "The current status of this PO version."
+msgstr "Der aktuelle Status dieser PO-Version."
+
+#: apps/catalog/models/po_version.py:56
+#: apps/catalog/models/specialization.py:143
+msgid "Notes"
+msgstr "Anmerkungen"
+
+#: apps/catalog/models/po_version.py:57
+msgid "Additional notes or details about the version."
+msgstr "Zusätzliche Hinweise zur Rolle des Moduls in der Vertiefung."
+
+#: apps/catalog/models/program.py:15
+msgid ""
+"A unique, URL-friendly code for the program (e.g., 'inf' for Informatics)."
+msgstr ""
+"Ein eindeutiger, URL-freundlicher Code für den Studiengang (z. B. „inf“ für "
+"Informatik)."
+
+#: apps/catalog/models/program.py:19
+msgid "Name"
+msgstr "Name"
+
+#: apps/catalog/models/program.py:20
+msgid "The full name of the degree program."
+msgstr "Der vollständige Name des Studiengangs."
+
+#: apps/catalog/models/program.py:29
+msgid "Programs"
+msgstr "Studiengänge"
+
+#: apps/catalog/models/specialization.py:18
+msgid "The study program this specialization belongs to."
+msgstr "Der akademische Bereich, zu dem dieses Modul gehört."
+
+#: apps/catalog/models/specialization.py:25
+msgid "Global unique key for the specialization."
+msgstr "Gesamtzahl der erforderlichen ECTS-Punkte für diesen Bucket."
+
+#: apps/catalog/models/specialization.py:30
+msgid "The name of the specialization in German."
+msgstr "Der Name der Vertiefung auf Deutsch."
+
+#: apps/catalog/models/specialization.py:35
+msgid "The name of the specialization in English."
+msgstr "Der Name der Vertiefung auf Englisch."
+
+#: apps/catalog/models/specialization.py:53
+msgid "Specialization coordinator"
+msgstr "Vertiefungskoordinator"
+
+#: apps/catalog/models/specialization.py:54
+msgid "Name of the specialization coordinator."
+msgstr "Name des Vertiefungskoordinators."
+
+#: apps/catalog/models/specialization.py:59
+msgid "Career opportunities"
+msgstr "Karrieremöglichkeiten"
+
+#: apps/catalog/models/specialization.py:60
+msgid "Potential career paths related to this specialization."
+msgstr "Mögliche Karrierepfade im Zusammenhang mit dieser Vertiefung."
+
+#: apps/catalog/models/specialization.py:68
+msgid "Modules associated with this specialization."
+msgstr "Module, die dieser Vertiefung zugeordnet sind."
+
+#: apps/catalog/models/specialization.py:75
+#: apps/catalog/models/specialization.py:123
+#: apps/catalog/models/specialization.py:175
+msgid "Specialization"
+msgstr "Vertiefung"
+
+#: apps/catalog/models/specialization.py:76
+msgid "Specializations"
+msgstr "Vertiefungen"
+
+#: apps/catalog/models/specialization.py:92
+msgid "BOTH"
+msgstr "Beides"
+
+# Choices — SpecKind
+#: apps/catalog/models/specialization.py:100
+msgid "LECTURE"
+msgstr "Vorlesung"
+
+#: apps/catalog/models/specialization.py:101
+msgid "PROJECT"
+msgstr "Projekt"
+
+#: apps/catalog/models/specialization.py:117
+msgid "The module linked to the specialization."
+msgstr "Das Modul, das mit der Vertiefung verknüpft ist."
+
+#: apps/catalog/models/specialization.py:124
+msgid "The specialization this module belongs to."
+msgstr "Die Vertiefung, zu der dieses Modul gehört."
+
+#: apps/catalog/models/specialization.py:130
+msgid "Allowed in"
+msgstr "Anrechenbar in"
+
+#: apps/catalog/models/specialization.py:131
+msgid "Counts as specialization (VERT), elective (ERG), or both."
+msgstr "Anrechenbar als Vertiefung (VERT), Ergänzung (ERG) oder beides."
+
+#: apps/catalog/models/specialization.py:137
+msgid "Kind"
+msgstr "Art"
+
+#: apps/catalog/models/specialization.py:138
+msgid "The type of activity within the specialization."
+msgstr "Die Art der Aktivität innerhalb der Vertiefung."
+
+#: apps/catalog/models/specialization.py:144
+msgid "Additional notes about the module's role in the specialization."
+msgstr "Zusätzliche Hinweise zur Rolle des Moduls in der Vertiefung."
+
+# ----------------------------------------------------------------------------------------------------
+# Catalog App — SpecModule Model & Choices
+# ----------------------------------------------------------------------------------------------------
+# Model & fields
+#: apps/catalog/models/specialization.py:149
+msgid "Specialization Module"
+msgstr "Vertiefungsmodul"
+
+#: apps/catalog/models/specialization.py:150
+msgid "Specialization Modules"
+msgstr "Vertiefungsmodule"
+
+# ----------------------------------------------------------------------------------------------------
+# Catalog App — Bucket Model Translations
+# ----------------------------------------------------------------------------------------------------
+#: apps/catalog/models/specialization.py:169
+msgid "The PO version this option belongs to."
+msgstr "Die Prüfungsordnungsversion, zu der dieser Bucket gehört."
+
+#: apps/catalog/models/specialization.py:176
+msgid "A specialization allowed under this PO version."
+msgstr ""
+"Der übergeordnete Bucket muss zur selben Prüfungsordnungsversion gehören."
+
+#: apps/catalog/models/specialization.py:182
+msgid "Specialization must belong to the same program as the PO version."
+msgstr ""
+"Der übergeordnete Bucket muss zur selben Prüfungsordnungsversion gehören."
+
+# ----------------------------------------------------------------------------------------------------
+# Catalog App — SpecModule Model & Choices
+# ----------------------------------------------------------------------------------------------------
+# Model & fields
+#: apps/catalog/models/specialization.py:187
+msgid "PO Specialization Requirement"
+msgstr "Vertiefungsmodul"
+
+#: apps/catalog/models/specialization.py:188
+msgid "PO Specialization Requirements"
+msgstr "Vertiefungsmodule"
+
+#: apps/catalog/templates/bulk_semester_change.html:17
+msgid "You are about to change the semester for the following items:"
+msgstr "Sie sind im Begriff, das Semester für die folgenden Punkte zu ändern:"
+
+#: apps/catalog/templates/bulk_semester_change.html:32
+#: apps/catalog/templates/denylist_bulk_set_po_version.html:101
+msgid "Cancel"
+msgstr "Stornieren"
+
+# ----- Offered-in choices -----
+#: apps/catalog/templates/bulk_semester_change.html:35
+msgid "Update semester"
+msgstr "Wintersemester"
+
+#: apps/catalog/templates/denylist_bulk_set_po_version.html:18
+msgid "Bulk set PO Version for selected denylist entries"
+msgstr ""
+"Massenweise Festlegung der PO-Version für ausgewählte Sperrlisteneinträge"
+
+#: apps/catalog/templates/denylist_bulk_set_po_version.html:22
+msgid ""
+"Pick a PO Version to assign to all selected denylist entries. Leave empty to "
+"clear the PO Version."
+msgstr ""
+"Wählen Sie eine Bestellversion aus, die allen ausgewählten Einträgen der "
+"Sperrliste zugewiesen werden soll. Lassen Sie das Feld leer, um die "
+"Bestellversion zu löschen."
+
+#: apps/catalog/templates/denylist_bulk_set_po_version.html:107
+msgid "Apply"
+msgstr "Anwenden"
+
+#: apps/catalog/templates/denylist_bulk_set_po_version.html:115
+msgid "Preview"
+msgstr "Vorschau"
+
+# ----------------------------------------------------------------------------------------------------
+# PO Version Translations
+# ----------------------------------------------------------------------------------------------------
+#: apps/catalog/templates/denylist_bulk_set_po_version.html:123
+msgid "Current PO Version"
+msgstr "Prüfungsordnung Version"
+
+#: apps/catalog/templates/denylist_bulk_set_po_version.html:143
+msgid "No entries selected."
+msgstr "Keine Einträge ausgewählt."

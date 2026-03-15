@@ -1,0 +1,77 @@
+po_version_code: BSC-INF-PO-2018
+exam_rules:
+- key: exam.max_attempts
+  title: Maximum Attempts for all the exams
+  severity: error
+  kind: MAX_ATTEMPTS
+  is_active: true
+  sort_order: 0
+  message_template_de: <div>Die maximal erlaubte Anzahl fehlgeschlagener Versuche
+    in Prüfungen beträgt <strong>3</strong>.</div>
+  message_template_en: <div>The maximum allowed failed attempts for exams is <strong>3</strong>.</div>
+  params_jsonb:
+    count_oral: true
+    max_attempts: 3
+    count_written: true
+    missed_deadline_counts_as_fail: true
+  bucket_key: null
+  specialization_key: null
+  replacement_from_bucket_key: null
+  replacement_to_bucket_key: null
+- key: exam.retake_deadline.within_2_periods
+  title: ''
+  severity: error
+  kind: RETAKE_DEADLINE
+  is_active: true
+  sort_order: 0
+  message_template_de: <div>Wiederholungsprüfungen müssen innerhalb von <strong>2</strong>
+    Zeiträumen (erste Wiederholung) bzw. <strong>4</strong> Zeiträumen (zweite Wiederholung)
+    abgelegt werden; versäumte Fristen gelten als nicht bestanden.</div>
+  message_template_en: <div>Retakes must be taken within <strong>2</strong> periods
+    for the first retake and within <strong>4</strong> periods for the second retake;
+    missed deadlines count as failure.</div>
+  params_jsonb:
+    within_periods_first_retake: 2
+    within_periods_second_retake: 4
+    missed_deadline_counts_as_fail: true
+  bucket_key: null
+  specialization_key: null
+  replacement_from_bucket_key: null
+  replacement_to_bucket_key: null
+- key: exam.repl.spec
+  title: Specialization Replacement
+  severity: error
+  kind: REPLACEMENT
+  is_active: true
+  sort_order: 0
+  message_template_de: <div><strong>Spezialisierungsersetzungen</strong> sind irreversibel
+    und erfordern eine Genehmigung; Übertragungen des Prüfungsstatus werden angewendet.</div>
+  message_template_en: <div><strong>Specialization replacements</strong> are irreversible
+    and require approval; exam state transfer is applied.</div>
+  params_jsonb:
+    irreversible: true
+    same_bucket_only: true
+    requires_approval: true
+    transfer_exam_state: true
+  bucket_key: null
+  specialization_key: null
+  replacement_from_bucket_key: bsc-inf-vertiefung
+  replacement_to_bucket_key: bsc-inf-vertiefung
+- key: exam.thesis.max_attempt
+  title: Maximum Attempt for Thesis is
+  severity: error
+  kind: MAX_ATTEMPTS
+  is_active: true
+  sort_order: 0
+  message_template_de: <div>Die maximale Anzahl an Versuchen für die Abschlussarbeit
+    beträgt <strong>2</strong>.</div>
+  message_template_en: <div>The maximum number of attempts for the thesis is <strong>2</strong>.</div>
+  params_jsonb:
+    count_oral: true
+    max_attempts: 2
+    count_written: true
+    missed_deadline_counts_as_fail: true
+  bucket_key: bsc-inf-thesis
+  specialization_key: null
+  replacement_from_bucket_key: null
+  replacement_to_bucket_key: null

@@ -1,0 +1,17 @@
+Tree structure for: apps/frontend/src/app/[lang]
+========================================
+├── layout.tsx
+├── login
+│   └── page.tsx
+├── page.tsx
+└── planner
+    ├── onboarding
+    │   ├── Wizard.tsx
+    │   ├── WizardShell.tsx
+    │   └── steps
+    │       ├── ProgramStep.tsx
+    │       ├── SpecModulesStep.tsx
+    │       ├── SpecializationStep.tsx
+    │       ├── SupplementaryStep.tsx
+    │       └── TermsStep.tsx
+    └── page.tsx

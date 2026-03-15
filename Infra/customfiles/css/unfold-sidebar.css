@@ -1,0 +1,19 @@
+.cp-collapsible {
+  display: none;
+  margin-left: 12px;
+  padding-left: 10px;
+  border-left: 1px solid rgba(255, 255, 255, 0.08);
+}
+.cp-collapsible.open { display: block; }
+
+.cp-catalog-toggle { cursor: pointer; user-select: none; }
+.cp-catalog-toggle > a { pointer-events: none; } /* prevent nav on parent */
+.cp-catalog-toggle::after {
+  content: "▸";
+  font-size: 0.9em;
+  margin-left: 6px;
+  opacity: 0.7;
+}
+.cp-catalog-toggle.open::after { content: "▾"; }
+
+.cp-collapsible a { display: block; padding-left: 4px; }

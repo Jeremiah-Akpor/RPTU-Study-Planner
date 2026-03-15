@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8" />
+  <title>Prüfungsplan</title>
+  <style>
+    body {{ font-family: Arial, sans-serif; color: #111; margin: 32px; }}
+    .header {{ display: flex; justify-content: space-between; align-items: center; }}
+    .logo {{ height: 70px; }}
+    .meta {{ text-align: right; font-size: 12px; }}
+    .grid {{ width: 100%; border-collapse: collapse; margin-top: 16px; }}
+    .grid th, .grid td {{ border: 1px solid #bdbdbd; padding: 6px 8px; font-size: 12px; }}
+    .grid th {{ background: #efefef; text-align: left; }}
+    .section-title {{ margin-top: 18px; font-weight: bold; }}
+    .rules {{ font-size: 12px; line-height: 1.4; }}
+    .page-break {{ page-break-before: always; }}
+  </style>
+</head>
+<body>
+  <div class="header">
+    <div>{logo_tag}</div>
+    <div class="meta">{now_label}</div>
+  </div>
+
+  <p><strong>Name, Vorname:</strong> {full_name}</p>
+  <p><strong>Matrikelnummer:</strong> {matric}</p>
+  <p><strong>E-Mail-Adresse:</strong> {email}</p>
+
+  <h2>Prüfungsplan für den Bachelorstudiengang Informatik</h2>
+  <p class="rules">
+    Aufgrund von § 5 der Bachelorprüfungsordnung muss ein genehmigter Prüfungsplan vor der Anmeldung von Prüfungen des Ergänzungsbereichs im Prüfungsamt vorgelegt werden.
+    Für Prüfungen in der Vertiefung und der Ergänzung gelten folgende Restriktionen und Durchführungsbestimmungen:
+  </p>
+  <ul class="rules">
+    <li>Module, die einmal dem Bereich Vertiefung bzw. Ergänzung zugeordnet wurden, können nur durch das Prüfungsamt verschoben werden (nicht eigenständig über QIS).</li>
+    <li>Es dürfen nur jeweils einmal Module aus der Vertiefung in die Ergänzung und umgekehrt aus der Ergänzung in die Vertiefung verschoben werden.</li>
+    <li>Maximal 16 LP dürfen auf Module entfallen, die ausschließlich Studienleistungen umfassen.</li>
+    <li>Alle Prüfungen in der Ergänzung müssen per E-mail bei dem Prüfungsamt angemeldet werden.</li>
+    <li>Der Vertiefung dürfen nur Module eines Lehrgebiets zugeordnet werden.</li>
+    <li>Es können Module aus den Informatik-Vertiefungen sowie aus Studiengängen anderer Fachbereiche gewählt werden.</li>
+  </ul>
+
+  <div class="section-title">Vertiefung</div>
+  <table class="grid">
+    <thead>
+      <tr><th>Modul-Nr.</th><th>Titel</th><th>ECTS</th><th>Semester</th><th>Unterschrift Studienberatung</th></tr>
+    </thead>
+    <tbody>
+      {spec_rows}
+    </tbody>
+  </table>
+
+  <div class="page-break"></div>
+
+  <div class="section-title">Ergänzung</div>
+  <table class="grid">
+    <thead>
+      <tr><th>Modul-Nr.</th><th>Titel</th><th>ECTS</th><th>Semester</th><th>Unterschrift Studienberatung</th></tr>
+    </thead>
+    <tbody>
+      {supp_rows}
+    </tbody>
+  </table>
+</body>
+</html>

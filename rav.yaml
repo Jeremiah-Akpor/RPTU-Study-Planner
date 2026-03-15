@@ -1,0 +1,132 @@
+name: career-planner
+
+scripts:
+  bootstrap:
+    - cp -n .env.example .env
+    - cp -n secrets_example secrets
+    - pipenv install --dev
+    - npm install --prefix apps/frontend
+
+  pipenv-shell: pipenv shell
+
+  # -------------------------
+  # Backend (short commands)
+  # -------------------------
+  b-create-app: pipenv run python apps/backend/manage.py startapp
+  b-m: pipenv run python apps/backend/manage.py migrate
+  b-check: pipenv run python apps/backend/manage.py check
+  b-makem: pipenv run python apps/backend/manage.py makemigrations
+  b-flush: pipenv run python apps/backend/manage.py flush
+  b-run: |
+      set -e
+      chmod +x apps/backend/terminal_luncher.sh
+      chmod +x apps/backend/entrypoint.sh
+      ./apps/backend/terminal_luncher.sh
+  b-shell: pipenv run python apps/backend/manage.py shell_plus
+  b-tests: pipenv run python apps/backend/manage.py test
+  b-test-rules: pipenv run python apps/backend/manage.py test apps.rules
+  b-collectstatic: pipenv run python apps/backend/manage.py collectstatic --noinput
+  b-con-build: docker-compose -f 'Infra/docker-compose.yaml' up -d --build 'backend'
+
+ # =========================
+  # Catalog 
+  # =========================
+  catalog-export:
+    - pipenv run python apps/backend/manage.py export_catalog
+
+  catalog-export-path:
+    - pipenv run python apps/backend/manage.py export_catalog ./apps/backend/data/dump
+
+  catalog-seed:
+    - pipenv run python apps/backend/manage.py seed_catalog
+
+  catalog-seed-path:
+    - pipenv run python apps/backend/manage.py seed_catalog ./apps/backend/data/dump
+
+  catalog-seed-jobs:
+    - pipenv run python apps/backend/manage.py seed_catalog ./apps/backend/data/dump --jobs 4
+  
+
+
+  # =========================
+  # Ruleset 
+  # =========================
+  rules-export:
+    - pipenv run python apps/backend/manage.py export_ruleset
+
+  rules-export-path:
+    - pipenv run python apps/backend/manage.py export_ruleset ./apps/backend/data/dump
+
+  rules-seed:
+    - pipenv run python apps/backend/manage.py seed_ruleset
+
+  rules-seed-path:
+    - pipenv run python apps/backend/manage.py seed_ruleset ./apps/backend/data/dump
+
+  rules-seed-jobs:
+    - pipenv run python apps/backend/manage.py seed_ruleset ./apps/backend/data/dump --jobs 4
+
+  # =========================
+  # Students (encrypted dump)
+  # =========================
+  student-export:
+    - pipenv run python apps/backend/manage.py export_student ./apps/backend/data/dump
+
+  student-seed:
+    - pipenv run python apps/backend/manage.py seed_student ./apps/backend/data/dump
+
+  student-seed-jobs:
+    - pipenv run python apps/backend/manage.py seed_student ./apps/backend/data/dump --jobs 4
+  
+  
+  
+  # =========================
+  # Full system export / seed
+  # =========================
+  export-all:
+    - pipenv run python apps/backend/manage.py export_data
+
+  export-all-with-students:
+    - pipenv run python apps/backend/manage.py export_data --include-students
+
+  seed-all:
+    - pipenv run python apps/backend/manage.py seed_data
+
+  seed-all-with-students:
+    - pipenv run python apps/backend/manage.py seed_data --include-students
+
+  seed-all-with-students-jobs:
+    - pipenv run python apps/backend/manage.py seed_data --include-students --jobs 4
+
+
+  # -------------------------
+  # Frontend
+  # -------------------------
+  frontend-install: npm install --prefix apps/frontend
+  f-dev: npm run dev --prefix apps/frontend
+  f-build: npm run build --prefix apps/frontend
+  f-run: npm run start --prefix apps/frontend
+  f-con-build: docker-compose -f 'Infra/docker-compose.yaml' up -d --build 'frontend' 
+
+  # -------------------------
+  # Docker
+  # -------------------------
+  docker-up: docker compose up --build
+  docker-up-dev: DJANGO_RUN_MODE=dev docker compose up
+  docker-up-prod: DJANGO_RUN_MODE=prod docker compose up
+  docker-down: docker compose down
+  docker-logs: docker compose logs -f
+
+
+#  -------------------------
+# git push
+#  -------------------------
+  git-push: |
+      git config --global alias.pushall '!git push gitlab HEAD && git push github HEAD'
+      git pushall
+
+#  -------------------------
+# Generate folder tree
+#  -------------------------
+  gen-tree: |
+      python tree.py

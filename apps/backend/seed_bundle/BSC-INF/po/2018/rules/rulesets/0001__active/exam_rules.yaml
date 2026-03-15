@@ -1,0 +1,49 @@
+po_version_code: BSC-INF-PO-2018
+exam_rules:
+- key: exam.max_attempts
+  title: Maximum Attempts for all the exams
+  severity: error
+  kind: MAX_ATTEMPTS
+  is_active: true
+  sort_order: 0
+  message_template: <div>The maximum failed attempts allowed in the exams it 3</div>
+  params_jsonb:
+    count_oral: true
+    max_attempts: 3
+    count_written: true
+    missed_deadline_counts_as_fail: true
+  bucket_key: null
+  specialization_key: null
+  replacement_from_bucket_key: null
+  replacement_to_bucket_key: null
+- key: exam.retake_deadline.within_2_periods
+  title: ''
+  severity: error
+  kind: RETAKE_DEADLINE
+  is_active: true
+  sort_order: 0
+  message_template: ''
+  params_jsonb:
+    within_periods_first_retake: 2
+    within_periods_second_retake: 4
+    missed_deadline_counts_as_fail: true
+  bucket_key: null
+  specialization_key: null
+  replacement_from_bucket_key: null
+  replacement_to_bucket_key: null
+- key: exam.repl.spec
+  title: Specialization Replacement
+  severity: error
+  kind: REPLACEMENT
+  is_active: true
+  sort_order: 0
+  message_template: ''
+  params_jsonb:
+    irreversible: true
+    same_bucket_only: true
+    requires_approval: true
+    transfer_exam_state: true
+  bucket_key: null
+  specialization_key: null
+  replacement_from_bucket_key: bsc-inf-vertiefung
+  replacement_to_bucket_key: bsc-inf-vertiefung

@@ -1,0 +1,42 @@
+{% load i18n unfold %}
+
+{% if formset %}
+  {{ formset.management_form }}
+
+  {% component "unfold/components/card.html" with title=_("Step 4: Exams") class="mb-6" %}
+    <div class="flex items-center justify-between mb-3">
+      <div class="text-sm text-base-500">
+        {% blocktrans with n=formset.total_form_count %}
+          {{ n }} exam rule{{ n|pluralize }}
+        {% endblocktrans %}
+      </div>
+    </div>
+
+    <div id="examrules-inline" class="space-y-5">
+      {% for form in formset.forms %}
+        {% include "includes/examrule_form.html" with form=form index=forloop.counter formset_prefix=formset.prefix %}
+      {% empty %}
+        <div id="examrules-empty-state" class="rounded-default border border-dashed p-6 text-sm text-base-500">
+          {% trans "No exam rules yet — add your first one." %}
+        </div>
+      {% endfor %}
+    </div>
+
+    <div class="mt-4">
+      <button
+        type="button"
+        class="button"
+        hx-get="{% url 'admin:poruleset_examrule_empty_row' %}?prefix={{ formset.prefix }}&po_id={{ po_version.id }}"
+        hx-include="[name='{{ formset.prefix }}-TOTAL_FORMS']"
+        hx-target="#examrules-inline"
+        hx-swap="beforeend">
+        + {% trans "Add exam rule" %}
+      </button>
+    </div>
+  {% endcomponent %}
+
+{% else %}
+  <div class="rounded-default border border-dashed p-6 text-sm text-base-500">
+    {% trans "No exam rules for this PO version." %}
+  </div>
+{% endif %}

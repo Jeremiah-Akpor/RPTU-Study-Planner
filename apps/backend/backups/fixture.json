@@ -1,0 +1,3142 @@
+[
+{
+  "model": "auth.user",
+  "fields": {
+    "password": "pbkdf2_sha256$1000000$hJvS9ojFfwWdw20uevUK0T$/SX1AkS3rnS92HlqqKtXwA9Gn4mN72DenwwB1b/BpIs=",
+    "last_login": "2025-09-17T14:43:47.200Z",
+    "is_superuser": true,
+    "username": "planner_admin",
+    "first_name": "",
+    "last_name": "",
+    "email": "admin@example.com",
+    "is_staff": true,
+    "is_active": true,
+    "date_joined": "2025-09-16T16:01:52.427Z",
+    "groups": [],
+    "user_permissions": []
+  }
+},
+{
+  "model": "catalog.program",
+  "pk": 1,
+  "fields": {
+    "created_at": "2025-09-16T16:11:12.443Z",
+    "updated_at": "2025-09-16T16:13:29.930Z",
+    "code": "BSC-INF",
+    "name": "Bachelor Informatik"
+  }
+},
+{
+  "model": "catalog.poversion",
+  "pk": 1,
+  "fields": {
+    "created_at": "2025-09-16T16:32:46.107Z",
+    "updated_at": "2025-09-17T10:45:33.084Z",
+    "program": 1,
+    "code": "BSC-INF-PO-2018",
+    "year": 2018,
+    "effective_from": "2018-01-01",
+    "effective_to": null,
+    "status": "active",
+    "notes": ""
+  }
+},
+{
+  "model": "catalog.bucket",
+  "pk": 1,
+  "fields": {
+    "created_at": "2025-09-17T10:48:13.389Z",
+    "updated_at": "2025-09-17T10:48:13.389Z",
+    "po_version": 1,
+    "key": "bsc-inf-core",
+    "name_de": "Pflichtbereich",
+    "name_en": "Core requirements",
+    "description_de": "Pflichtmodule des Bachelorstudiums.",
+    "description_en": "Mandatory core modules of the bachelor program.",
+    "required_credit_points": 120,
+    "parent_bucket": null
+  }
+},
+{
+  "model": "catalog.bucket",
+  "pk": 2,
+  "fields": {
+    "created_at": "2025-09-17T10:48:13.395Z",
+    "updated_at": "2025-09-17T10:48:13.395Z",
+    "po_version": 1,
+    "key": "bsc-inf-core-software-development",
+    "name_de": "Kernbereich Software Development",
+    "name_en": "Core Software Development",
+    "description_de": "Kernmodule in Softwaretechnik und Programmierung.",
+    "description_en": "Core courses in software engineering and programming.",
+    "required_credit_points": 44,
+    "parent_bucket": 1
+  }
+},
+{
+  "model": "catalog.bucket",
+  "pk": 3,
+  "fields": {
+    "created_at": "2025-09-17T10:48:13.397Z",
+    "updated_at": "2025-09-17T10:48:13.397Z",
+    "po_version": 1,
+    "key": "bsc-inf-core-computer-systems",
+    "name_de": "Kernbereich Computer Systeme",
+    "name_en": "Core Computer Systems",
+    "description_de": "Kernmodule zu Computersystemen und Architekturen.",
+    "description_en": "Core courses in computer systems and architecture.",
+    "required_credit_points": 36,
+    "parent_bucket": 1
+  }
+},
+{
+  "model": "catalog.bucket",
+  "pk": 4,
+  "fields": {
+    "created_at": "2025-09-17T10:48:13.400Z",
+    "updated_at": "2025-09-17T10:48:13.400Z",
+    "po_version": 1,
+    "key": "bsc-inf-core-theory",
+    "name_de": "Kernbereich Theoretische Grundlagen",
+    "name_en": "Core Theoretical Foundations",
+    "description_de": "Kernmodule in theoretischen Grundlagen und Algorithmen.",
+    "description_en": "Core courses in theoretical foundations and algorithms.",
+    "required_credit_points": 33,
+    "parent_bucket": 1
+  }
+},
+{
+  "model": "catalog.bucket",
+  "pk": 5,
+  "fields": {
+    "created_at": "2025-09-17T10:48:13.402Z",
+    "updated_at": "2025-09-17T10:48:13.402Z",
+    "po_version": 1,
+    "key": "bsc-inf-core-ueberfachlich",
+    "name_de": "Überfachliche Qualifikation",
+    "name_en": "Interdisciplinary Skills",
+    "description_de": "Überfachliche Qualifikation wie Sprachkurse und Schlüsselkompetenzen.",
+    "description_en": "Soft skills and interdisciplinary qualification (e.g. languages, key skills).",
+    "required_credit_points": 7,
+    "parent_bucket": 1
+  }
+},
+{
+  "model": "catalog.bucket",
+  "pk": 6,
+  "fields": {
+    "created_at": "2025-09-17T10:48:13.405Z",
+    "updated_at": "2025-09-17T10:48:13.405Z",
+    "po_version": 1,
+    "key": "bsc-inf-vertiefung",
+    "name_de": "Vertiefung",
+    "name_en": "Specialization",
+    "description_de": "Vertiefungsbereich; Regeln erzwingen ≥8 LP Vorlesung + 8 LP Projekt.",
+    "description_en": "Specialization area; rules engine enforces ≥8 LP lecture + 8 LP project.",
+    "required_credit_points": null,
+    "parent_bucket": null
+  }
+},
+{
+  "model": "catalog.bucket",
+  "pk": 7,
+  "fields": {
+    "created_at": "2025-09-17T10:48:13.408Z",
+    "updated_at": "2025-09-17T10:48:13.408Z",
+    "po_version": 1,
+    "key": "bsc-inf-ergaenzung",
+    "name_de": "Ergänzung",
+    "name_en": "Supplementary",
+    "description_de": "Ergänzungsbereich; max. 32 LP, davon max. 16 LP nur Studienleistung, max. 4 LP Schlüsselkompetenzen/Sprachen.",
+    "description_en": "Supplementary modules; cap 32 LP, ≤16 LP study-only, max. 4 LP softskills/languages.",
+    "required_credit_points": 32,
+    "parent_bucket": null
+  }
+},
+{
+  "model": "catalog.bucket",
+  "pk": 8,
+  "fields": {
+    "created_at": "2025-09-17T10:48:13.410Z",
+    "updated_at": "2025-09-17T10:48:13.410Z",
+    "po_version": 1,
+    "key": "bsc-inf-thesis",
+    "name_de": "Bachelorarbeit",
+    "name_en": "Bachelor’s Thesis",
+    "description_de": "Bachelorarbeit mit 12 LP; Abschlussprojekt mit schriftlicher Arbeit und Kolloquium.",
+    "description_en": "Bachelor thesis with 12 LP; final project with written report and colloquium.",
+    "required_credit_points": 12,
+    "parent_bucket": null
+  }
+},
+{
+  "model": "catalog.specialization",
+  "pk": 1,
+  "fields": {
+    "created_at": "2025-09-16T18:17:52.788Z",
+    "updated_at": "2025-09-16T18:35:12.143Z",
+    "po_version": 1,
+    "key": "inf-algorithms-and-deduction",
+    "name_de": "Algorithmik und Deduktion",
+    "name_en": "Algorithms and Deduction",
+    "description_de": "In der Algorithmik steht der Erwerb von Kenntnissen und Fähigkeiten für den Umgang mit und die Entwicklung und Analyse von Algorithmen und Systemen im Vordergrund. Hierbei werden Komplexitätsfragen für wichtige Problemstellungen aus diesen Bereichen untersucht und für schwer lösbare Probleme alternative Lösungsansätze entwickelt und untersucht. In der Deduktion steht der Erwerb von Kenntnissen und Fähigkeiten für die Anwendung formaler Spezifikationsmethoden, insbesondere für die Verifikation von Eigenschaften von Systemen im Vordergrund. Hierbei werden unterschiedliche Spezifikationsformalismen vorgestellt und Logiken und deren Kalküle untersucht, die zur Beschreibung von Eigenschaften von Systemen geeignet sind, die mit diesen Formalismen beschrieben werden.",
+    "description_en": "In algorithmics, the acquisition of knowledge and skills for dealing with and the development and analysis of algorithms and systems in the foreground. Complexity issues for important problems in these areas are examined and developed and investigated alternative solutions for problems that are difficult to solve. In deduction, the acquisition of knowledge and skills for the application of formal specification methods, in particular for the verification of properties of systems in the Foreground. Different specification formalisms are presented and logics and their calculus, which are suitable for describing the properties of systems, described by these formalisms.",
+    "specialization_coordinator": "Prof. Anthony Lin (AG Automatic Reasoning)",
+    "career_opportunites": "Algorithm Designer\r\n\r\nFormal Methods Engineer (software/hardware verification)\r\n\r\nOptimization Specialist\r\n\r\nTheoretical Computer Science Researcher"
+  }
+},
+{
+  "model": "catalog.specialization",
+  "pk": 2,
+  "fields": {
+    "created_at": "2025-09-16T18:25:20.066Z",
+    "updated_at": "2025-09-16T18:35:28.762Z",
+    "po_version": 1,
+    "key": "inf-information-system",
+    "name_de": "Informationssysteme",
+    "name_en": "Information Systems",
+    "description_de": "Informationssysteme sind stark datenbankbasierte Anwendungen, oft mit sehr vielen Benutzern (Tausende und mehr). Es sind transaktionsverarbeitende Systeme, d. h., sie erbringen ihre Leistung in vielen, kleinen Schritten für die gleichzeitig zugreifenden Benutzer. Dabei müssen sie die Integrität der Daten gewährleisten sowie hohen Durchsatz und kurze Antwortzeiten schaffen. Das Modul \"Datenbanksysteme\" vermittelt, aufbauend auf das Pflichtmodul \"Informationssysteme\", Grundlagen- und Methodenwissen zur Anwendung von DB-Systemen. Die Studierenden erwerben Fähigkeiten und Fertigkeiten für DB-Administratoren und DB-Anwendungsentwickler bei Entwurf, Aufbau und Wartung von Datenbanken sowie Programmierung und Übersetzung von DB-Programmen, insbesondere auf der Basis des Relationenmodells und SQL, objektorientierten und objekt-relationalen Datenmodellen mit Bezug auf die Standards ODMG und SQL:1999. Basierend auf den durch Pflicht- und Kernmodul im LG Informationssysteme gelegten Grundlagen vermitteln die Veranstaltungen des Schwerpunktmoduls umfassendes Wissen sowohl im Bereich der Funktionalität und Realisierung von Datenbanksystemen, als auch im Gebiet der Entwicklung von Anwendungssystemen bzw. Systemklassen, in denen Datenbanken zum Einsatz kommen.",
+    "description_en": "Information systems are highly database-based applications, often with a large number of users (thousands and counting). They are transaction-processing systems, i.e., they provide their services in many, small steps for the simultaneously accessing User. In doing so, they must ensure the integrity of the data as well as create high throughput and short response times. Building on the compulsory module \"Information Systems\", the module \"Database Systems\" imparts basic and methodological knowledge for the application of DB systems. Students acquire skills and abilities for DB administrators and DB application developers in the design, construction and maintenance of databases as well as programming and translation of DB programs, in particular on the basis of the relation models and SQL, object-oriented and object-relational data models with Reference to the ODMG and SQL:1999 standards. laid down in the LG Information Systems, the events of the Comprehensive knowledge in the field of functionality and implementation database systems, as well as in the field of the development of application systems or System classes in which databases are used.",
+    "specialization_coordinator": "Prof. Stefan Deßloch (AG Heterogene Informationssysteme)",
+    "career_opportunites": "Database Administrator / Engineer\r\n\r\nEnterprise Systems Developer\r\n\r\nBusiness Intelligence Specialist\r\n\r\nData Integration / ETL Engineer"
+  }
+},
+{
+  "model": "catalog.specialization",
+  "pk": 3,
+  "fields": {
+    "created_at": "2025-09-16T18:34:07.469Z",
+    "updated_at": "2025-09-16T18:35:47.162Z",
+    "po_version": 1,
+    "key": "inf-embedded-system-and-robotics",
+    "name_de": "Eingebettete Systeme und Robotik",
+    "name_en": "Embedded Systems and Robotics",
+    "description_de": "Unter eingebetteten Systemen versteht man informationsverarbeitende Hardware- und Softwaresysteme, die integraler Bestandteil komplexer technischer Systeme sind und dort alle zentralen Steuerungsfunktionen übernehmen und/oder kontinuierliche Datenströme in Echtzeit verarbeiten. Sie werden in fast allen industriellen Produkten eingesetzt und bestimmen zunehmend deren Eigenschaften. Reaktive Systeme müssen auf Ereignisse aus der Umgebung spontan und zeitgerecht reagieren. Demgegenüber müssen digitale Signalverarbeitungssysteme kontinuierliche Datenströme, z. B. Audio- und Videodaten, in Echtzeit filtern und bearbeiten.\r\n\r\nDie Studierenden erhalten grundlegende Kenntnisse im Bereich der eingebetteten Systeme am Beispiel der Robotik. Hierzu gehören ein Überblick über eingebettete Systeme, eine Einführung in Basistechnologien für die Realisierung eingebetteter Systeme, formale Beschreibung von Robotersysteme und Echtzeitprogrammierung.",
+    "description_en": "Embedded systems are information-processing hardware and software systems, which are an integral part of complex technical systems and have all the central Take over control functions and/or process continuous data streams in real time. They are used in almost all industrial products and increasingly determine their Properties. Reactive systems must react to events from the environment spontaneously and in a timely manner. react. In contrast, digital signal processing systems must provide continuous data streams, e.g. audio and video data, filter and edit in real time.\r\n\r\nStudents gain basic knowledge in the field of embedded systems using the example of robotics. This includes an overview of embedded systems, an introduction to basic technologies for the realization of of embedded systems, formal description of robotic systems and real-time programming.",
+    "specialization_coordinator": "Prof. Klaus Schneider (AG Eingebettete Systeme)",
+    "career_opportunites": "Embedded Systems Developer (IoT, automotive, aerospace)\r\n\r\nRobotics Engineer\r\n\r\nReal-time Systems Programmer\r\n\r\nProcessor/Hardware Architect"
+  }
+},
+{
+  "model": "catalog.specialization",
+  "pk": 4,
+  "fields": {
+    "created_at": "2025-09-16T18:38:11.585Z",
+    "updated_at": "2025-09-16T18:38:11.585Z",
+    "po_version": 1,
+    "key": "inf-intelligent-system",
+    "name_de": "Intelligente Systeme",
+    "name_en": "Intelligent Systems",
+    "description_de": "Der Wahlbereich Intelligente Systeme (IS) adressiert das Gebiet der Künstlichen Intelligenz, das sich mit der Automatisierung von 'intelligentem' Verhalten befasst: Computer, die Bilder, Sprache und Texte verstehen; Software, die eigene Schlüsse zieht, die begründet, plant und autonome Entscheidungen trifft; Systeme, die Sensordaten und Nutzerverhalten interpretieren und kommunizieren und kooperativ mit den Nutzern zusammenwirken. IS beschäftigt sich mit Basistechnologien für viele der am schnellsten wachsenden Anwendungsbereiche, wie Internet-Suche, Smart Data-Mining und Analytics, Computer Vision, Social Computing, E-Commerce, Smart Cities, Smart Farming, digitale Bibliotheken, Wearable Computing und intelligente Benutzerschnittstellen.\r\n\r\nDie Vorlesungen behandeln symbolische und nicht-symbolische Grundlagenmodelle und -verfahren, die in den Vertiefungen in aktuellen Themen erweitert werden.",
+    "description_en": "The elective area Intelligent Systems (IS) addresses the field of artificial intelligence, which deals with the automation of 'intelligent' behaviour: Computers that understand images, speech and text; Software that draws its own conclusions, justifies, plans and makes autonomous decisions; Systems that interpret and communicate sensor data and user behavior and work cooperatively with users. IS deals with enabling technologies for many of the fastest-growing applications, such as Internet search, smart data mining and analytics, computer vision, Social Computing, E-Commerce, Smart Cities, Smart Farming, Digital Libraries, Wearable computing and intelligent user interfaces.\r\n\r\nThe lectures deal with symbolic and non-symbolic basic models and procedures, which are expanded in the in-depth sections on current topics.",
+    "specialization_coordinator": "Prof. Marius Kloft (AG Maschinelles Lernen)",
+    "career_opportunites": "Machine Learning Engineer\r\n\r\nAI Researcher (deep learning, reinforcement learning)\r\n\r\nComputer Vision / NLP Specialist\r\n\r\nData Scientist"
+  }
+},
+{
+  "model": "catalog.specialization",
+  "pk": 5,
+  "fields": {
+    "created_at": "2025-09-16T18:40:32.658Z",
+    "updated_at": "2025-09-16T18:40:32.658Z",
+    "po_version": 1,
+    "key": "inf-distributed-and-network-system",
+    "name_de": "Verteilte und vernetzte Systeme",
+    "name_en": "Distributed and Networked Systems",
+    "description_de": "Lernziel ist die Vermittlung sowohl der theoretischen Grundlagen als auch der technologischen Ausprägungen von verteilten und vernetzten Systemen in ihren unterschiedlichsten Facetten: drahtgebundene vs. drahtlose Systeme, fixe vs. mobile Systeme, geplante vs. selbst-organisierende Systeme, etc. Vermittelt werden soll dabei eine ganzheitliche Systemsicht von der Entwicklung über den Betrieb bis hin zur Bewertung und der damit verbundenen evolutionären Weiterentwicklung verteilter und vernetzter Systeme. Die Entwicklung verteilter und vernetzter Systeme findet dabei auf unterschiedlichen Abstraktionsebenen und mit unterschiedlichen methodischen Ansätzen und Schwerpunkten statt. Der Betrieb von verteilten und vernetzten Systemen muss insbesondere hinsichtlich der Performanz und Sicherheit überwacht und reguliert werden. Ähnlich muss die Bewertung verteilter und vernetzter Systeme mit geeigneten mathematischen und insbesondere statistischen Methoden stattfinden.\r\n\r\nDer Wahlbereich vermittelt Kompetenzen sowohl hinsichtlich funktionaler als auch nichtfunktionaler Eigenschaften von verteilten und vernetzten Systemen. Insbesondere werden die ingenieurmäßige Entwicklung von verteilten und vernetzten Systemen erlernt und Kenntnisse über moderne Kommunikationsplattformen vermittelt. Hinsichtlich nichtfunktionaler Eigenschaften von verteilten und vernetzten Systemen wird insbesondere auf Performanz und Sicherheit eingegangen.",
+    "description_en": "The aim of the learning is to convey both the theoretical foundations and the technological characteristics of distributed and networked systems in their most diverse facets: wired vs. wireless systems, fixed vs. mobile systems, planned vs. self-organizing systems, etc. The aim is to convey a holistic system view from development and operation to evaluation and the associated evolutionary development of distributed and networked systems. Systems. The development of distributed and networked systems takes place at different levels of abstraction and with different methodological approaches and focal points. The operation of distributed and networked systems must be monitored and regulated, especially with regard to performance and security. Similarly, the evaluation of distributed and networked systems must be carried out using appropriate mathematical and, in particular, statistical methods.\r\n\r\nThe elective area teaches skills with regard to both functional and non-functional properties of distributed and networked systems. In particular, the engineering development of distributed and networked systems is learned and knowledge of modern communication platforms is imparted. With regard to non-functional properties of distributed and networked systems, performance and security are dealt with in particular.",
+    "specialization_coordinator": "Prof. Jens Schmitt (AG Verteilte Systeme)",
+    "career_opportunites": "Cloud & Distributed Systems Engineer\r\n\r\nNetwork Security Specialist\r\n\r\nDecentralized Systems / Blockchain Developer\r\n\r\nTelecommunications Engineer"
+  }
+},
+{
+  "model": "catalog.specialization",
+  "pk": 6,
+  "fields": {
+    "created_at": "2025-09-16T18:41:20.552Z",
+    "updated_at": "2025-09-16T18:42:04.428Z",
+    "po_version": 1,
+    "key": "inf-software-engineering",
+    "name_de": "Software Engineering",
+    "name_en": "Software Engineering",
+    "description_de": "Software Engineering befasst sich mit dem systematischen Entwerfen, Herstellen und Implementieren von Software sowie mit Methoden und Verfahren zur Lösung der damit verbundenen Problemstellungen.\r\n\r\nSoftware wird heute bereits vielfach in Anwendungsbereichen genutzt, die hohe Anforderungen an bestimmte Eigenschaften der Software stellen. Software ist in vielen Fällen Bestandteil eines Systems. Oft sind Softwarelösungen verteilt aufgebaut. Darüber hinaus nimmt der Umfang von Softwareprodukten ständig zu. Moderne Entwicklungsmethoden - z.B. die Objektorientierung - ergänzen etablierte Methoden und verdrängen diese zum Teil.\r\n\r\nDabei steigen die Komplexität und der Umfang der Software-Systeme weit über das Maß hinaus, das von einem Einzelnen beherrscht werden kann. Der Übergang vom „Programmieren im Kleinen“ zum „Programmieren im Großen“ erfordert eine weitgehende Änderung der Arbeitsmethodik.\r\n\r\nIm Wahlbereich Software Engineering werden Grundlagen zu Techniken und Methoden vermittelt, die diesen Übergang vom Programmieren im Kleinen zum Programmieren im Großen ermöglichen. Dies beinhaltet Prozesse, Methoden, Techniken, Sprachen und Werkzeuge zur Entwicklung von Softwaresystemen. Insbesondere werden Entwicklungsprozesse, die die arbeitsteilige Entwicklung regeln, Methoden und Techniken, die in den Entwicklungsphasen eingesetzt werden, und begleitende Qualitätsmanagementtechniken vermittelt.\r\n\r\nDie Studierenden lernen die aktuellen Ansätze für die Entwicklung großer Softwaresysteme kennen und sind in der Lage, moderne Methoden und Techniken in diesem Bereich einzusetzen. Im Mittelpunkt der Lerninhalte stehen Softwareprodukte und Kompetenzen, die zur Mitarbeit in Projektteams erforderlich sind.",
+    "description_en": "Software Engineering deals with the systematic design, manufacture and implementation of software as well as methods and procedures to solve the associated Problems.\r\n\r\nSoftware is already widely used today in application areas that require high requirements. to certain properties of the software. In many cases, software is part of the of a system. Software solutions are often set up in a distributed manner. In addition, the scope of the of software products. Modern development methods - e.g. object orientation - complement established methods and partially displace them.\r\n\r\nIn the process, the complexity and scope of software systems are increasing far beyond the extent that that can be controlled by an individual. The transition from \"programming on a small scale\" for \"programming on a large scale\" requires a far-reaching change in the working methodology.\r\n\r\nIn the elective area of Software Engineering, the basics of techniques and methods are taught, that enable this transition from programming on a small scale to programming on a large scale. This includes processes, methods, techniques, languages and tools for the development of software systems. In particular, development processes that promote the division of labour methods and techniques used in the development phases, and accompanying quality management techniques.\r\n\r\nStudents learn the current approaches to the development of large software systems and are able to use modern methods and techniques in this area. The focus of the learning content is on software products and competencies that can be used to work in project teams.",
+    "specialization_coordinator": "Prof. Peter Liggesmeyer (AG Software Engineering: Dependability)",
+    "career_opportunites": "Software Architect\r\n\r\nProject Manager / Scrum Master\r\n\r\nFull-Stack Developer\r\n\r\nQuality Assurance & Testing Engineer"
+  }
+},
+{
+  "model": "catalog.specialization",
+  "pk": 7,
+  "fields": {
+    "created_at": "2025-09-16T18:43:54.838Z",
+    "updated_at": "2025-09-16T18:43:54.838Z",
+    "po_version": 1,
+    "key": "inf-visualization-and-sceintific-computing",
+    "name_de": "Visualisierung und Scientific Computing",
+    "name_en": "Visualization and Scientific Computing",
+    "description_de": "Der Wahlbereich “Computergrafik” erlaubt Studierenden, sich mit einer Auswahl von Problemen und Techniken der Computergrafik vertraut zu machen. Es werden grundlegende Techniken der Computergrafik und ihrer Anwendungen, virtuelle Umgebungen (Szenen-Modellierung etc.), geometrische Probleme und Visualisierung abstrakter Datenmengen vermittelt. Des Weiteren sollen Studierende mit Bibliotheken und Standardschnittstellen zur Grafikprogrammierung vertraut gemacht werden.",
+    "description_en": "The elective area \"Computer Graphics\" allows students to familiarize themselves with a selection of problems and techniques of computer graphics. Basic techniques of computer graphics and their applications, virtual environments (scene modelling, etc.), geometric problems and visualization of abstract data sets. Furthermore, students should be familiar with libraries and standard interfaces for graphics programming familiar.",
+    "specialization_coordinator": "Prof. Christoph Garth (AG Computational Topology)",
+    "career_opportunites": "Data Visualization Expert\r\n\r\nComputational Scientist (simulation & modeling)\r\n\r\nComputer Graphics / Game Developer\r\n\r\nHuman–Computer Interaction (HCI) Specialist"
+  }
+},
+{
+  "model": "catalog.module",
+  "pk": 6,
+  "fields": {
+    "created_at": "2025-09-16T20:20:49.079Z",
+    "updated_at": "2025-09-16T21:01:42.018Z",
+    "code": "INF-02-01-M-2",
+    "name_de": "Konzepte der Programmierung",
+    "name_en": "Concepts of programming",
+    "credit_points": 10,
+    "area": "CORE",
+    "type": "VORLESUNG",
+    "status": "active",
+    "active_from": "2018-01-01",
+    "active_to": null,
+    "offered_in": "WS",
+    "language": "DE",
+    "url": "https://modhb.rptu.de/mhb/modules/INF-02-01-M-2/",
+    "exams_mode": "WRITTEN",
+    "workload": "4V+4U"
+  }
+},
+{
+  "model": "catalog.module",
+  "pk": 7,
+  "fields": {
+    "created_at": "2025-09-16T20:23:30.940Z",
+    "updated_at": "2025-09-16T21:01:49.350Z",
+    "code": "INF-02-02-M-2",
+    "name_de": "Modellierung von Software-Systemen",
+    "name_en": "Modelling of software systems",
+    "credit_points": 4,
+    "area": "CORE",
+    "type": "VORLESUNG",
+    "status": "active",
+    "active_from": "2018-01-01",
+    "active_to": null,
+    "offered_in": "SS",
+    "language": "DE",
+    "url": "https://modhb.rptu.de/mhb/modules/INF-02-02-M-2/",
+    "exams_mode": "WRITTEN",
+    "workload": "2V+1U"
+  }
+},
+{
+  "model": "catalog.module",
+  "pk": 8,
+  "fields": {
+    "created_at": "2025-09-16T20:25:07.809Z",
+    "updated_at": "2025-09-16T21:01:56.227Z",
+    "code": "INF-02-03-M-2",
+    "name_de": "Verteilte und nebenläufige Systeme",
+    "name_en": "Distributed and concurrent systems",
+    "credit_points": 4,
+    "area": "CORE",
+    "type": "VORLESUNG",
+    "status": "active",
+    "active_from": "2018-01-01",
+    "active_to": null,
+    "offered_in": "WS/SS",
+    "language": "DE",
+    "url": "https://modhb.rptu.de/mhb/modules/INF-02-03-M-2/",
+    "exams_mode": "WRITTEN",
+    "workload": "2V+1U"
+  }
+},
+{
+  "model": "catalog.module",
+  "pk": 9,
+  "fields": {
+    "created_at": "2025-09-16T20:41:49.128Z",
+    "updated_at": "2025-09-16T21:02:09.033Z",
+    "code": "INF-02-06-M-2",
+    "name_de": "Algorithmen und Datenstrukturen",
+    "name_en": "Algorithms and Data Structures",
+    "credit_points": 8,
+    "area": "CORE",
+    "type": "VORLESUNG",
+    "status": "active",
+    "active_from": "2018-01-01",
+    "active_to": null,
+    "offered_in": "SS",
+    "language": "DE",
+    "url": "https://modhb.rptu.de/mhb/modules/INF-02-06-M-2",
+    "exams_mode": "WRITTEN",
+    "workload": "4V+2U"
+  }
+},
+{
+  "model": "catalog.module",
+  "pk": 10,
+  "fields": {
+    "created_at": "2025-09-16T20:50:17.859Z",
+    "updated_at": "2025-09-16T21:15:31.109Z",
+    "code": "INF-02-16-M-2",
+    "name_de": "Projektmanagement",
+    "name_en": "Project management",
+    "credit_points": 6,
+    "area": "CORE",
+    "type": "VORLESUNG",
+    "status": "active",
+    "active_from": "2018-01-01",
+    "active_to": null,
+    "offered_in": "WS/SS",
+    "language": "DE",
+    "url": "https://modhb.rptu.de/mhb/modules/INF-02-16-M-2",
+    "exams_mode": "NONE",
+    "workload": "3V+2U"
+  }
+},
+{
+  "model": "catalog.module",
+  "pk": 11,
+  "fields": {
+    "created_at": "2025-09-16T20:53:16.355Z",
+    "updated_at": "2025-09-16T20:53:16.355Z",
+    "code": "INF-02-20-M-2",
+    "name_de": "Software-Entwicklungsprojekt",
+    "name_en": "Software Development Project",
+    "credit_points": 8,
+    "area": "CORE",
+    "type": "PRAKTIKUM",
+    "status": "active",
+    "active_from": "2018-01-01",
+    "active_to": null,
+    "offered_in": "WS/SS",
+    "language": "DE",
+    "url": "https://modhb.rptu.de/mhb/modules/INF-02-20-M-2",
+    "exams_mode": "PRACTICAL",
+    "workload": "2V+1U"
+  }
+},
+{
+  "model": "catalog.module",
+  "pk": 12,
+  "fields": {
+    "created_at": "2025-09-16T20:56:36.090Z",
+    "updated_at": "2025-09-16T21:05:30.434Z",
+    "code": "INF-02-21-M-2",
+    "name_de": "Programmierpraktikum",
+    "name_en": "Programming Internship",
+    "credit_points": 4,
+    "area": "CORE",
+    "type": "PRAKTIKUM",
+    "status": "active",
+    "active_from": "2018-01-01",
+    "active_to": null,
+    "offered_in": "SS",
+    "language": "DE",
+    "url": "https://modhb.rptu.de/mhb/modules/INF-02-21-M-2",
+    "exams_mode": "NONE",
+    "workload": "2L"
+  }
+},
+{
+  "model": "catalog.module",
+  "pk": 13,
+  "fields": {
+    "created_at": "2025-09-16T21:05:03.223Z",
+    "updated_at": "2025-09-16T21:05:03.223Z",
+    "code": "INF-02-09-M-2",
+    "name_de": "Digitaltechnik und Rechnerarchitektur",
+    "name_en": "Digital Technology and Computer Architecture",
+    "credit_points": 8,
+    "area": "CORE",
+    "type": "VORLESUNG",
+    "status": "active",
+    "active_from": "2018-01-01",
+    "active_to": null,
+    "offered_in": "SS",
+    "language": "DE",
+    "url": "https://modhb.rptu.de/mhb/modules/INF-02-09-M-2",
+    "exams_mode": "WRITTEN",
+    "workload": "4V+2U"
+  }
+},
+{
+  "model": "catalog.module",
+  "pk": 14,
+  "fields": {
+    "created_at": "2025-09-16T21:06:21.804Z",
+    "updated_at": "2025-09-16T21:06:21.804Z",
+    "code": "INF-02-10-M-2",
+    "name_de": "Rechnerorganisation und Systemsoftware",
+    "name_en": "Computer organization and system software",
+    "credit_points": 8,
+    "area": "CORE",
+    "type": "VORLESUNG",
+    "status": "active",
+    "active_from": "2018-01-01",
+    "active_to": null,
+    "offered_in": "WS/SS",
+    "language": "DE",
+    "url": "https://modhb.rptu.de/mhb/modules/INF-02-10-M-2",
+    "exams_mode": "WRITTEN",
+    "workload": "4V+2U"
+  }
+},
+{
+  "model": "catalog.module",
+  "pk": 15,
+  "fields": {
+    "created_at": "2025-09-16T21:07:35.625Z",
+    "updated_at": "2025-09-16T21:07:35.625Z",
+    "code": "INF-00-12-M-2",
+    "name_de": "Informationssysteme",
+    "name_en": "Information Systems",
+    "credit_points": 8,
+    "area": "CORE",
+    "type": "VORLESUNG",
+    "status": "active",
+    "active_from": "2018-01-01",
+    "active_to": null,
+    "offered_in": "SS",
+    "language": "DE",
+    "url": "https://modhb.rptu.de/mhb/modules/INF-00-12-M-2",
+    "exams_mode": "WRITTEN",
+    "workload": "4V+2U"
+  }
+},
+{
+  "model": "catalog.module",
+  "pk": 16,
+  "fields": {
+    "created_at": "2025-09-16T21:08:30.668Z",
+    "updated_at": "2025-09-16T21:08:30.668Z",
+    "code": "INF-02-13-M-2",
+    "name_de": "Kommunikationssysteme",
+    "name_en": "Communications System",
+    "credit_points": 4,
+    "area": "CORE",
+    "type": "VORLESUNG",
+    "status": "active",
+    "active_from": "2018-01-01",
+    "active_to": null,
+    "offered_in": "SS",
+    "language": "DE",
+    "url": "https://modhb.rptu.de/mhb/modules/INF-02-13-M-2",
+    "exams_mode": "WRITTEN",
+    "workload": "2V+1U"
+  }
+},
+{
+  "model": "catalog.module",
+  "pk": 17,
+  "fields": {
+    "created_at": "2025-09-16T21:09:38.478Z",
+    "updated_at": "2025-09-16T21:09:38.478Z",
+    "code": "INF-02-07-M-2",
+    "name_de": "Scientific Computing",
+    "name_en": "Scientific Computing",
+    "credit_points": 4,
+    "area": "CORE",
+    "type": "VORLESUNG",
+    "status": "active",
+    "active_from": "2018-01-01",
+    "active_to": null,
+    "offered_in": "WS/SS",
+    "language": "DE",
+    "url": "https://modhb.rptu.de/mhb/modules/INF-02-07-M-2",
+    "exams_mode": "NONE",
+    "workload": "2V+1U"
+  }
+},
+{
+  "model": "catalog.module",
+  "pk": 18,
+  "fields": {
+    "created_at": "2025-09-16T21:10:35.095Z",
+    "updated_at": "2025-09-16T21:10:35.095Z",
+    "code": "INF-02-11-M-2",
+    "name_de": "Künstliche Intelligenz",
+    "name_en": "Artificial intelligence",
+    "credit_points": 4,
+    "area": "CORE",
+    "type": "VORLESUNG",
+    "status": "active",
+    "active_from": "2018-01-01",
+    "active_to": null,
+    "offered_in": "WS/SS",
+    "language": "DE",
+    "url": "https://modhb.rptu.de/mhb/modules/INF-02-11-M-2",
+    "exams_mode": "WRITTEN",
+    "workload": "2V+1U"
+  }
+},
+{
+  "model": "catalog.module",
+  "pk": 19,
+  "fields": {
+    "created_at": "2025-09-16T21:11:34.496Z",
+    "updated_at": "2025-09-16T21:11:34.496Z",
+    "code": "MAT-02-11-M-1",
+    "name_de": "Mathematik für Informatiker: Algebraische Strukturen",
+    "name_en": "Mathematics for Computer Scientists: Algebraic Structures",
+    "credit_points": 8,
+    "area": "CORE",
+    "type": "VORLESUNG",
+    "status": "active",
+    "active_from": "2018-01-01",
+    "active_to": null,
+    "offered_in": "WS/SS",
+    "language": "DE",
+    "url": "https://modhb.rptu.de/mhb/modules/MAT-02-11-M-1",
+    "exams_mode": "WRITTEN",
+    "workload": "4V+2U"
+  }
+},
+{
+  "model": "catalog.module",
+  "pk": 20,
+  "fields": {
+    "created_at": "2025-09-16T21:12:22.134Z",
+    "updated_at": "2025-09-16T21:18:34.380Z",
+    "code": "MAT-02-12-M-1",
+    "name_de": "Mathematik für Informatiker: Kombinatorik, Stochastik und Statistik",
+    "name_en": "Mathematics for Computer Scientists: Combinatorics, Stochastics and Statistics",
+    "credit_points": 8,
+    "area": "CORE",
+    "type": "VORLESUNG",
+    "status": "active",
+    "active_from": "2018-01-01",
+    "active_to": null,
+    "offered_in": "SS",
+    "language": "DE",
+    "url": "https://modhb.rptu.de/mhb/modules/MAT-02-12-M-1",
+    "exams_mode": "WRITTEN",
+    "workload": "4V+2U"
+  }
+},
+{
+  "model": "catalog.module",
+  "pk": 21,
+  "fields": {
+    "created_at": "2025-09-16T21:13:49.587Z",
+    "updated_at": "2025-09-16T21:13:49.587Z",
+    "code": "MAT-02-13-M-1",
+    "name_de": "Mathematik für Informatiker: Analysis",
+    "name_en": "Mathematics for Computer Scientists: Analysis",
+    "credit_points": 5,
+    "area": "CORE",
+    "type": "VORLESUNG",
+    "status": "active",
+    "active_from": "2018-01-01",
+    "active_to": null,
+    "offered_in": "WS/SS",
+    "language": "DE",
+    "url": "https://modhb.rptu.de/mhb/modules/MAT-02-13-M-1",
+    "exams_mode": "WRITTEN",
+    "workload": "2V+2U"
+  }
+},
+{
+  "model": "catalog.module",
+  "pk": 22,
+  "fields": {
+    "created_at": "2025-09-16T21:14:53.029Z",
+    "updated_at": "2025-09-16T21:18:53.774Z",
+    "code": "INF-02-04-M-2",
+    "name_de": "Formale Sprachen und Berechenbarkeit",
+    "name_en": "Formal languages and computability",
+    "credit_points": 6,
+    "area": "CORE",
+    "type": "VORLESUNG",
+    "status": "active",
+    "active_from": "2018-01-01",
+    "active_to": null,
+    "offered_in": "SS",
+    "language": "DE",
+    "url": "https://modhb.rptu.de/mhb/modules/INF-02-04-M-2",
+    "exams_mode": "WRITTEN",
+    "workload": "3V+2U"
+  }
+},
+{
+  "model": "catalog.module",
+  "pk": 23,
+  "fields": {
+    "created_at": "2025-09-16T21:18:13.200Z",
+    "updated_at": "2025-09-16T21:18:13.200Z",
+    "code": "INF-02-05-M-2",
+    "name_de": "Logik und Semantik von Programmiersprachen",
+    "name_en": "Logic and Semantics of Programming Languages",
+    "credit_points": 5,
+    "area": "CORE",
+    "type": "VORLESUNG",
+    "status": "active",
+    "active_from": "2018-01-01",
+    "active_to": null,
+    "offered_in": "WS",
+    "language": "DE",
+    "url": "https://modhb.rptu.de/mhb/modules/INF-02-05-M-2",
+    "exams_mode": "WRITTEN",
+    "workload": "3V+2U"
+  }
+},
+{
+  "model": "catalog.module",
+  "pk": 24,
+  "fields": {
+    "created_at": "2025-09-16T21:21:47.275Z",
+    "updated_at": "2025-09-16T21:22:20.774Z",
+    "code": "INF-02-22-M-2",
+    "name_de": "Informatik und Gesellschaft",
+    "name_en": "Computer Science and Society",
+    "credit_points": 3,
+    "area": "CORE",
+    "type": "VORLESUNG",
+    "status": "active",
+    "active_from": "2018-01-01",
+    "active_to": null,
+    "offered_in": "WS",
+    "language": "DE",
+    "url": "https://modhb.rptu.de/mhb/modules/INF-02-22-M-2",
+    "exams_mode": "WRITTEN",
+    "workload": "2V"
+  }
+},
+{
+  "model": "catalog.module",
+  "pk": 25,
+  "fields": {
+    "created_at": "2025-09-16T21:23:53.655Z",
+    "updated_at": "2025-09-16T21:23:53.655Z",
+    "code": "INF-81-10-M-4",
+    "name_de": "Bachelorarbeit",
+    "name_en": "Bachelor Thesis",
+    "credit_points": 12,
+    "area": "THESIS",
+    "type": "THESIS",
+    "status": "active",
+    "active_from": "2018-01-01",
+    "active_to": null,
+    "offered_in": "WS/SS",
+    "language": "DE/EN",
+    "url": "https://modhb.rptu.de/mhb/modules/INF-81-10-M-4",
+    "exams_mode": "REPORT",
+    "workload": "2V+1U"
+  }
+},
+{
+  "model": "catalog.module",
+  "pk": 26,
+  "fields": {
+    "created_at": "2025-09-16T21:25:48.921Z",
+    "updated_at": "2025-09-16T21:25:48.921Z",
+    "code": "MAT-14-13-M-3",
+    "name_de": "Lineare und Netzwerkoptimierung",
+    "name_en": "Linear and Network Optimization",
+    "credit_points": 9,
+    "area": "VERT",
+    "type": "VORLESUNG",
+    "status": "active",
+    "active_from": "2018-01-01",
+    "active_to": null,
+    "offered_in": "SS",
+    "language": "DE",
+    "url": "https://modhb.rptu.de/mhb/modules/MAT-14-13-M-3",
+    "exams_mode": "ORAL",
+    "workload": "2V+1U"
+  }
+},
+{
+  "model": "catalog.module",
+  "pk": 27,
+  "fields": {
+    "created_at": "2025-09-16T21:27:38.829Z",
+    "updated_at": "2025-09-16T21:27:38.829Z",
+    "code": "INF-01-11-M-4",
+    "name_de": "Bachelor Seminar",
+    "name_en": "Bachelor Seminar",
+    "credit_points": 4,
+    "area": "CORE",
+    "type": "SEMINAR",
+    "status": "active",
+    "active_from": "2018-01-01",
+    "active_to": null,
+    "offered_in": "WS/SS",
+    "language": "DE",
+    "url": "https://modhb.rptu.de/mhb/modules/",
+    "exams_mode": "REPORT",
+    "workload": "2V+1U"
+  }
+},
+{
+  "model": "catalog.module",
+  "pk": 28,
+  "fields": {
+    "created_at": "2025-09-16T21:28:55.685Z",
+    "updated_at": "2025-09-16T21:28:55.685Z",
+    "code": "MAT-52-11-M-7",
+    "name_de": "Graphen und Algorithmen",
+    "name_en": "Graphs and Algorithms",
+    "credit_points": 9,
+    "area": "VERT",
+    "type": "VORLESUNG",
+    "status": "active",
+    "active_from": "2018-01-01",
+    "active_to": null,
+    "offered_in": "WS/SS",
+    "language": "EN",
+    "url": "https://modhb.rptu.de/mhb/modules/MAT-52-11-M-7",
+    "exams_mode": "ORAL",
+    "workload": "4V+2U"
+  }
+},
+{
+  "model": "catalog.module",
+  "pk": 29,
+  "fields": {
+    "created_at": "2025-09-16T21:30:33.938Z",
+    "updated_at": "2025-09-16T21:31:04.764Z",
+    "code": "INF-56-52-M-5",
+    "name_de": "Advanced Automata Theory",
+    "name_en": "Advanced Automata Theory",
+    "credit_points": 8,
+    "area": "VERT",
+    "type": "VORLESUNG",
+    "status": "active",
+    "active_from": "2018-01-01",
+    "active_to": null,
+    "offered_in": "WS",
+    "language": "EN",
+    "url": "https://modhb.rptu.de/mhb/modules/",
+    "exams_mode": "WRITTEN/ORAL",
+    "workload": "4V+2U"
+  }
+},
+{
+  "model": "catalog.module",
+  "pk": 30,
+  "fields": {
+    "created_at": "2025-09-16T21:32:26.706Z",
+    "updated_at": "2025-09-16T21:32:26.707Z",
+    "code": "INF-56-53-M-5",
+    "name_de": "Komplexitätstheorie",
+    "name_en": "Complexity theory",
+    "credit_points": 8,
+    "area": "VERT",
+    "type": "VORLESUNG",
+    "status": "active",
+    "active_from": "2018-01-01",
+    "active_to": null,
+    "offered_in": "SS",
+    "language": "EN",
+    "url": "https://modhb.rptu.de/mhb/modules/INF-56-53-M-5",
+    "exams_mode": "WRITTEN",
+    "workload": "4V+2U"
+  }
+},
+{
+  "model": "catalog.module",
+  "pk": 31,
+  "fields": {
+    "created_at": "2025-09-16T21:34:15.438Z",
+    "updated_at": "2025-09-16T21:34:15.438Z",
+    "code": "INF-59-51-M-5",
+    "name_de": "Automated Reasoning",
+    "name_en": "Automated Reasoning",
+    "credit_points": 8,
+    "area": "VERT",
+    "type": "VORLESUNG",
+    "status": "active",
+    "active_from": "2018-01-01",
+    "active_to": null,
+    "offered_in": "SS",
+    "language": "EN",
+    "url": "https://modhb.rptu.de/mhb/modules/INF-59-51-M-5",
+    "exams_mode": "ORAL",
+    "workload": "4V+2U"
+  }
+},
+{
+  "model": "catalog.module",
+  "pk": 32,
+  "fields": {
+    "created_at": "2025-09-16T21:35:27.731Z",
+    "updated_at": "2025-09-16T21:36:32.322Z",
+    "code": "INF-50-45-M-4",
+    "name_de": "Algorithmen und Deduktion (Projekt)",
+    "name_en": "Algorithms and Deduction (Project)",
+    "credit_points": 8,
+    "area": "VERT",
+    "type": "PROJEKT",
+    "status": "active",
+    "active_from": "2018-01-01",
+    "active_to": null,
+    "offered_in": "WS/SS",
+    "language": "DE",
+    "url": "https://modhb.rptu.de/mhb/modules/INF-50-45-M-4",
+    "exams_mode": "NONE",
+    "workload": "4L"
+  }
+},
+{
+  "model": "catalog.module",
+  "pk": 33,
+  "fields": {
+    "created_at": "2025-09-16T21:38:15.382Z",
+    "updated_at": "2025-09-16T21:38:50.598Z",
+    "code": "INF-60-02-M-5",
+    "name_de": "Grundlagen der Robotik",
+    "name_en": "Robotics Basics",
+    "credit_points": 6,
+    "area": "CORE",
+    "type": "VORLESUNG",
+    "status": "active",
+    "active_from": "2018-01-01",
+    "active_to": null,
+    "offered_in": "WS",
+    "language": "DE",
+    "url": "https://modhb.rptu.de/mhb/modules/INF-60-02-M-5",
+    "exams_mode": "WRITTEN/ORAL",
+    "workload": "3V+1U"
+  }
+},
+{
+  "model": "catalog.module",
+  "pk": 34,
+  "fields": {
+    "created_at": "2025-09-16T21:40:45.467Z",
+    "updated_at": "2025-09-16T21:40:45.467Z",
+    "code": "INF-60-03-M-5",
+    "name_de": "Grundlagen eingebetteter Systeme",
+    "name_en": "Fundamentals of Embedded Systems",
+    "credit_points": 8,
+    "area": "CORE",
+    "type": "VORLESUNG",
+    "status": "active",
+    "active_from": "2018-01-01",
+    "active_to": null,
+    "offered_in": "SS",
+    "language": "DE/EN",
+    "url": "https://modhb.rptu.de/mhb/modules/INF-60-03-M-5",
+    "exams_mode": "ORAL",
+    "workload": "4V+2U"
+  }
+},
+{
+  "model": "catalog.module",
+  "pk": 35,
+  "fields": {
+    "created_at": "2025-09-16T21:42:27.552Z",
+    "updated_at": "2025-09-16T21:42:27.552Z",
+    "code": "INF-62-37-M-5",
+    "name_de": "Prozessorarchitektur",
+    "name_en": "Processor Architecture",
+    "credit_points": 8,
+    "area": "VERT",
+    "type": "VORLESUNG",
+    "status": "active",
+    "active_from": "2018-01-01",
+    "active_to": null,
+    "offered_in": "WS",
+    "language": "EN",
+    "url": "https://modhb.rptu.de/mhb/modules/INF-62-37-M-5",
+    "exams_mode": "WRITTEN/ORAL",
+    "workload": "4V+2U"
+  }
+},
+{
+  "model": "catalog.module",
+  "pk": 36,
+  "fields": {
+    "created_at": "2025-09-16T21:43:25.741Z",
+    "updated_at": "2025-09-16T21:43:25.741Z",
+    "code": "INF-62-38-M-5",
+    "name_de": "Parallel Computing",
+    "name_en": "Parallel Computing",
+    "credit_points": 8,
+    "area": "VERT",
+    "type": "VORLESUNG",
+    "status": "active",
+    "active_from": "2018-01-01",
+    "active_to": null,
+    "offered_in": "SS",
+    "language": "EN",
+    "url": "https://modhb.rptu.de/mhb/modules/INF-62-38-M-5",
+    "exams_mode": "WRITTEN/ORAL",
+    "workload": "4V+2U"
+  }
+},
+{
+  "model": "catalog.module",
+  "pk": 37,
+  "fields": {
+    "created_at": "2025-09-16T21:45:14.244Z",
+    "updated_at": "2025-09-16T21:45:14.245Z",
+    "code": "INF-60-45-M-4",
+    "name_de": "Eingebettete Systeme (Projekt)",
+    "name_en": "Embedded Systems (Project)",
+    "credit_points": 8,
+    "area": "VERT",
+    "type": "PROJEKT",
+    "status": "active",
+    "active_from": "2018-01-01",
+    "active_to": null,
+    "offered_in": "WS/SS",
+    "language": "DE/EN",
+    "url": "https://modhb.rptu.de/mhb/modules/INF-60-45-M-4",
+    "exams_mode": "NONE",
+    "workload": "4L"
+  }
+},
+{
+  "model": "catalog.module",
+  "pk": 38,
+  "fields": {
+    "created_at": "2025-09-16T21:47:17.189Z",
+    "updated_at": "2025-09-16T21:47:27.258Z",
+    "code": "INF-20-01-M-5",
+    "name_de": "Datenbanksysteme",
+    "name_en": "Database Systems",
+    "credit_points": 8,
+    "area": "VERT",
+    "type": "VORLESUNG",
+    "status": "active",
+    "active_from": "2018-01-01",
+    "active_to": null,
+    "offered_in": "WS/SS",
+    "language": "EN",
+    "url": "https://modhb.rptu.de/mhb/modules/INF-20-01-M-5",
+    "exams_mode": "WRITTEN",
+    "workload": "4V+2U"
+  }
+},
+{
+  "model": "catalog.module",
+  "pk": 39,
+  "fields": {
+    "created_at": "2025-09-16T21:48:47.815Z",
+    "updated_at": "2025-09-16T21:48:47.815Z",
+    "code": "INF-20-45-M-4",
+    "name_de": "Informationssysteme (Projekt)",
+    "name_en": "Information Systems (Project)",
+    "credit_points": 8,
+    "area": "VERT",
+    "type": "VORLESUNG",
+    "status": "active",
+    "active_from": "2018-01-01",
+    "active_to": null,
+    "offered_in": "WS/SS",
+    "language": "DE/EN",
+    "url": "https://modhb.rptu.de/mhb/modules/INF-20-45-M-4",
+    "exams_mode": "NONE",
+    "workload": "4L"
+  }
+},
+{
+  "model": "catalog.module",
+  "pk": 40,
+  "fields": {
+    "created_at": "2025-09-17T06:36:52.071Z",
+    "updated_at": "2025-09-17T06:36:52.071Z",
+    "code": "INF-73-51-M-5",
+    "name_de": "3D Computer Vision",
+    "name_en": "3D Computer Vision",
+    "credit_points": 4,
+    "area": "VERT",
+    "type": "VORLESUNG",
+    "status": "active",
+    "active_from": "2018-01-01",
+    "active_to": null,
+    "offered_in": "WS",
+    "language": "EN",
+    "url": "https://modhb.rptu.de/mhb/modules/INF-73-51-M-5",
+    "exams_mode": "WRITTEN",
+    "workload": "2V+1U"
+  }
+},
+{
+  "model": "catalog.module",
+  "pk": 41,
+  "fields": {
+    "created_at": "2025-09-17T06:37:58.497Z",
+    "updated_at": "2025-09-17T06:37:58.497Z",
+    "code": "INF-74-52-M-5",
+    "name_de": "Quantencomputing und seine Anwendungen in der KI",
+    "name_en": "Quantum Computing and its Applications in AI",
+    "credit_points": 5,
+    "area": "VERT",
+    "type": "VORLESUNG",
+    "status": "active",
+    "active_from": "2018-01-01",
+    "active_to": null,
+    "offered_in": "SS",
+    "language": "EN",
+    "url": "https://modhb.rptu.de/mhb/modules/INF-74-52-M-5",
+    "exams_mode": "WRITTEN",
+    "workload": "2V+2U"
+  }
+},
+{
+  "model": "catalog.module",
+  "pk": 42,
+  "fields": {
+    "created_at": "2025-09-17T06:38:51.733Z",
+    "updated_at": "2025-09-17T06:38:51.733Z",
+    "code": "INF-75-50-M-5",
+    "name_de": "Machine Learning I - Theoretical Foundations",
+    "name_en": "Machine Learning I - Theoretical Foundations",
+    "credit_points": 8,
+    "area": "VERT",
+    "type": "VORLESUNG",
+    "status": "active",
+    "active_from": "2018-01-01",
+    "active_to": null,
+    "offered_in": "SS",
+    "language": "EN",
+    "url": "https://modhb.rptu.de/mhb/modules/INF-75-50-M-5",
+    "exams_mode": "WRITTEN",
+    "workload": "4V+2U"
+  }
+},
+{
+  "model": "catalog.module",
+  "pk": 43,
+  "fields": {
+    "created_at": "2025-09-17T06:40:17.315Z",
+    "updated_at": "2025-09-17T06:56:46.557Z",
+    "code": "INF-77-53-M-5",
+    "name_de": "Engineering with Generative AI",
+    "name_en": "Engineering with Generative AI",
+    "credit_points": 4,
+    "area": "VERT",
+    "type": "VORLESUNG",
+    "status": "active",
+    "active_from": "2018-01-01",
+    "active_to": null,
+    "offered_in": "WS",
+    "language": "EN",
+    "url": "https://modhb.rptu.de/mhb/modules/INF-77-53-M-5",
+    "exams_mode": "PORTFOLIO",
+    "workload": "2V+1U"
+  }
+},
+{
+  "model": "catalog.module",
+  "pk": 44,
+  "fields": {
+    "created_at": "2025-09-17T06:41:51.367Z",
+    "updated_at": "2025-09-17T06:41:51.367Z",
+    "code": "INF-70-45-M-4",
+    "name_de": "Intelligente Systeme (Projekt)",
+    "name_en": "Intelligent Systems (Project)",
+    "credit_points": 8,
+    "area": "VERT",
+    "type": "PROJEKT",
+    "status": "active",
+    "active_from": "2018-01-01",
+    "active_to": null,
+    "offered_in": "WS/SS",
+    "language": "DE/EN",
+    "url": "https://modhb.rptu.de/mhb/modules/INF-70-45-M-4",
+    "exams_mode": "NONE",
+    "workload": "4L"
+  }
+},
+{
+  "model": "catalog.module",
+  "pk": 45,
+  "fields": {
+    "created_at": "2025-09-17T06:43:05.670Z",
+    "updated_at": "2025-09-17T06:43:05.670Z",
+    "code": "INF-40-04-M-5",
+    "name_de": "Quantitative Aspects of Distributed Systems",
+    "name_en": "Quantitative Aspects of Distributed Systems",
+    "credit_points": 4,
+    "area": "VERT",
+    "type": "VORLESUNG",
+    "status": "active",
+    "active_from": "2018-01-01",
+    "active_to": null,
+    "offered_in": "SS",
+    "language": "EN",
+    "url": "https://modhb.rptu.de/mhb/modules/INF-40-04-M-5",
+    "exams_mode": "WRITTEN/ORAL",
+    "workload": "2V+1U"
+  }
+},
+{
+  "model": "catalog.module",
+  "pk": 46,
+  "fields": {
+    "created_at": "2025-09-17T06:43:54.563Z",
+    "updated_at": "2025-09-17T06:43:54.563Z",
+    "code": "INF-41-22-M-5",
+    "name_de": "Decentralized Systems",
+    "name_en": "Decentralized Systems",
+    "credit_points": 4,
+    "area": "VERT",
+    "type": "VORLESUNG",
+    "status": "active",
+    "active_from": "2018-01-01",
+    "active_to": null,
+    "offered_in": "WS",
+    "language": "EN",
+    "url": "https://modhb.rptu.de/mhb/modules/INF-41-22-M-5",
+    "exams_mode": "ORAL",
+    "workload": "2V+1U"
+  }
+},
+{
+  "model": "catalog.module",
+  "pk": 47,
+  "fields": {
+    "created_at": "2025-09-17T06:45:06.520Z",
+    "updated_at": "2025-09-17T06:45:06.520Z",
+    "code": "INF-42-52-M-5",
+    "name_de": "Netzwerksicherheit",
+    "name_en": "Network Security",
+    "credit_points": 4,
+    "area": "VERT",
+    "type": "VORLESUNG",
+    "status": "active",
+    "active_from": "2018-01-01",
+    "active_to": null,
+    "offered_in": "WS",
+    "language": "DE/EN",
+    "url": "https://modhb.rptu.de/mhb/modules/INF-42-52-M-5",
+    "exams_mode": "WRITTEN/ORAL",
+    "workload": "2V+1U"
+  }
+},
+{
+  "model": "catalog.module",
+  "pk": 48,
+  "fields": {
+    "created_at": "2025-09-17T06:46:01.897Z",
+    "updated_at": "2025-09-17T06:46:01.897Z",
+    "code": "INF-42-55-M-5",
+    "name_de": "Protokolle und Algorithmen zur Netzwerksicherheit",
+    "name_en": "Protocols and Algorithms for Network Security",
+    "credit_points": 4,
+    "area": "VERT",
+    "type": "VORLESUNG",
+    "status": "active",
+    "active_from": "2018-01-01",
+    "active_to": null,
+    "offered_in": "WS/SS",
+    "language": "DE/EN",
+    "url": "https://modhb.rptu.de/mhb/modules/INF-42-55-M-5",
+    "exams_mode": "ORAL",
+    "workload": "2V+1U"
+  }
+},
+{
+  "model": "catalog.module",
+  "pk": 49,
+  "fields": {
+    "created_at": "2025-09-17T06:47:08.046Z",
+    "updated_at": "2025-09-17T06:47:08.046Z",
+    "code": "INF-40-45-M-4",
+    "name_de": "Verteilte und vernetzte Systeme (Projekt)",
+    "name_en": "Distributed and networked systems (Project)",
+    "credit_points": 8,
+    "area": "VERT",
+    "type": "PROJEKT",
+    "status": "active",
+    "active_from": "2018-01-01",
+    "active_to": null,
+    "offered_in": "WS/SS",
+    "language": "DE",
+    "url": "https://modhb.rptu.de/mhb/modules/INF-40-45-M-4",
+    "exams_mode": "NONE",
+    "workload": "4L"
+  }
+},
+{
+  "model": "catalog.module",
+  "pk": 50,
+  "fields": {
+    "created_at": "2025-09-17T06:48:16.150Z",
+    "updated_at": "2025-09-17T06:48:16.150Z",
+    "code": "INF-30-02-M-5",
+    "name_de": "Foundations of Software Engineering",
+    "name_en": "Foundations of Software Engineering",
+    "credit_points": 4,
+    "area": "VERT",
+    "type": "VORLESUNG",
+    "status": "active",
+    "active_from": "2018-01-01",
+    "active_to": null,
+    "offered_in": "SS",
+    "language": "EN",
+    "url": "https://modhb.rptu.de/mhb/modules/INF-30-02-M-5",
+    "exams_mode": "WRITTEN",
+    "workload": "2V+1U"
+  }
+},
+{
+  "model": "catalog.module",
+  "pk": 51,
+  "fields": {
+    "created_at": "2025-09-17T06:50:48.687Z",
+    "updated_at": "2025-09-17T06:53:05.347Z",
+    "code": "INF-32-55-M-5",
+    "name_de": "Übersetzer und sprachverarbeitende Werkzeuge",
+    "name_en": "Compiler and Language Processing Tools",
+    "credit_points": 8,
+    "area": "VERT",
+    "type": "VORLESUNG",
+    "status": "active",
+    "active_from": "2018-01-01",
+    "active_to": null,
+    "offered_in": "WS",
+    "language": "EN",
+    "url": "https://modhb.rptu.de/mhb/modules/INF-32-55-M-5",
+    "exams_mode": "PORTFOLIO",
+    "workload": "3V+3U"
+  }
+},
+{
+  "model": "catalog.module",
+  "pk": 52,
+  "fields": {
+    "created_at": "2025-09-17T06:54:39.914Z",
+    "updated_at": "2025-09-17T06:56:10.675Z",
+    "code": "INF-36-51-M-5",
+    "name_de": "Funktionale Programmierung",
+    "name_en": "Functional Programming",
+    "credit_points": 8,
+    "area": "VERT",
+    "type": "VORLESUNG",
+    "status": "active",
+    "active_from": "2018-01-01",
+    "active_to": null,
+    "offered_in": "SS",
+    "language": "DE",
+    "url": "https://modhb.rptu.de/mhb/modules/INF-36-51-M-5",
+    "exams_mode": "WRITTEN/ORAL",
+    "workload": "4V+2U"
+  }
+},
+{
+  "model": "catalog.module",
+  "pk": 53,
+  "fields": {
+    "created_at": "2025-09-17T06:55:43.578Z",
+    "updated_at": "2025-09-17T06:55:43.578Z",
+    "code": "INF-37-51-M-5",
+    "name_de": "Grundlagen des Digital Farming",
+    "name_en": "Foundations of Digital Farming",
+    "credit_points": 4,
+    "area": "VERT",
+    "type": "VORLESUNG",
+    "status": "active",
+    "active_from": "2018-01-01",
+    "active_to": null,
+    "offered_in": "SS",
+    "language": "EN",
+    "url": "https://modhb.rptu.de/mhb/modules/INF-37-51-M-5",
+    "exams_mode": "WRITTEN/ORAL",
+    "workload": "2V+1U"
+  }
+},
+{
+  "model": "catalog.module",
+  "pk": 54,
+  "fields": {
+    "created_at": "2025-09-17T06:57:33.429Z",
+    "updated_at": "2025-09-17T06:57:33.429Z",
+    "code": "INF-64-52-M-5",
+    "name_de": "Automotive Software and Systems Engineering",
+    "name_en": "Automotive Software and Systems Engineering",
+    "credit_points": 4,
+    "area": "VERT",
+    "type": "VORLESUNG",
+    "status": "active",
+    "active_from": "2018-01-01",
+    "active_to": null,
+    "offered_in": "SS",
+    "language": "EN",
+    "url": "https://modhb.rptu.de/mhb/modules/INF-64-52-M-5",
+    "exams_mode": "WRITTEN",
+    "workload": "2V+1U"
+  }
+},
+{
+  "model": "catalog.module",
+  "pk": 55,
+  "fields": {
+    "created_at": "2025-09-17T06:58:38.474Z",
+    "updated_at": "2025-09-17T16:38:53.288Z",
+    "code": "INF-30-45-M-4",
+    "name_de": "Software-Engineering (Projekt)",
+    "name_en": "Software Engineering (Project)",
+    "credit_points": 8,
+    "area": "VERT",
+    "type": "PROJEKT",
+    "status": "active",
+    "active_from": "2018-01-01",
+    "active_to": null,
+    "offered_in": "WS/SS",
+    "language": "DE",
+    "url": "https://modhb.rptu.de/mhb/modules/INF-30-45-M-4",
+    "exams_mode": "NONE",
+    "workload": "4L"
+  }
+},
+{
+  "model": "catalog.module",
+  "pk": 56,
+  "fields": {
+    "created_at": "2025-09-17T07:00:12.149Z",
+    "updated_at": "2025-09-17T07:00:12.149Z",
+    "code": "INF-10-03-M-5",
+    "name_de": "Computergrafik",
+    "name_en": "Computer Graphics",
+    "credit_points": 8,
+    "area": "VERT",
+    "type": "VORLESUNG",
+    "status": "active",
+    "active_from": "2018-01-01",
+    "active_to": null,
+    "offered_in": "SS",
+    "language": "EN",
+    "url": "https://modhb.rptu.de/mhb/modules/INF-10-03-M-5",
+    "exams_mode": "WRITTEN/ORAL",
+    "workload": "4V+2U"
+  }
+},
+{
+  "model": "catalog.module",
+  "pk": 57,
+  "fields": {
+    "created_at": "2025-09-17T07:01:03.767Z",
+    "updated_at": "2025-09-17T07:01:03.767Z",
+    "code": "INF-16-52-M-5",
+    "name_de": "Human Computer Interaction",
+    "name_en": "Human Computer Interaction",
+    "credit_points": 4,
+    "area": "VERT",
+    "type": "VORLESUNG",
+    "status": "active",
+    "active_from": "2018-01-01",
+    "active_to": null,
+    "offered_in": "WS",
+    "language": "DE/EN",
+    "url": "https://modhb.rptu.de/mhb/modules/INF-16-52-M-5",
+    "exams_mode": "WRITTEN/ORAL",
+    "workload": "2V+1U"
+  }
+},
+{
+  "model": "catalog.module",
+  "pk": 58,
+  "fields": {
+    "created_at": "2025-09-17T07:01:55.270Z",
+    "updated_at": "2025-09-17T07:01:55.270Z",
+    "code": "INF-19-31-M-5",
+    "name_de": "Data Visualization",
+    "name_en": "Data Visualization",
+    "credit_points": 4,
+    "area": "VERT",
+    "type": "VORLESUNG",
+    "status": "active",
+    "active_from": "2018-01-01",
+    "active_to": null,
+    "offered_in": "WS",
+    "language": "DE/EN",
+    "url": "https://modhb.rptu.de/mhb/modules/INF-19-31-M-5",
+    "exams_mode": "WRITTEN/ORAL",
+    "workload": "2V+1U"
+  }
+},
+{
+  "model": "catalog.module",
+  "pk": 59,
+  "fields": {
+    "created_at": "2025-09-17T07:03:30.526Z",
+    "updated_at": "2025-09-17T07:03:30.526Z",
+    "code": "INF-10-45-M-4",
+    "name_de": "Visualization and Scientific Computing (Project)",
+    "name_en": "Visualization and Scientific Computing (Project)",
+    "credit_points": 8,
+    "area": "VERT",
+    "type": "PROJEKT",
+    "status": "active",
+    "active_from": "2018-01-01",
+    "active_to": null,
+    "offered_in": "WS/SS",
+    "language": "DE/EN",
+    "url": "https://modhb.rptu.de/mhb/modules/INF-10-45-M-4",
+    "exams_mode": "NONE",
+    "workload": "4L"
+  }
+},
+{
+  "model": "catalog.module",
+  "pk": 60,
+  "fields": {
+    "created_at": "2025-09-17T16:26:55.470Z",
+    "updated_at": "2025-09-17T16:26:55.470Z",
+    "code": "INF-00-31-M-3",
+    "name_de": "Web 2.0 Technologien 1 (Grundlagen und Techniken)",
+    "name_en": "Web 2.0 Technologies 1 (Principles and Techniques)",
+    "credit_points": 4,
+    "area": "ERG",
+    "type": "VORLESUNG",
+    "status": "active",
+    "active_from": "2018-01-01",
+    "active_to": null,
+    "offered_in": "WS",
+    "language": "DE",
+    "url": "https://modhb.rptu.de/mhb/modules/INF-00-31-M-3",
+    "exams_mode": "WRITTEN",
+    "workload": "2V+1U"
+  }
+},
+{
+  "model": "catalog.module",
+  "pk": 61,
+  "fields": {
+    "created_at": "2025-09-17T16:28:21.380Z",
+    "updated_at": "2025-09-17T16:28:21.380Z",
+    "code": "INF-00-32-M-3",
+    "name_de": "Web 2.0 Technologien 2 (Dienste, Sicherheit und Datenschutz)",
+    "name_en": "Web 2.0 Technologies 2 (Services, Security and Privacy)",
+    "credit_points": 4,
+    "area": "ERG",
+    "type": "VORLESUNG",
+    "status": "active",
+    "active_from": "2018-01-01",
+    "active_to": null,
+    "offered_in": "SS",
+    "language": "DE",
+    "url": "https://modhb.rptu.de/mhb/modules/INF-00-32-M-3",
+    "exams_mode": "WRITTEN",
+    "workload": "2V+1U"
+  }
+},
+{
+  "model": "catalog.module",
+  "pk": 62,
+  "fields": {
+    "created_at": "2025-09-17T16:42:43.433Z",
+    "updated_at": "2025-09-17T16:42:43.433Z",
+    "code": "INF-11-52-M-5",
+    "name_de": "Computational Geometry",
+    "name_en": "Computational Geometry",
+    "credit_points": 4,
+    "area": "VERT",
+    "type": "VORLESUNG",
+    "status": "active",
+    "active_from": "2018-01-01",
+    "active_to": null,
+    "offered_in": "WS",
+    "language": "DE",
+    "url": "https://modhb.rptu.de/mhb/modules/INF-11-52-M-5",
+    "exams_mode": "ORAL",
+    "workload": "2V+1U"
+  }
+},
+{
+  "model": "catalog.module",
+  "pk": 63,
+  "fields": {
+    "created_at": "2025-09-17T16:44:55.057Z",
+    "updated_at": "2025-09-17T16:47:55.430Z",
+    "code": "EIT-EIS-314-M-2",
+    "name_de": "Grundlagen der Informationsverarbeitung",
+    "name_en": "Fundamentals of Information Processing",
+    "credit_points": 6,
+    "area": "CORE",
+    "type": "VORLESUNG",
+    "status": "active",
+    "active_from": "2018-01-01",
+    "active_to": null,
+    "offered_in": "SS",
+    "language": "DE",
+    "url": "https://modhb.rptu.de/mhb/modules/EIT-EIS-314-M-2",
+    "exams_mode": "WRITTEN",
+    "workload": "3V+1U"
+  }
+},
+{
+  "model": "catalog.module",
+  "pk": 64,
+  "fields": {
+    "created_at": "2025-09-17T16:46:29.971Z",
+    "updated_at": "2025-09-17T16:48:22.183Z",
+    "code": "EIT-EMS-454-M-2",
+    "name_de": "Grundlagen und Anwendungen der Wahrscheinlichkeitstheorie",
+    "name_en": "Principles and Applications of Probability Theory",
+    "credit_points": 4,
+    "area": "CORE",
+    "type": "VORLESUNG",
+    "status": "active",
+    "active_from": "2018-01-01",
+    "active_to": null,
+    "offered_in": "WS",
+    "language": "DE",
+    "url": "https://modhb.rptu.de/mhb/modules/EIT-EMS-454-M-2",
+    "exams_mode": "WRITTEN",
+    "workload": "3V+1U"
+  }
+},
+{
+  "model": "catalog.module",
+  "pk": 65,
+  "fields": {
+    "created_at": "2025-09-17T16:50:15.835Z",
+    "updated_at": "2025-09-17T16:50:15.835Z",
+    "code": "EIT-NAT-301-M-4",
+    "name_de": "Einführung in Kommunikationsnetze",
+    "name_en": "Introduction to Communication Networks",
+    "credit_points": 4,
+    "area": "CORE",
+    "type": "VORLESUNG",
+    "status": "active",
+    "active_from": "2018-01-01",
+    "active_to": null,
+    "offered_in": "SS",
+    "language": "DE",
+    "url": "https://modhb.rptu.de/mhb/modules/EIT-NAT-301-M-4",
+    "exams_mode": "ORAL",
+    "workload": "2V"
+  }
+},
+{
+  "model": "catalog.module",
+  "pk": 66,
+  "fields": {
+    "created_at": "2025-09-17T16:51:14.840Z",
+    "updated_at": "2025-09-17T16:51:14.840Z",
+    "code": "EIT-RTS-706-M-4",
+    "name_de": "Assemblerprogrammierung",
+    "name_en": "Assembler Programming",
+    "credit_points": 4,
+    "area": "CORE",
+    "type": "VORLESUNG",
+    "status": "active",
+    "active_from": "2018-01-01",
+    "active_to": null,
+    "offered_in": "SS",
+    "language": "DE",
+    "url": "https://modhb.rptu.de/mhb/modules/EIT-RTS-706-M-4",
+    "exams_mode": "WRITTEN",
+    "workload": "2V+1U"
+  }
+},
+{
+  "model": "catalog.module",
+  "pk": 67,
+  "fields": {
+    "created_at": "2025-09-17T16:53:49.518Z",
+    "updated_at": "2025-09-17T16:53:49.518Z",
+    "code": "INF-30-12-K-3",
+    "name_de": "Agile Methoden 1",
+    "name_en": "programming training course",
+    "credit_points": 4,
+    "area": "CORE",
+    "type": "VORLESUNG",
+    "status": "active",
+    "active_from": "2018-01-01",
+    "active_to": null,
+    "offered_in": "WS/SS",
+    "language": "DE",
+    "url": "https://modhb.rptu.de/mhb/modules/INF-30-12-K-3",
+    "exams_mode": "PRESENTATION",
+    "workload": "2L"
+  }
+},
+{
+  "model": "catalog.module",
+  "pk": 68,
+  "fields": {
+    "created_at": "2025-09-17T16:55:25.440Z",
+    "updated_at": "2025-09-17T16:55:41.027Z",
+    "code": "INF-71-01-K-4",
+    "name_de": "Agile Methoden 2",
+    "name_en": "Project Agile Methods 2",
+    "credit_points": 5,
+    "area": "VERT",
+    "type": "PROJEKT",
+    "status": "active",
+    "active_from": "2018-01-01",
+    "active_to": null,
+    "offered_in": "WS/SS",
+    "language": "DE",
+    "url": "https://modhb.rptu.de/mhb/modules/INF-71-01-K-4",
+    "exams_mode": "PRESENTATION",
+    "workload": "2V+1U"
+  }
+},
+{
+  "model": "catalog.module",
+  "pk": 69,
+  "fields": {
+    "created_at": "2025-09-17T16:57:16.410Z",
+    "updated_at": "2025-09-17T16:57:16.410Z",
+    "code": "INF-80-09-K-5",
+    "name_de": "CVT-Programmierprojekt",
+    "name_en": "CVT Programming Project",
+    "credit_points": 4,
+    "area": "CORE",
+    "type": "PROJEKT",
+    "status": "active",
+    "active_from": "2018-01-01",
+    "active_to": null,
+    "offered_in": "WS/SS",
+    "language": "DE",
+    "url": "https://modhb.rptu.de/mhb/modules/INF-80-09-K-5",
+    "exams_mode": "NONE",
+    "workload": "2V+1U"
+  }
+},
+{
+  "model": "catalog.module",
+  "pk": 70,
+  "fields": {
+    "created_at": "2025-09-17T16:59:55.545Z",
+    "updated_at": "2025-09-17T16:59:55.545Z",
+    "code": "INF-80-10-M-2",
+    "name_de": "Webbasierte Einführung in die Programmierung",
+    "name_en": "Web-based Introduction to Programming",
+    "credit_points": 5,
+    "area": "CORE",
+    "type": "VORLESUNG",
+    "status": "active",
+    "active_from": "2018-01-01",
+    "active_to": null,
+    "offered_in": "WS",
+    "language": "DE",
+    "url": "https://modhb.rptu.de/mhb/modules/INF-80-10-M-2",
+    "exams_mode": "WRITTEN",
+    "workload": "2V+1U"
+  }
+},
+{
+  "model": "catalog.module",
+  "pk": 71,
+  "fields": {
+    "created_at": "2025-09-17T17:01:22.192Z",
+    "updated_at": "2025-09-17T17:01:22.192Z",
+    "code": "INF-80-11-M-2",
+    "name_de": "Objektorientierte Programmierung",
+    "name_en": "Object-oriented Programming",
+    "credit_points": 5,
+    "area": "CORE",
+    "type": "VORLESUNG",
+    "status": "active",
+    "active_from": "2018-01-01",
+    "active_to": null,
+    "offered_in": "SS",
+    "language": "DE",
+    "url": "https://modhb.rptu.de/mhb/modules/INF-80-11-M-2",
+    "exams_mode": "WRITTEN",
+    "workload": "2V+2U"
+  }
+},
+{
+  "model": "catalog.module",
+  "pk": 72,
+  "fields": {
+    "created_at": "2025-09-17T17:02:25.911Z",
+    "updated_at": "2025-09-17T17:02:25.911Z",
+    "code": "INF-80-15-M-2",
+    "name_de": "Programmieren in C",
+    "name_en": "Programming in C",
+    "credit_points": 5,
+    "area": "CORE",
+    "type": "VORLESUNG",
+    "status": "active",
+    "active_from": "2018-01-01",
+    "active_to": null,
+    "offered_in": "WS",
+    "language": "DE",
+    "url": "https://modhb.rptu.de/mhb/modules/INF-80-15-M-2",
+    "exams_mode": "WRITTEN",
+    "workload": "2V+2U"
+  }
+},
+{
+  "model": "catalog.module",
+  "pk": 73,
+  "fields": {
+    "created_at": "2025-09-17T17:03:34.769Z",
+    "updated_at": "2025-09-17T17:03:34.769Z",
+    "code": "MAT-00-01-M-1",
+    "name_de": "Höhere Mathematik I",
+    "name_en": "Higher Mathematics I",
+    "credit_points": 8,
+    "area": "CORE",
+    "type": "VORLESUNG",
+    "status": "active",
+    "active_from": "2018-01-01",
+    "active_to": null,
+    "offered_in": "WS/SS",
+    "language": "DE",
+    "url": "https://modhb.rptu.de/mhb/modules/MAT-00-01-M-1",
+    "exams_mode": "WRITTEN",
+    "workload": "4V+2U"
+  }
+},
+{
+  "model": "catalog.module",
+  "pk": 74,
+  "fields": {
+    "created_at": "2025-09-17T17:04:44.753Z",
+    "updated_at": "2025-09-17T17:04:44.753Z",
+    "code": "MAT-00-02-M-1",
+    "name_de": "Höhere Mathematik II",
+    "name_en": "Higher Mathematics II",
+    "credit_points": 8,
+    "area": "CORE",
+    "type": "VORLESUNG",
+    "status": "active",
+    "active_from": "2018-01-01",
+    "active_to": null,
+    "offered_in": "WS/SS",
+    "language": "DE",
+    "url": "https://modhb.rptu.de/mhb/modules/MAT-00-02-M-1",
+    "exams_mode": "WRITTEN",
+    "workload": "4V+2U"
+  }
+},
+{
+  "model": "catalog.module",
+  "pk": 75,
+  "fields": {
+    "created_at": "2025-09-17T17:06:07.257Z",
+    "updated_at": "2025-09-17T17:06:07.257Z",
+    "code": "MAT-00-033-M-1",
+    "name_de": "Höhere Mathematik: Numerik (für Ingenieure)",
+    "name_en": "Higher Mathematics: Numerics (for Engineering Students)",
+    "credit_points": 4,
+    "area": "CORE",
+    "type": "VORLESUNG",
+    "status": "active",
+    "active_from": "2018-01-01",
+    "active_to": null,
+    "offered_in": "SS",
+    "language": "DE",
+    "url": "https://modhb.rptu.de/mhb/modules/MAT-00-033-M-1",
+    "exams_mode": "WRITTEN",
+    "workload": "2V+1U"
+  }
+},
+{
+  "model": "catalog.module",
+  "pk": 76,
+  "fields": {
+    "created_at": "2025-09-17T17:07:17.850Z",
+    "updated_at": "2025-09-17T17:07:17.850Z",
+    "code": "MAT-00-22-M-1",
+    "name_de": "Statistik II",
+    "name_en": "Statistics II",
+    "credit_points": 4,
+    "area": "CORE",
+    "type": "VORLESUNG",
+    "status": "active",
+    "active_from": "2018-01-01",
+    "active_to": null,
+    "offered_in": "SS",
+    "language": "DE",
+    "url": "https://modhb.rptu.de/mhb/modules/MAT-00-22-M-1",
+    "exams_mode": "WRITTEN",
+    "workload": "2V+1U"
+  }
+},
+{
+  "model": "catalog.module",
+  "pk": 77,
+  "fields": {
+    "created_at": "2025-09-17T17:09:00.742Z",
+    "updated_at": "2025-09-17T17:09:00.742Z",
+    "code": "MAT-12-11-K-2",
+    "name_de": "Algebraische Strukturen",
+    "name_en": "Algebraic Structures",
+    "credit_points": 5,
+    "area": "CORE",
+    "type": "VORLESUNG",
+    "status": "active",
+    "active_from": "2018-01-01",
+    "active_to": null,
+    "offered_in": "WS/SS",
+    "language": "DE",
+    "url": "https://modhb.rptu.de/mhb/modules/MAT-12-11-K-2",
+    "exams_mode": "WRITTEN",
+    "workload": "2V+2U"
+  }
+},
+{
+  "model": "catalog.module",
+  "pk": 78,
+  "fields": {
+    "created_at": "2025-09-17T17:12:16.716Z",
+    "updated_at": "2025-09-17T17:12:16.716Z",
+    "code": "MAT-14-00-K-2",
+    "name_de": "Einführung in wissenschaftliches Programmieren",
+    "name_en": "Introduction to Scientific Programming",
+    "credit_points": 5,
+    "area": "CORE",
+    "type": "VORLESUNG",
+    "status": "active",
+    "active_from": "2018-01-01",
+    "active_to": null,
+    "offered_in": "WS/SS",
+    "language": "DE",
+    "url": "https://modhb.rptu.de/mhb/modules/MAT-14-00-K-2",
+    "exams_mode": "NONE",
+    "workload": "2V+1U"
+  }
+},
+{
+  "model": "catalog.module",
+  "pk": 79,
+  "fields": {
+    "created_at": "2025-09-17T17:17:08.116Z",
+    "updated_at": "2025-09-17T17:17:08.116Z",
+    "code": "MAT-14-00L-K-2",
+    "name_de": "Einführung in wissenschaftliches Programmieren für Studierende des Lehramts",
+    "name_en": "Introduction to Scientific Programming (for Students of Teacher Training Programmes)",
+    "credit_points": 3,
+    "area": "CORE",
+    "type": "VORLESUNG",
+    "status": "active",
+    "active_from": "2018-01-01",
+    "active_to": null,
+    "offered_in": "WS/SS",
+    "language": "DE",
+    "url": "https://modhb.rptu.de/mhb/modules/MAT-14-00L-K-2",
+    "exams_mode": "WRITTEN",
+    "workload": "2V+1U"
+  }
+},
+{
+  "model": "catalog.module",
+  "pk": 80,
+  "fields": {
+    "created_at": "2025-09-17T17:18:29.745Z",
+    "updated_at": "2025-09-17T17:18:56.689Z",
+    "code": "MAT-14-00W-K-2",
+    "name_de": "Einführung in wissenschaftliches Programmieren (MATLAB)",
+    "name_en": "Introduction to Scientific Programming (MATLAB)",
+    "credit_points": 3,
+    "area": "CORE",
+    "type": "VORLESUNG",
+    "status": "active",
+    "active_from": "2018-01-01",
+    "active_to": null,
+    "offered_in": "WS/SS",
+    "language": "DE",
+    "url": "https://modhb.rptu.de/mhb/modules/MAT-14-00W-K-2",
+    "exams_mode": "NONE",
+    "workload": "2V+1U"
+  }
+},
+{
+  "model": "catalog.module",
+  "pk": 81,
+  "fields": {
+    "created_at": "2025-09-17T17:20:27.676Z",
+    "updated_at": "2025-09-17T17:20:27.676Z",
+    "code": "MAT-14-00Wn-K-2",
+    "name_de": "Einführung in wissenschaftliches Programmieren (für Wirtschaftsmathematik)",
+    "name_en": "Introduction to Scientific Programming (for Business Mathematics)",
+    "credit_points": 3,
+    "area": "CORE",
+    "type": "VORLESUNG",
+    "status": "active",
+    "active_from": "2018-01-01",
+    "active_to": null,
+    "offered_in": "WS/SS",
+    "language": "DE",
+    "url": "https://modhb.rptu.de/mhb/modules/MAT-14-00Wn-K-2",
+    "exams_mode": "NONE",
+    "workload": "2V+1U"
+  }
+},
+{
+  "model": "catalog.module",
+  "pk": 82,
+  "fields": {
+    "created_at": "2025-09-17T17:21:42.239Z",
+    "updated_at": "2025-09-17T17:21:42.239Z",
+    "code": "MV-INF-314-M-1",
+    "name_de": "Data Processing - Einführung für Maschinenbau und Verfahrenstechnik",
+    "name_en": "Data Processing - Einführung für Maschinenbau und Verfahrenstechnik",
+    "credit_points": 8,
+    "area": "CORE",
+    "type": "VORLESUNG",
+    "status": "active",
+    "active_from": "2018-01-01",
+    "active_to": null,
+    "offered_in": "WS/SS",
+    "language": "DE",
+    "url": "https://modhb.rptu.de/mhb/modules/MV-INF-314-M-1",
+    "exams_mode": "NONE",
+    "workload": "2V+1U"
+  }
+},
+{
+  "model": "catalog.module",
+  "pk": 83,
+  "fields": {
+    "created_at": "2025-09-17T17:22:49.060Z",
+    "updated_at": "2025-09-17T17:22:49.060Z",
+    "code": "MV-VPE-17-M-4",
+    "name_de": "Informationstechnologie für den Maschinenbau",
+    "name_en": "Information technology for mechanical engineers",
+    "credit_points": 5,
+    "area": "CORE",
+    "type": "VORLESUNG",
+    "status": "active",
+    "active_from": "2018-01-01",
+    "active_to": null,
+    "offered_in": "WS/SS",
+    "language": "DE",
+    "url": "https://modhb.rptu.de/mhb/modules/MV-VPE-17-M-4",
+    "exams_mode": "WRITTEN",
+    "workload": "2V+2U"
+  }
+},
+{
+  "model": "catalog.module",
+  "pk": 84,
+  "fields": {
+    "created_at": "2025-09-17T17:24:02.199Z",
+    "updated_at": "2025-09-17T17:24:02.199Z",
+    "code": "PHY-E3-M-3",
+    "name_de": "Numerische Physik",
+    "name_en": "Numerical physics",
+    "credit_points": 5,
+    "area": "CORE",
+    "type": "VORLESUNG",
+    "status": "active",
+    "active_from": "2018-01-01",
+    "active_to": null,
+    "offered_in": "WS",
+    "language": "DE",
+    "url": "https://modhb.rptu.de/mhb/modules/PHY-E3-M-3",
+    "exams_mode": "NONE",
+    "workload": "2V+1U"
+  }
+},
+{
+  "model": "catalog.module",
+  "pk": 85,
+  "fields": {
+    "created_at": "2025-09-17T17:25:19.793Z",
+    "updated_at": "2025-09-17T17:25:19.793Z",
+    "code": "SO-12-26.2005-K-5",
+    "name_de": "Introduction to Programming",
+    "name_en": "Introduction to Programming",
+    "credit_points": 3,
+    "area": "CORE",
+    "type": "VORLESUNG",
+    "status": "active",
+    "active_from": "2018-01-01",
+    "active_to": null,
+    "offered_in": "WS",
+    "language": "DE",
+    "url": "https://modhb.rptu.de/mhb/modules/SO-12-26.2005-K-5",
+    "exams_mode": "WRITTEN",
+    "workload": "2V+1U"
+  }
+},
+{
+  "model": "catalog.module",
+  "pk": 86,
+  "fields": {
+    "created_at": "2025-09-17T17:26:19.266Z",
+    "updated_at": "2025-09-17T17:26:19.266Z",
+    "code": "WIW-BWL-DS-M-1",
+    "name_de": "Grundlagen Data Science",
+    "name_en": "Basics of Data Science",
+    "credit_points": 6,
+    "area": "CORE",
+    "type": "VORLESUNG",
+    "status": "active",
+    "active_from": "2018-01-01",
+    "active_to": null,
+    "offered_in": "SS",
+    "language": "EN",
+    "url": "https://modhb.rptu.de/mhb/modules/WIW-BWL-DS-M-1",
+    "exams_mode": "WRITTEN",
+    "workload": "2V+1U"
+  }
+},
+{
+  "model": "catalog.module",
+  "pk": 87,
+  "fields": {
+    "created_at": "2025-09-17T17:27:10.843Z",
+    "updated_at": "2025-09-17T17:27:10.843Z",
+    "code": "WIW-BWL-WIN1-M-1",
+    "name_de": "Wirtschaftsinformatik I",
+    "name_en": "Information Systems I",
+    "credit_points": 3,
+    "area": "CORE",
+    "type": "VORLESUNG",
+    "status": "active",
+    "active_from": "2018-01-01",
+    "active_to": null,
+    "offered_in": "WS",
+    "language": "DE",
+    "url": "https://modhb.rptu.de/mhb/modules/WIW-BWL-WIN1-M-1",
+    "exams_mode": "WRITTEN",
+    "workload": "2V+1U"
+  }
+},
+{
+  "model": "catalog.module",
+  "pk": 88,
+  "fields": {
+    "created_at": "2025-09-17T17:28:07.647Z",
+    "updated_at": "2025-09-17T17:28:07.647Z",
+    "code": "WIW-BWL-WIN2-M-2",
+    "name_de": "Wirtschaftsinformatik II",
+    "name_en": "Information Systems II",
+    "credit_points": 3,
+    "area": "CORE",
+    "type": "VORLESUNG",
+    "status": "active",
+    "active_from": "2018-01-01",
+    "active_to": null,
+    "offered_in": "WS",
+    "language": "DE",
+    "url": "https://modhb.rptu.de/mhb/modules/WIW-BWL-WIN2-M-2",
+    "exams_mode": "WRITTEN",
+    "workload": "2V+1U"
+  }
+},
+{
+  "model": "catalog.module",
+  "pk": 89,
+  "fields": {
+    "created_at": "2025-09-17T17:29:16.346Z",
+    "updated_at": "2025-09-17T17:29:16.346Z",
+    "code": "WIW-QMT-DST-M-1",
+    "name_de": "Statistik I",
+    "name_en": "Statistics I",
+    "credit_points": 4,
+    "area": "CORE",
+    "type": "VORLESUNG",
+    "status": "active",
+    "active_from": "2018-01-01",
+    "active_to": null,
+    "offered_in": "WS",
+    "language": "DE",
+    "url": "https://modhb.rptu.de/mhb/modules/WIW-QMT-DST-M-1",
+    "exams_mode": "WRITTEN",
+    "workload": "2V+1U"
+  }
+},
+{
+  "model": "catalog.module",
+  "pk": 90,
+  "fields": {
+    "created_at": "2025-09-17T17:30:40.827Z",
+    "updated_at": "2025-09-17T17:30:40.827Z",
+    "code": "WIW-QMT-MAT-M-1",
+    "name_de": "Mathematik für Wirtschaftswissenschaftler",
+    "name_en": "Mathematics in Economics",
+    "credit_points": 9,
+    "area": "CORE",
+    "type": "VORLESUNG",
+    "status": "active",
+    "active_from": "2018-01-01",
+    "active_to": null,
+    "offered_in": "WS",
+    "language": "DE",
+    "url": "https://modhb.rptu.de/mhb/modules/WIW-QMT-MAT-M-1",
+    "exams_mode": "WRITTEN",
+    "workload": "4V+2U"
+  }
+},
+{
+  "model": "catalog.modulebucket",
+  "pk": 2,
+  "fields": {
+    "created_at": "2025-09-17T16:09:00.596Z",
+    "updated_at": "2025-09-17T16:09:00.596Z",
+    "module": 6,
+    "bucket": 1
+  }
+},
+{
+  "model": "catalog.modulebucket",
+  "pk": 3,
+  "fields": {
+    "created_at": "2025-09-17T16:11:38.571Z",
+    "updated_at": "2025-09-17T16:11:38.571Z",
+    "module": 7,
+    "bucket": 2
+  }
+},
+{
+  "model": "catalog.modulebucket",
+  "pk": 4,
+  "fields": {
+    "created_at": "2025-09-17T16:11:57.753Z",
+    "updated_at": "2025-09-17T16:11:57.753Z",
+    "module": 8,
+    "bucket": 2
+  }
+},
+{
+  "model": "catalog.modulebucket",
+  "pk": 5,
+  "fields": {
+    "created_at": "2025-09-17T16:12:13.338Z",
+    "updated_at": "2025-09-17T16:12:13.338Z",
+    "module": 9,
+    "bucket": 2
+  }
+},
+{
+  "model": "catalog.modulebucket",
+  "pk": 6,
+  "fields": {
+    "created_at": "2025-09-17T16:13:08.026Z",
+    "updated_at": "2025-09-17T16:13:08.027Z",
+    "module": 10,
+    "bucket": 2
+  }
+},
+{
+  "model": "catalog.modulebucket",
+  "pk": 7,
+  "fields": {
+    "created_at": "2025-09-17T16:20:32.695Z",
+    "updated_at": "2025-09-17T16:20:32.695Z",
+    "module": 13,
+    "bucket": 3
+  }
+},
+{
+  "model": "catalog.modulebucket",
+  "pk": 8,
+  "fields": {
+    "created_at": "2025-09-17T16:20:46.192Z",
+    "updated_at": "2025-09-17T16:20:46.192Z",
+    "module": 14,
+    "bucket": 3
+  }
+},
+{
+  "model": "catalog.modulebucket",
+  "pk": 9,
+  "fields": {
+    "created_at": "2025-09-17T16:21:01.884Z",
+    "updated_at": "2025-09-17T16:21:01.884Z",
+    "module": 15,
+    "bucket": 3
+  }
+},
+{
+  "model": "catalog.modulebucket",
+  "pk": 10,
+  "fields": {
+    "created_at": "2025-09-17T16:21:16.266Z",
+    "updated_at": "2025-09-17T16:21:16.266Z",
+    "module": 16,
+    "bucket": 3
+  }
+},
+{
+  "model": "catalog.modulebucket",
+  "pk": 11,
+  "fields": {
+    "created_at": "2025-09-17T16:21:30.665Z",
+    "updated_at": "2025-09-17T16:21:30.665Z",
+    "module": 17,
+    "bucket": 3
+  }
+},
+{
+  "model": "catalog.modulebucket",
+  "pk": 12,
+  "fields": {
+    "created_at": "2025-09-17T16:21:42.978Z",
+    "updated_at": "2025-09-17T16:21:42.978Z",
+    "module": 18,
+    "bucket": 3
+  }
+},
+{
+  "model": "catalog.modulebucket",
+  "pk": 13,
+  "fields": {
+    "created_at": "2025-09-17T16:21:58.167Z",
+    "updated_at": "2025-09-17T16:21:58.167Z",
+    "module": 19,
+    "bucket": 4
+  }
+},
+{
+  "model": "catalog.modulebucket",
+  "pk": 14,
+  "fields": {
+    "created_at": "2025-09-17T16:22:09.053Z",
+    "updated_at": "2025-09-17T16:22:09.053Z",
+    "module": 20,
+    "bucket": 4
+  }
+},
+{
+  "model": "catalog.modulebucket",
+  "pk": 15,
+  "fields": {
+    "created_at": "2025-09-17T16:22:21.914Z",
+    "updated_at": "2025-09-17T16:22:21.914Z",
+    "module": 21,
+    "bucket": 4
+  }
+},
+{
+  "model": "catalog.modulebucket",
+  "pk": 16,
+  "fields": {
+    "created_at": "2025-09-17T16:22:42.600Z",
+    "updated_at": "2025-09-17T16:22:42.600Z",
+    "module": 22,
+    "bucket": 4
+  }
+},
+{
+  "model": "catalog.modulebucket",
+  "pk": 17,
+  "fields": {
+    "created_at": "2025-09-17T16:22:54.921Z",
+    "updated_at": "2025-09-17T16:22:54.921Z",
+    "module": 23,
+    "bucket": 4
+  }
+},
+{
+  "model": "catalog.modulebucket",
+  "pk": 18,
+  "fields": {
+    "created_at": "2025-09-17T16:23:08.598Z",
+    "updated_at": "2025-09-17T16:23:08.598Z",
+    "module": 24,
+    "bucket": 5
+  }
+},
+{
+  "model": "catalog.modulebucket",
+  "pk": 19,
+  "fields": {
+    "created_at": "2025-09-17T16:23:17.245Z",
+    "updated_at": "2025-09-17T16:23:17.245Z",
+    "module": 27,
+    "bucket": 5
+  }
+},
+{
+  "model": "catalog.modulebucket",
+  "pk": 20,
+  "fields": {
+    "created_at": "2025-09-17T16:23:35.995Z",
+    "updated_at": "2025-09-17T16:23:35.995Z",
+    "module": 25,
+    "bucket": 8
+  }
+},
+{
+  "model": "catalog.modulebucket",
+  "pk": 22,
+  "fields": {
+    "created_at": "2025-09-17T16:28:44.459Z",
+    "updated_at": "2025-09-17T16:28:44.459Z",
+    "module": 60,
+    "bucket": 7
+  }
+},
+{
+  "model": "catalog.modulebucket",
+  "pk": 23,
+  "fields": {
+    "created_at": "2025-09-17T16:28:59.379Z",
+    "updated_at": "2025-09-17T16:28:59.379Z",
+    "module": 61,
+    "bucket": 7
+  }
+},
+{
+  "model": "catalog.specmodule",
+  "pk": 1,
+  "fields": {
+    "created_at": "2025-09-17T16:30:47.527Z",
+    "updated_at": "2025-09-17T16:30:47.527Z",
+    "module": 26,
+    "specialization": 1,
+    "allowed_in": "BOTH",
+    "kind": "LECTURE",
+    "notes": ""
+  }
+},
+{
+  "model": "catalog.specmodule",
+  "pk": 2,
+  "fields": {
+    "created_at": "2025-09-17T16:31:03.779Z",
+    "updated_at": "2025-09-17T16:31:03.779Z",
+    "module": 28,
+    "specialization": 1,
+    "allowed_in": "BOTH",
+    "kind": "LECTURE",
+    "notes": ""
+  }
+},
+{
+  "model": "catalog.specmodule",
+  "pk": 3,
+  "fields": {
+    "created_at": "2025-09-17T16:31:27.523Z",
+    "updated_at": "2025-09-17T16:31:27.523Z",
+    "module": 29,
+    "specialization": 1,
+    "allowed_in": "BOTH",
+    "kind": "LECTURE",
+    "notes": ""
+  }
+},
+{
+  "model": "catalog.specmodule",
+  "pk": 4,
+  "fields": {
+    "created_at": "2025-09-17T16:31:40.688Z",
+    "updated_at": "2025-09-17T16:31:40.688Z",
+    "module": 30,
+    "specialization": 1,
+    "allowed_in": "BOTH",
+    "kind": "LECTURE",
+    "notes": ""
+  }
+},
+{
+  "model": "catalog.specmodule",
+  "pk": 5,
+  "fields": {
+    "created_at": "2025-09-17T16:31:51.243Z",
+    "updated_at": "2025-09-17T16:31:51.243Z",
+    "module": 31,
+    "specialization": 1,
+    "allowed_in": "BOTH",
+    "kind": "LECTURE",
+    "notes": ""
+  }
+},
+{
+  "model": "catalog.specmodule",
+  "pk": 6,
+  "fields": {
+    "created_at": "2025-09-17T16:32:08.863Z",
+    "updated_at": "2025-09-17T16:32:08.863Z",
+    "module": 32,
+    "specialization": 1,
+    "allowed_in": "BOTH",
+    "kind": "PROJECT",
+    "notes": ""
+  }
+},
+{
+  "model": "catalog.specmodule",
+  "pk": 7,
+  "fields": {
+    "created_at": "2025-09-17T16:32:28.564Z",
+    "updated_at": "2025-09-17T16:32:28.564Z",
+    "module": 33,
+    "specialization": 3,
+    "allowed_in": "BOTH",
+    "kind": "LECTURE",
+    "notes": ""
+  }
+},
+{
+  "model": "catalog.specmodule",
+  "pk": 8,
+  "fields": {
+    "created_at": "2025-09-17T16:32:39.747Z",
+    "updated_at": "2025-09-17T16:32:39.747Z",
+    "module": 34,
+    "specialization": 3,
+    "allowed_in": "BOTH",
+    "kind": "LECTURE",
+    "notes": ""
+  }
+},
+{
+  "model": "catalog.specmodule",
+  "pk": 9,
+  "fields": {
+    "created_at": "2025-09-17T16:32:50.492Z",
+    "updated_at": "2025-09-17T16:32:50.492Z",
+    "module": 35,
+    "specialization": 3,
+    "allowed_in": "BOTH",
+    "kind": "LECTURE",
+    "notes": ""
+  }
+},
+{
+  "model": "catalog.specmodule",
+  "pk": 10,
+  "fields": {
+    "created_at": "2025-09-17T16:32:59.309Z",
+    "updated_at": "2025-09-17T16:32:59.309Z",
+    "module": 36,
+    "specialization": 3,
+    "allowed_in": "BOTH",
+    "kind": "LECTURE",
+    "notes": ""
+  }
+},
+{
+  "model": "catalog.specmodule",
+  "pk": 11,
+  "fields": {
+    "created_at": "2025-09-17T16:33:11.942Z",
+    "updated_at": "2025-09-17T16:33:11.942Z",
+    "module": 37,
+    "specialization": 3,
+    "allowed_in": "BOTH",
+    "kind": "PROJECT",
+    "notes": ""
+  }
+},
+{
+  "model": "catalog.specmodule",
+  "pk": 12,
+  "fields": {
+    "created_at": "2025-09-17T16:33:30.976Z",
+    "updated_at": "2025-09-17T16:33:30.976Z",
+    "module": 38,
+    "specialization": 2,
+    "allowed_in": "BOTH",
+    "kind": "LECTURE",
+    "notes": ""
+  }
+},
+{
+  "model": "catalog.specmodule",
+  "pk": 13,
+  "fields": {
+    "created_at": "2025-09-17T16:33:46.960Z",
+    "updated_at": "2025-09-17T16:33:46.960Z",
+    "module": 39,
+    "specialization": 2,
+    "allowed_in": "BOTH",
+    "kind": "LECTURE",
+    "notes": ""
+  }
+},
+{
+  "model": "catalog.specmodule",
+  "pk": 14,
+  "fields": {
+    "created_at": "2025-09-17T16:34:07.629Z",
+    "updated_at": "2025-09-17T16:34:07.629Z",
+    "module": 40,
+    "specialization": 4,
+    "allowed_in": "BOTH",
+    "kind": "LECTURE",
+    "notes": ""
+  }
+},
+{
+  "model": "catalog.specmodule",
+  "pk": 15,
+  "fields": {
+    "created_at": "2025-09-17T16:34:18.762Z",
+    "updated_at": "2025-09-17T16:34:18.762Z",
+    "module": 41,
+    "specialization": 4,
+    "allowed_in": "BOTH",
+    "kind": "LECTURE",
+    "notes": ""
+  }
+},
+{
+  "model": "catalog.specmodule",
+  "pk": 16,
+  "fields": {
+    "created_at": "2025-09-17T16:34:30.061Z",
+    "updated_at": "2025-09-17T16:34:30.061Z",
+    "module": 42,
+    "specialization": 4,
+    "allowed_in": "BOTH",
+    "kind": "LECTURE",
+    "notes": ""
+  }
+},
+{
+  "model": "catalog.specmodule",
+  "pk": 17,
+  "fields": {
+    "created_at": "2025-09-17T16:34:44.836Z",
+    "updated_at": "2025-09-17T16:34:44.836Z",
+    "module": 43,
+    "specialization": 4,
+    "allowed_in": "BOTH",
+    "kind": "LECTURE",
+    "notes": ""
+  }
+},
+{
+  "model": "catalog.specmodule",
+  "pk": 18,
+  "fields": {
+    "created_at": "2025-09-17T16:35:05.326Z",
+    "updated_at": "2025-09-17T16:35:05.326Z",
+    "module": 44,
+    "specialization": 4,
+    "allowed_in": "BOTH",
+    "kind": "PROJECT",
+    "notes": ""
+  }
+},
+{
+  "model": "catalog.specmodule",
+  "pk": 19,
+  "fields": {
+    "created_at": "2025-09-17T16:35:18.267Z",
+    "updated_at": "2025-09-17T16:35:18.267Z",
+    "module": 45,
+    "specialization": 5,
+    "allowed_in": "BOTH",
+    "kind": "LECTURE",
+    "notes": ""
+  }
+},
+{
+  "model": "catalog.specmodule",
+  "pk": 20,
+  "fields": {
+    "created_at": "2025-09-17T16:35:26.843Z",
+    "updated_at": "2025-09-17T16:35:26.843Z",
+    "module": 46,
+    "specialization": 5,
+    "allowed_in": "BOTH",
+    "kind": "LECTURE",
+    "notes": ""
+  }
+},
+{
+  "model": "catalog.specmodule",
+  "pk": 21,
+  "fields": {
+    "created_at": "2025-09-17T16:35:36.521Z",
+    "updated_at": "2025-09-17T16:35:36.521Z",
+    "module": 47,
+    "specialization": 5,
+    "allowed_in": "BOTH",
+    "kind": "LECTURE",
+    "notes": ""
+  }
+},
+{
+  "model": "catalog.specmodule",
+  "pk": 22,
+  "fields": {
+    "created_at": "2025-09-17T16:35:47.812Z",
+    "updated_at": "2025-09-17T16:35:47.812Z",
+    "module": 48,
+    "specialization": 5,
+    "allowed_in": "BOTH",
+    "kind": "LECTURE",
+    "notes": ""
+  }
+},
+{
+  "model": "catalog.specmodule",
+  "pk": 23,
+  "fields": {
+    "created_at": "2025-09-17T16:36:04.719Z",
+    "updated_at": "2025-09-17T16:36:04.719Z",
+    "module": 49,
+    "specialization": 5,
+    "allowed_in": "BOTH",
+    "kind": "PROJECT",
+    "notes": ""
+  }
+},
+{
+  "model": "catalog.specmodule",
+  "pk": 24,
+  "fields": {
+    "created_at": "2025-09-17T16:36:25.882Z",
+    "updated_at": "2025-09-17T16:36:25.882Z",
+    "module": 50,
+    "specialization": 6,
+    "allowed_in": "BOTH",
+    "kind": "LECTURE",
+    "notes": ""
+  }
+},
+{
+  "model": "catalog.specmodule",
+  "pk": 25,
+  "fields": {
+    "created_at": "2025-09-17T16:36:44.009Z",
+    "updated_at": "2025-09-17T16:36:44.009Z",
+    "module": 51,
+    "specialization": 6,
+    "allowed_in": "BOTH",
+    "kind": "LECTURE",
+    "notes": ""
+  }
+},
+{
+  "model": "catalog.specmodule",
+  "pk": 26,
+  "fields": {
+    "created_at": "2025-09-17T16:37:44.834Z",
+    "updated_at": "2025-09-17T16:37:44.834Z",
+    "module": 52,
+    "specialization": 6,
+    "allowed_in": "BOTH",
+    "kind": "LECTURE",
+    "notes": ""
+  }
+},
+{
+  "model": "catalog.specmodule",
+  "pk": 27,
+  "fields": {
+    "created_at": "2025-09-17T16:37:59.469Z",
+    "updated_at": "2025-09-17T16:37:59.469Z",
+    "module": 53,
+    "specialization": 6,
+    "allowed_in": "BOTH",
+    "kind": "LECTURE",
+    "notes": ""
+  }
+},
+{
+  "model": "catalog.specmodule",
+  "pk": 28,
+  "fields": {
+    "created_at": "2025-09-17T16:38:17.256Z",
+    "updated_at": "2025-09-17T16:38:17.256Z",
+    "module": 54,
+    "specialization": 6,
+    "allowed_in": "BOTH",
+    "kind": "LECTURE",
+    "notes": ""
+  }
+},
+{
+  "model": "catalog.specmodule",
+  "pk": 29,
+  "fields": {
+    "created_at": "2025-09-17T16:39:06.904Z",
+    "updated_at": "2025-09-17T16:39:06.904Z",
+    "module": 55,
+    "specialization": 6,
+    "allowed_in": "BOTH",
+    "kind": "PROJECT",
+    "notes": ""
+  }
+},
+{
+  "model": "catalog.specmodule",
+  "pk": 30,
+  "fields": {
+    "created_at": "2025-09-17T16:40:52.551Z",
+    "updated_at": "2025-09-17T16:40:52.551Z",
+    "module": 56,
+    "specialization": 7,
+    "allowed_in": "BOTH",
+    "kind": "LECTURE",
+    "notes": ""
+  }
+},
+{
+  "model": "catalog.specmodule",
+  "pk": 31,
+  "fields": {
+    "created_at": "2025-09-17T16:42:52.799Z",
+    "updated_at": "2025-09-17T16:42:52.799Z",
+    "module": 62,
+    "specialization": 7,
+    "allowed_in": "BOTH",
+    "kind": "LECTURE",
+    "notes": ""
+  }
+},
+{
+  "model": "catalog.specmodule",
+  "pk": 32,
+  "fields": {
+    "created_at": "2025-09-17T16:43:04.651Z",
+    "updated_at": "2025-09-17T16:43:04.651Z",
+    "module": 57,
+    "specialization": 7,
+    "allowed_in": "BOTH",
+    "kind": "LECTURE",
+    "notes": ""
+  }
+},
+{
+  "model": "catalog.specmodule",
+  "pk": 33,
+  "fields": {
+    "created_at": "2025-09-17T16:43:13.792Z",
+    "updated_at": "2025-09-17T16:43:13.792Z",
+    "module": 58,
+    "specialization": 7,
+    "allowed_in": "BOTH",
+    "kind": "LECTURE",
+    "notes": ""
+  }
+},
+{
+  "model": "catalog.specmodule",
+  "pk": 34,
+  "fields": {
+    "created_at": "2025-09-17T16:43:26.226Z",
+    "updated_at": "2025-09-17T16:43:26.226Z",
+    "module": 59,
+    "specialization": 7,
+    "allowed_in": "BOTH",
+    "kind": "PROJECT",
+    "notes": ""
+  }
+},
+{
+  "model": "catalog.denylist",
+  "pk": 1,
+  "fields": {
+    "created_at": "2025-09-17T16:45:09.891Z",
+    "updated_at": "2025-09-18T17:32:22.642Z",
+    "denied_module": 63,
+    "program": 1,
+    "po_version": 1,
+    "reason": ""
+  }
+},
+{
+  "model": "catalog.denylist",
+  "pk": 2,
+  "fields": {
+    "created_at": "2025-09-17T16:48:41.607Z",
+    "updated_at": "2025-09-18T17:32:18.129Z",
+    "denied_module": 64,
+    "program": 1,
+    "po_version": 1,
+    "reason": ""
+  }
+},
+{
+  "model": "catalog.denylist",
+  "pk": 3,
+  "fields": {
+    "created_at": "2025-09-17T16:50:20.680Z",
+    "updated_at": "2025-09-18T17:32:14.636Z",
+    "denied_module": 65,
+    "program": 1,
+    "po_version": 1,
+    "reason": ""
+  }
+},
+{
+  "model": "catalog.denylist",
+  "pk": 4,
+  "fields": {
+    "created_at": "2025-09-17T16:51:18.548Z",
+    "updated_at": "2025-09-18T17:32:11.523Z",
+    "denied_module": 66,
+    "program": 1,
+    "po_version": 1,
+    "reason": ""
+  }
+},
+{
+  "model": "catalog.denylist",
+  "pk": 5,
+  "fields": {
+    "created_at": "2025-09-17T16:53:59.476Z",
+    "updated_at": "2025-09-18T17:32:08.030Z",
+    "denied_module": 67,
+    "program": 1,
+    "po_version": 1,
+    "reason": ""
+  }
+},
+{
+  "model": "catalog.denylist",
+  "pk": 6,
+  "fields": {
+    "created_at": "2025-09-17T16:55:58.677Z",
+    "updated_at": "2025-09-18T17:32:04.540Z",
+    "denied_module": 68,
+    "program": 1,
+    "po_version": 1,
+    "reason": ""
+  }
+},
+{
+  "model": "catalog.denylist",
+  "pk": 7,
+  "fields": {
+    "created_at": "2025-09-17T16:57:20.199Z",
+    "updated_at": "2025-09-18T17:32:00.471Z",
+    "denied_module": 69,
+    "program": 1,
+    "po_version": 1,
+    "reason": ""
+  }
+},
+{
+  "model": "catalog.denylist",
+  "pk": 8,
+  "fields": {
+    "created_at": "2025-09-17T16:59:58.842Z",
+    "updated_at": "2025-09-18T17:31:26.196Z",
+    "denied_module": 70,
+    "program": 1,
+    "po_version": 1,
+    "reason": ""
+  }
+},
+{
+  "model": "catalog.denylist",
+  "pk": 9,
+  "fields": {
+    "created_at": "2025-09-17T17:01:25.612Z",
+    "updated_at": "2025-09-18T17:31:22.581Z",
+    "denied_module": 71,
+    "program": 1,
+    "po_version": 1,
+    "reason": ""
+  }
+},
+{
+  "model": "catalog.denylist",
+  "pk": 10,
+  "fields": {
+    "created_at": "2025-09-17T17:02:29.805Z",
+    "updated_at": "2025-09-18T17:31:18.855Z",
+    "denied_module": 72,
+    "program": 1,
+    "po_version": 1,
+    "reason": ""
+  }
+},
+{
+  "model": "catalog.denylist",
+  "pk": 11,
+  "fields": {
+    "created_at": "2025-09-17T17:03:39.965Z",
+    "updated_at": "2025-09-18T17:31:13.164Z",
+    "denied_module": 73,
+    "program": 1,
+    "po_version": 1,
+    "reason": ""
+  }
+},
+{
+  "model": "catalog.denylist",
+  "pk": 12,
+  "fields": {
+    "created_at": "2025-09-17T17:04:48.332Z",
+    "updated_at": "2025-09-18T17:31:08.974Z",
+    "denied_module": 74,
+    "program": 1,
+    "po_version": 1,
+    "reason": ""
+  }
+},
+{
+  "model": "catalog.denylist",
+  "pk": 13,
+  "fields": {
+    "created_at": "2025-09-17T17:06:10.841Z",
+    "updated_at": "2025-09-18T17:31:04.463Z",
+    "denied_module": 75,
+    "program": 1,
+    "po_version": 1,
+    "reason": ""
+  }
+},
+{
+  "model": "catalog.denylist",
+  "pk": 14,
+  "fields": {
+    "created_at": "2025-09-17T17:07:23.738Z",
+    "updated_at": "2025-09-18T17:31:00.816Z",
+    "denied_module": 76,
+    "program": 1,
+    "po_version": 1,
+    "reason": ""
+  }
+},
+{
+  "model": "catalog.denylist",
+  "pk": 15,
+  "fields": {
+    "created_at": "2025-09-17T17:09:19.484Z",
+    "updated_at": "2025-09-18T17:30:56.372Z",
+    "denied_module": 77,
+    "program": 1,
+    "po_version": 1,
+    "reason": ""
+  }
+},
+{
+  "model": "catalog.denylist",
+  "pk": 16,
+  "fields": {
+    "created_at": "2025-09-17T17:12:39.107Z",
+    "updated_at": "2025-09-18T17:30:52.313Z",
+    "denied_module": 78,
+    "program": 1,
+    "po_version": 1,
+    "reason": ""
+  }
+},
+{
+  "model": "catalog.denylist",
+  "pk": 18,
+  "fields": {
+    "created_at": "2025-09-17T17:17:10.935Z",
+    "updated_at": "2025-09-18T17:30:48.950Z",
+    "denied_module": 79,
+    "program": 1,
+    "po_version": 1,
+    "reason": ""
+  }
+},
+{
+  "model": "catalog.denylist",
+  "pk": 19,
+  "fields": {
+    "created_at": "2025-09-17T17:19:00.296Z",
+    "updated_at": "2025-09-18T17:30:44.983Z",
+    "denied_module": 80,
+    "program": 1,
+    "po_version": 1,
+    "reason": ""
+  }
+},
+{
+  "model": "catalog.denylist",
+  "pk": 20,
+  "fields": {
+    "created_at": "2025-09-17T17:20:31.197Z",
+    "updated_at": "2025-09-18T17:30:39.603Z",
+    "denied_module": 81,
+    "program": 1,
+    "po_version": 1,
+    "reason": ""
+  }
+},
+{
+  "model": "catalog.denylist",
+  "pk": 21,
+  "fields": {
+    "created_at": "2025-09-17T17:21:56.241Z",
+    "updated_at": "2025-09-18T17:30:35.996Z",
+    "denied_module": 82,
+    "program": 1,
+    "po_version": 1,
+    "reason": ""
+  }
+},
+{
+  "model": "catalog.denylist",
+  "pk": 22,
+  "fields": {
+    "created_at": "2025-09-17T17:22:53.389Z",
+    "updated_at": "2025-09-18T17:30:31.778Z",
+    "denied_module": 83,
+    "program": 1,
+    "po_version": 1,
+    "reason": ""
+  }
+},
+{
+  "model": "catalog.denylist",
+  "pk": 23,
+  "fields": {
+    "created_at": "2025-09-17T17:24:05.683Z",
+    "updated_at": "2025-09-18T17:30:28.039Z",
+    "denied_module": 84,
+    "program": 1,
+    "po_version": 1,
+    "reason": ""
+  }
+},
+{
+  "model": "catalog.denylist",
+  "pk": 24,
+  "fields": {
+    "created_at": "2025-09-17T17:25:23.273Z",
+    "updated_at": "2025-09-18T17:30:23.901Z",
+    "denied_module": 85,
+    "program": 1,
+    "po_version": 1,
+    "reason": ""
+  }
+},
+{
+  "model": "catalog.denylist",
+  "pk": 25,
+  "fields": {
+    "created_at": "2025-09-17T17:26:22.339Z",
+    "updated_at": "2025-09-18T17:30:21.088Z",
+    "denied_module": 86,
+    "program": 1,
+    "po_version": 1,
+    "reason": ""
+  }
+},
+{
+  "model": "catalog.denylist",
+  "pk": 26,
+  "fields": {
+    "created_at": "2025-09-17T17:27:13.851Z",
+    "updated_at": "2025-09-18T17:30:18.054Z",
+    "denied_module": 87,
+    "program": 1,
+    "po_version": 1,
+    "reason": ""
+  }
+},
+{
+  "model": "catalog.denylist",
+  "pk": 27,
+  "fields": {
+    "created_at": "2025-09-17T17:28:11.234Z",
+    "updated_at": "2025-09-18T17:30:14.866Z",
+    "denied_module": 88,
+    "program": 1,
+    "po_version": 1,
+    "reason": ""
+  }
+},
+{
+  "model": "catalog.denylist",
+  "pk": 28,
+  "fields": {
+    "created_at": "2025-09-17T17:29:19.619Z",
+    "updated_at": "2025-09-18T17:30:10.192Z",
+    "denied_module": 89,
+    "program": 1,
+    "po_version": 1,
+    "reason": ""
+  }
+},
+{
+  "model": "catalog.denylist",
+  "pk": 29,
+  "fields": {
+    "created_at": "2025-09-17T17:30:47.177Z",
+    "updated_at": "2025-09-18T17:29:44.429Z",
+    "denied_module": 90,
+    "program": 1,
+    "po_version": 1,
+    "reason": ""
+  }
+}
+]

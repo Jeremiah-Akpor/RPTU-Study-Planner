@@ -1,0 +1,43 @@
+/* Let dropdowns and popovers escape any admin containers */
+.inline-related,
+.inline-group,
+.form-row,
+.module,
+.card,              /* Unfold */
+.card-body,         /* Unfold */
+fieldset,
+.fieldBox {
+  overflow: visible !important;
+}
+
+/* Ensure the dropdowns float above cards and sticky toolbars */
+.choices__list--dropdown,
+.choices__list[aria-expanded],
+.jsonform .choices__list--dropdown,
+.jsonform .choices__list[aria-expanded] {
+  position: absolute !important;
+  z-index: 99999 !important;
+}
+
+/* Sometimes parents set position/overflow that interfere; give a stacking context */
+.jsonform, .choices, .field-selector_params {
+  position: relative !important;
+  z-index: 1;
+}
+
+/* Dark theme contrast for inputs inside JSONForm */
+.jsonform input,
+.jsonform select,
+.jsonform textarea,
+.jsonform .choices__inner {
+  background-color: var(--body-bg, #111) !important;
+  color: var(--body-fg, #e5e7eb) !important;
+  border-color: var(--hairline-color, #2a2a2a) !important;
+}
+
+/* Dropdown panel colors in dark mode */
+.jsonform .choices__list--dropdown {
+  background: var(--body-bg, #111) !important;
+  color: var(--body-fg, #e5e7eb) !important;
+  border: 1px solid var(--hairline-color, #2a2a2a) !important;
+}

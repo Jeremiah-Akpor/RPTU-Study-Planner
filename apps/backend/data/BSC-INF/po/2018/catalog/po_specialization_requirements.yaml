@@ -1,0 +1,9 @@
+po_version_code: BSC-INF-PO-2018
+requirements:
+- specialization_key: inf-algorithms-and-deduction
+- specialization_key: inf-distributed-and-network-system
+- specialization_key: inf-embedded-system-and-robotics
+- specialization_key: inf-information-system
+- specialization_key: inf-intelligent-system
+- specialization_key: inf-software-engineering
+- specialization_key: inf-visualization-and-sceintific-computing
